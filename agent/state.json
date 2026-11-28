@@ -435,9 +435,51 @@
   "M2E7JbMSv3I",
   "C5HWkTk4Woo",
   "eiP0esidQNU",
-  "wu69IvdP2LE"
+  "wu69IvdP2LE",
+  "rEfss1HbavU",
+  "HQAOfo8erac",
+  "DwrQduiKeqM",
+  "_INUQsX5xhU",
+  "VMm_cZLFszY",
+  "gwNesIZnvxA",
+  "OBm4FjJt1aM",
+  "sbmO8oosuJc",
+  "2q7yqI_qKwk",
+  "TdYsseiBvu8",
+  "iPvIVJJC_AQ",
+  "oy6kvYI3cdY",
+  "EGpSem7Ga9M"
  ],
  "pending": [
+  {
+   "fid": "2026-11-28-agit-kabayel-nelson-hysa",
+   "c": "boxing",
+   "mood": "Bold prediction",
+   "h": "Hysa Keeps Kabayel Game Plan Secret, Says He's Already Won",
+   "sum": "Hysa says he won this fight the day he signed and won't reveal his plan. Barry Jones and Duke McKenzie both lean towards Kabayel's body work.",
+   "tags": [
+    "Nelson Hysa",
+    "Agit Kabayel",
+    "Barry Jones",
+    "Duke McKenzie"
+   ],
+   "q": "I have win the fight from where I signed the contract.",
+   "who": "Nelson Hysa",
+   "ctx": "Pre-fight interview, shown in a Boxing Headline Hub predictions video",
+   "ev": "KABAYEL VS HYSA",
+   "body": [
+    "Nelson Hysa says he has believed he would win from the moment he put pen to paper. He told the interviewer he wants to win, but won't say how or in which round, because his team is still working on it.",
+    "Champion Agit Kabayel is just as calm. He says he is ready for everything, and that his camp has gone well. “I have a good tactic and we train very hard and I feel good.”",
+    "Former world champion Barry Jones, as described in the video, points to Kabayel's pressure, body punching and ability to adjust. He sees Hysa struggling early with the awkward movement, then wearing down for a stoppage around the ninth or 10th round. Duke McKenzie also praised Kabayel's body work and said it doesn't get enough credit.",
+    "Why it matters: Hysa's power is the big question, with the video citing 23 knockouts from 25 wins. If the experts are right about the body attack, the fight could turn on whether Hysa lands something big before Kabayel wears him down."
+   ],
+   "id": "hysa-keeps-kabayel-game-plan-secret-says-he-s-already-won-2q7yqi",
+   "src": " Boxing Headline Hub",
+   "url": "https://www.youtube.com/watch?v=2q7yqI_qKwk&t=164s",
+   "clip": "https://www.youtube.com/watch?v=2q7yqI_qKwk",
+   "vid": "2q7yqI_qKwk",
+   "published": "2026-11-28T18:12:45.341755Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -666,8 +708,8 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-11-28T17:22:30.199674Z",
- "last_search": "2026-11-28T13:57:41.357213Z",
+ "last_full_run": "2026-11-28T18:12:45.341755Z",
+ "last_search": "2026-11-28T18:12:45.341755Z",
  "live": [
   "aj-no-better-time",
   "aj-trust",
