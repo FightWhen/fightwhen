@@ -415,9 +415,84 @@
   "DApBxpSSCk0",
   "Bj9-JPK36o0",
   "cyyXZf-hJOA",
-  "VugtIb1GQJo"
+  "VugtIb1GQJo",
+  "qULUTe7_Mxs",
+  "KrpUEaME2pc",
+  "Kwu0h_GSVmk",
+  "EUycFIXHPYA",
+  "uYt1ekRnb_Y",
+  "cUnW7z1jGHQ",
+  "al-BN5Qzwtg",
+  "c7Rzkz52pDQ",
+  "BD4_t8zwVdI",
+  "VKC78RCbcPk",
+  "tlAcCtCkuL4",
+  "GT9PCb78oVI",
+  "ZEv1jH5X5lA",
+  "6NVrw49ylsM",
+  "EuAzfbrE6a8",
+  "bLh1uEJqnYI",
+  "M2E7JbMSv3I",
+  "C5HWkTk4Woo",
+  "eiP0esidQNU",
+  "wu69IvdP2LE"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Hype",
+   "h": "Warren Promises Itauma A Top 10 Opponent In February",
+   "sum": "Frank Warren says Itauma's next fight will be against a top 10 ranked opponent, and the announcement is due within about a week.",
+   "tags": [
+    "Moses Itauma",
+    "Frank Warren"
+   ],
+   "q": "We're working on it. We'll announce that within the next uh I think within the next week or so.",
+   "who": "Frank Warren",
+   "ctx": "Interview with Eze Talks Sports for DAZN Boxing at a charity boxing night",
+   "ev": "ITAUMA NEXT FIGHT",
+   "body": [
+    "Frank Warren says Moses Itauma's next opponent is close to being sorted. He was asked for an update after Itauma's setback in his last fight, and said the team is working on it.",
+    "Warren said the announcement should come “within the next week or so.” He pointed to early February for the fight.",
+    "Asked about the level of opponent, Warren said it will be a top 10 ranked fighter. He agreed it would be a February main event for Queensberry.",
+    "Why it matters: Itauma gets a ranked opponent straight after a setback, and fans should find out who it is within a week or so."
+   ],
+   "id": "warren-promises-itauma-a-top-10-opponent-in-february-cunw7z",
+   "src": "DAZN Boxing",
+   "url": "https://www.youtube.com/watch?v=cUnW7z1jGHQ&t=333s",
+   "clip": "https://www.youtube.com/watch?v=cUnW7z1jGHQ",
+   "vid": "cUnW7z1jGHQ",
+   "published": "2026-11-28T17:22:30.199674Z"
+  },
+  {
+   "fid": null,
+   "c": "ufc",
+   "mood": "Callout",
+   "h": "Holland Says Perry Callout Didn't Move The UFC Far Enough",
+   "sum": "Kevin Holland says his Mike Perry callout drew over a million interactions but didn't get the UFC to act. He still calls the fight a career-defining one.",
+   "tags": [
+    "Kevin Holland",
+    "Mike Perry",
+    "Uros Medic"
+   ],
+   "q": "I think they have some other plans for Perry.",
+   "who": "Kevin Holland",
+   "ctx": "Interview with MMA Junkie Radio",
+   "ev": "HOLLAND VS PERRY",
+   "body": [
+    "Kevin Holland says his social media callout of Mike Perry got a big response but not the one he wanted. Speaking to MMA Junkie Radio, he said the post pulled over a million interactions, yet it didn't get the UFC moving far enough.",
+    "Holland thinks the promotion has other plans for Perry. He still wants the fight and says it would be “It'd be magical for me and my career”. If the UFC goes another way, he says he'll just watch and tune in, and he called himself a Perry fan.",
+    "He also spoke about his draw with Uros Medic at UFC 334. Holland said it took him “It took about a day and a half” to get over it, and that he then chose to move on and see what comes next.",
+    "Why it matters: No Holland-Perry fight is on the schedule, and Holland has no announced next opponent after the draw. His comments suggest the callout has stalled for now."
+   ],
+   "id": "holland-says-perry-callout-didn-t-move-the-ufc-far-enough-gt9pcb",
+   "src": "MMA Junkie",
+   "url": "https://www.youtube.com/watch?v=GT9PCb78oVI&t=165s",
+   "clip": "https://www.youtube.com/watch?v=GT9PCb78oVI",
+   "vid": "GT9PCb78oVI",
+   "published": "2026-11-28T17:22:30.199674Z"
+  },
   {
    "fid": "2026-12-05-walker-rocha",
    "c": "boxing",
@@ -591,7 +666,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-11-28T13:57:41.357213Z",
+ "last_full_run": "2026-11-28T17:22:30.199674Z",
  "last_search": "2026-11-28T13:57:41.357213Z",
  "live": [
   "aj-no-better-time",
