@@ -467,6 +467,10 @@ def event_page(fight):
         for t in titles:
             if t.startswith("List of") or " in " in t[:12]:
                 continue
+            # Only an event's own article: "UFC 323", "Zuffa Boxing 14", "Fury vs. Joshua".
+            # A promoter's page ("Zuffa Boxing") lists past cards and caused wrong swaps.
+            if not (re.search(r"\d", t) or re.search(r"\bvs\.?\b", t, re.I)):
+                continue
             try:
                 text = wiki_clean(wiki_wikitext(t))
             except requests.RequestException:
