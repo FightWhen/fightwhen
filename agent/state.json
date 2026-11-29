@@ -587,9 +587,51 @@
   "TamxUX6_y8g",
   "MMtrQHTFG2U",
   "qEZ-xfM1fXM",
-  "EUBphvrLZyA"
+  "EUBphvrLZyA",
+  "2a-psX8ny4o",
+  "HTeHSlch5FQ",
+  "wTG1Cjlj3K8",
+  "Z572zYCcFpE",
+  "uMtpHPvPg1M",
+  "VLMhfmR0SJw",
+  "ZpcW7Y1d60g",
+  "agVor2WgjI0",
+  "HSaZry6n6uw",
+  "K5GSsQdl7iE",
+  "HfL8n7FhTiw",
+  "evpKcqQ8QVs",
+  "lhdubeXPfas",
+  "21XBvz_tKrs"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Respect",
+   "h": "Martin Wants Serrano To Break Her KO Record In Farewell Fight",
+   "sum": "Christy Martin says Amanda Serrano deserves an easy knockout to end her career, and wants her own KO record to fall in Puerto Rico.",
+   "tags": [
+    "Christy Martin",
+    "Amanda Serrano",
+    "Jake Paul"
+   ],
+   "q": "She could fight a taxi driver and get the knockout and finish her career on on that note.",
+   "who": "Christy Martin",
+   "ctx": "Interview on Weighing In with Travis Hartman",
+   "ev": "SERRANO FAREWELL FIGHT",
+   "body": [
+    "Christy Martin says she would love to see Amanda Serrano break her knockout record in her going-away fight in Puerto Rico. In her view, Serrano has earned a soft landing and could pick almost any opponent for it.",
+    "Martin says Serrano deserves that easy night as a gift to herself, then a raised hand and a walk off into the sunset. Instead, she notes, Serrano is facing another champion.",
+    "The host called Martin a trailblazer for backing the record being broken, saying her work in the 90s is why many women in the sport now make money. Martin then credited Jake Paul, saying “you have to love him for what he's doing for women's boxing”. She said his backing and MVP's investment pushed other promoters to pay their female fighters.",
+    "Why it matters: A former star is publicly handing Serrano her blessing, and her record, as Serrano heads toward the end of her career. It also shows how much credit Martin gives Paul and MVP for the money now in women's boxing."
+   ],
+   "id": "martin-wants-serrano-to-break-her-ko-record-in-farewell-figh-21xbvz",
+   "src": "Weighing In with Travis Hartman",
+   "url": "https://www.youtube.com/watch?v=21XBvz_tKrs",
+   "clip": "https://www.youtube.com/watch?v=21XBvz_tKrs",
+   "vid": "21XBvz_tKrs",
+   "published": "2026-11-29T23:27:40.106930Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -959,7 +1001,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-11-29T20:09:50.336526Z",
+ "last_full_run": "2026-11-29T23:27:40.106930Z",
  "last_search": "2026-11-29T20:09:50.336526Z",
  "live": [
   "aj-no-better-time",
