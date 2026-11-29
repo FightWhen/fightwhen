@@ -560,9 +560,44 @@
   "GtWsd1OT6F4",
   "jFbZEeYVShM",
   "I1MsSGbbNw8",
-  "g5rvf4SymJM"
+  "g5rvf4SymJM",
+  "IquSse8Kyus",
+  "cwegTreHud4",
+  "c6Cy9NGTZHw",
+  "FmfcoRlhsZo",
+  "8e2RjSxIZHM",
+  "xrP0lm7UrWE",
+  "HuzTSkkWP0o"
  ],
  "pending": [
+  {
+   "fid": "fj",
+   "c": "boxing",
+   "mood": "Defiant",
+   "h": "Brown Shuts Down Eddie's Fury-Joshua Punch Machine Claim",
+   "sum": "Spencer Brown says a punch machine is not in Tyson Fury's contract for the Joshua fight, and tells Eddie it isn't happening.",
+   "tags": [
+    "Tyson Fury",
+    "Anthony Joshua",
+    "Spencer Brown"
+   ],
+   "q": "So if you're listening, Ed, it ain't happening, son.",
+   "who": "Spencer Brown",
+   "ctx": "Post-fight press conference after Kabayel's win",
+   "ev": "FURY VS JOSHUA",
+   "body": [
+    "Asked about the punch machine idea, Brown said it is not happening. The question put to him was that Eddie had said it was contracted.",
+    "Brown said everything gets called contracted and that people have heard it all before. He then asked why anyone would risk the injuries a punch machine can cause, and called the idea ridiculous and amateur. He also said it isn't worth talking about.",
+    "He was clear on the paperwork: “It's not in our contract. It might be in his, but that's down to him.” He added that he spoke to Joshua briefly during the week and said “He don't give a monkeys, nor does Tyson.” He said they will ask for their championship privileges, as in every contract.",
+    "Why it matters: With the Fury-Joshua date close, the sides are still arguing over the contract details. Brown's flat denial sets up a public disagreement with Eddie over what has actually been agreed."
+   ],
+   "id": "brown-shuts-down-eddie-s-fury-joshua-punch-machine-claim-iqusse",
+   "src": "iFL TV",
+   "url": "https://www.youtube.com/watch?v=IquSse8Kyus&t=349s",
+   "clip": "https://www.youtube.com/watch?v=IquSse8Kyus",
+   "vid": "IquSse8Kyus",
+   "published": "2026-11-29T16:28:41.119603Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -820,7 +855,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-11-29T12:57:01.805610Z",
+ "last_full_run": "2026-11-29T16:28:41.119603Z",
  "last_search": "2026-11-29T12:57:01.805610Z",
  "live": [
   "aj-no-better-time",
