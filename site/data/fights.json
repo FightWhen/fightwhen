@@ -48,9 +48,9 @@
     "b": [
      [
       "Agit Kabayel",
-      "27-0",
+      "28-0",
       "Nelson Hysa",
-      "25-0",
+      "25-1",
       "Heavyweight · title fight",
       {
        "tape": {
@@ -68,7 +68,12 @@
         ]
        },
        "ca": "DEU",
-       "cb": "ALB"
+       "cb": "ALB",
+       "res": {
+        "w": "a",
+        "m": "TKO",
+        "r": 2
+       }
       }
      ]
     ]
