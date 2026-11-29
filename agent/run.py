@@ -75,12 +75,13 @@ def parse_time(value):
 # ---------- when to run ----------
 
 def fight_night(fights):
-    """True from 1 hour before a timed card until 5 hours after it, and all
-    day on the date of a card with no announced time."""
+    """True from 1 hour before a timed card until 10 hours after it (main events
+    often start 5-6 hours in, and reaction videos follow), and all day on the
+    date of a card with no announced time."""
     for f in fights:
         if f.get("utc"):
             start = parse_time(f["utc"])
-            if start - dt.timedelta(hours=1) <= NOW <= start + dt.timedelta(hours=5):
+            if start - dt.timedelta(hours=1) <= NOW <= start + dt.timedelta(hours=10):
                 return True
         elif f.get("d") == NOW.date().isoformat():
             return True
