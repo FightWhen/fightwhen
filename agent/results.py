@@ -10,8 +10,8 @@ agent/sources.json (only where robots.txt allows). Never BoxRec, Tapology or ESP
 
 The rule, as with the schedule: a result is only published when two different
 websites agree on the winner and how the fight ended, and every result must come
-with the exact words from the page, checked word for word. Title fights always
-wait for your approval, as does anything only one site reports.
+with the exact words from the page, checked word for word. Title fights follow the same rule: two sites agreeing
+publish it. Anything only one site reports waits for your approval.
 """
 
 import copy
@@ -199,7 +199,7 @@ def decide(fight, key, readings, title):
         if r1["family"] == "DEC":
             res["r"] = None
         if len(doms) >= 2:
-            return res, not title
+            return res, True
     if readings:
         return readings[0][1] | {"m": readings[0][1]["label"]}, False
     return None, None
@@ -252,7 +252,7 @@ def main():
             else:
                 set_result(pfight, key, res)
                 review += 1
-                why = "title fight" if title and len({d for d, _ in rs}) >= 2 else "only one site so far"
+                why = "only one site so far"
                 review_notes.append(f"**{fight['f']}**: {describe(fight, key, res)} ({why}; {', '.join(sorted({d for d, _ in rs}))}).")
 
     if swept:
@@ -264,8 +264,8 @@ def main():
         stamp("results")
     log(f"\n{safe} results published, {review} waiting for your approval.")
     if review_notes:
-        log("\n## Needs your approval\nMerge this pull request to publish these. Title fights always wait "
-            "for you, and so does any result only one website reports.\n")
+        log("\n## Needs your approval\nMerge this pull request to publish these. Only one website "
+            "has reported these so far.\n")
         report.extend(f"- {n}" for n in review_notes)
     log("\nSources: Wikipedia (CC BY-SA) and the promotions' own results pages.")
     REPORT_PATH.write_text("\n".join(report) + "\n")
