@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-11-28T23:03:26.851524+00:00",
+ "_last_full_run": "2026-11-29T00:02:05.897790+00:00",
  "wiki-ufc": {
   "fp": "7f873667aab8967a",
   "events": [
@@ -395,12 +395,12 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "pfl": {
-  "fp": "769ed9937002bc2a",
+  "fp": "b43197fe9446f4a1",
   "events": [
    {
     "name": "PFL MENA 12",
     "date": "2026-12-11",
-    "start_utc": null,
+    "start_utc": "2026-12-11T14:00:00Z",
     "venue": "Dhahran Expo, Khobar, Saudi Arabia",
     "broadcaster": null,
     "price": null,
@@ -432,7 +432,7 @@
    },
    {
     "name": "PFL Dubai",
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "start_utc": null,
     "venue": null,
     "broadcaster": null,
@@ -443,7 +443,7 @@
    },
    {
     "name": "PFL San Juan",
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "start_utc": null,
     "venue": null,
     "broadcaster": null,
@@ -453,7 +453,7 @@
     "c": "pfl"
    }
   ],
-  "checked": "2026-11-28T04:47:48.187159+00:00"
+  "checked": "2026-11-29T00:02:05.897790+00:00"
  },
  "one": {
   "fp": "958c2e2932be942b",
