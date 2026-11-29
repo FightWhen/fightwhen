@@ -56,6 +56,8 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
 .cdbox small{display:block;color:var(--soft);font-size:13px;margin-top:6px}
 .filters .wrap{padding-top:16px;padding-bottom:6px}
 .pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px}
+#chips:empty{min-height:44px}
+#nb-when:empty::before,#nb-cd:empty::before{content:"\a0"}
 .pills::-webkit-scrollbar{display:none}
 .calbtns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}.cbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--gold);color:var(--ink);font-weight:600;font-size:14px;text-decoration:none}.cbtn:hover{background:var(--gold);color:var(--bg)}
 .ntabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding:2px 0}
@@ -346,6 +348,7 @@ a.clip:hover .play{background:var(--red)}
 </section>
 </main>
 
+<script>/* place the next-fight card before first paint so the page doesn't jump */if(matchMedia("(max-width:900px)").matches){const h=document.getElementById("top"),hd=document.querySelector("#sched .head");if(h&&hd)hd.after(h)}</script>
 <article class="story pad" id="story" hidden></article>
 
 <section data-home class="refs pad" aria-labelledby="refs-h"><div class="wrap"><h2 id="refs-h">Sources</h2><ol id="refs"></ol></div></section>
