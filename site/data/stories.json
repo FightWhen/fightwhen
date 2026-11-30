@@ -1,6 +1,31 @@
 [
  {
   "fid": null,
+  "c": "ufc",
+  "mood": "Card change",
+  "h": "Damian Pinas Gets UFC 335 Replacement",
+  "sum": "Bloody Elbow reports Damian Pinas has a replacement for UFC 335, and a light heavyweight cut before fighting has been re-signed.",
+  "tags": [
+   "Damian Pinas",
+   "UFC 335"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bloody Elbow reports that Damian Pinas has been given a replacement for UFC 335. The item's headline does not name the new opponent.",
+   "The same report says a light heavyweight who was cut before ever fighting has been re-signed. No further details are given in the item."
+  ],
+  "id": "brief-damian-pinas-gets-ufc-335-replacement-d1b639",
+  "src": "Bloody Elbow",
+  "url": "https://bloodyelbow.com/2026/11/30/damian-pinas-gets-ufc-335-replacement-as-light-heavyweight-who-was-cut-before-even-fighting-is-re-signed/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-11-30T19:37:19Z"
+ },
+ {
+  "fid": null,
   "c": "boxing",
   "mood": "Bold prediction",
   "h": "Ingle Says Wilder Is Not The Fighter He Was, Warns Of Bakole Power",
