@@ -618,9 +618,40 @@
   "A46LCFDshsg",
   "y5Xxaz53Gkg",
   "wYFpTBrKccc",
-  "I5V9UXbmlEc"
+  "I5V9UXbmlEc",
+  "mmQB0cdawjE"
  ],
- "pending": [],
+ "pending": [
+  {
+   "fid": "2026-12-13-erislandy-lara-vs-tim-tszyu",
+   "c": "boxing",
+   "mood": "Bold prediction",
+   "h": "Charlo Declares Tszyu Fight Dead, Expects Lara To Win",
+   "sum": "Jermell Charlo lands in Australia and says Tim Tszyu has nothing new for Lara. He rules out ever fighting Tszyu and says Tszyu doesn't deserve a title shot.",
+   "tags": [
+    "Jermell Charlo",
+    "Tim Tszyu",
+    "Erislandy Lara",
+    "Brock Jarvis"
+   ],
+   "q": "He ain't the same. He lucky to be getting this fight like I told y'all.",
+   "who": "Jermell Charlo",
+   "ctx": "Media scrum after arriving in Australia",
+   "ev": "LARA VS TSZYU",
+   "body": [
+    "Jermell Charlo says a fight with Tim Tszyu is not happening. Asked if the two could meet if Tszyu fails to beat Erislandy Lara, Charlo said “That fight is probably washed and dead.” He believes Tszyu won't get past Lara.",
+    "Charlo was asked if Tszyu can do anything Lara hasn't seen before. He answered \"absolutely nothing\" and said Tszyu has slipped since his last loss. He also said he heard Lara say Tszyu did nothing at 160 to earn a title shot, and he agrees. In Charlo's words, “He don't deserve a world title.”",
+    "Charlo had only praise for Lara, calling him slick, smart, strong and accurate. He also called him an OG who deserves respect from everyone in boxing. He then told reporters to stop asking about Tszyu until his own fight is done.",
+    "Why it matters: Charlo is lining up behind Lara and writing off a Tszyu fight just as Tszyu heads into the biggest test of his comeback. If Tszyu loses, one of the fights fans have wanted for years looks dead by Charlo's own account."
+   ],
+   "id": "charlo-declares-tszyu-fight-dead-expects-lara-to-win-mmqb0c",
+   "src": "Fight Hub TV",
+   "url": "https://www.youtube.com/watch?v=mmQB0cdawjE&t=379s",
+   "clip": "https://www.youtube.com/watch?v=mmQB0cdawjE",
+   "vid": "mmQB0cdawjE",
+   "published": "2026-11-30T05:18:20.513853Z"
+  }
+ ],
  "channel_ids": {
   "EsNews Boxing (Elie Seckbach)": "UCI-Oq7oFGakzSzHFlTtsUsQ",
   "iFL TV": "UCdl_gZZR6BtKi45eHFGAduw",
@@ -655,7 +686,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-11-30T03:59:49.601363Z",
+ "last_full_run": "2026-11-30T05:18:20.513853Z",
  "last_search": "2026-11-30T01:54:51.334525Z",
  "live": [
   "aj-no-better-time",
