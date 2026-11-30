@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-11-30T19:30:05.788900+00:00",
+ "_last_full_run": "2026-11-30T21:09:51.600389+00:00",
  "wiki-ufc": {
   "fp": "7f873667aab8967a",
   "events": [
@@ -395,12 +395,12 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "pfl": {
-  "fp": "d411532172a5ea35",
+  "fp": "9364c0edd81906e5",
   "events": [
    {
     "name": "PFL MENA 12",
     "date": "2026-12-11",
-    "start_utc": null,
+    "start_utc": "2026-12-11T14:00:00Z",
     "venue": "Dhahran Expo, Khobar, Saudi Arabia",
     "broadcaster": null,
     "price": null,
@@ -440,20 +440,9 @@
     "status": "scheduled",
     "bouts": [],
     "c": "pfl"
-   },
-   {
-    "name": "PFL San Juan",
-    "date": "2026-11-30",
-    "start_utc": null,
-    "venue": null,
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "pfl"
    }
   ],
-  "checked": "2026-11-30T19:30:05.788900+00:00"
+  "checked": "2026-11-30T21:09:51.600389+00:00"
  },
  "one": {
   "fp": "0f7f1c627d63e651",
@@ -996,7 +985,7 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "zuffa": {
-  "fp": "3f4898ea51b81b18",
+  "fp": "93b576df3bbaf6bb",
   "events": [
    {
     "name": "Riyadh Season Zuffa Boxing 14",
@@ -1017,7 +1006,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-11-28T04:47:48.187159+00:00"
+  "checked": "2026-11-30T21:09:51.600389+00:00"
  },
  "iba": {
   "fp": "73a83187d361c5d7",
