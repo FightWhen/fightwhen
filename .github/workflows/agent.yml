@@ -2,7 +2,7 @@ name: News agent
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # checks every 15 minutes; outside fight nights it only works every 3 hours
+    - cron: "*/15 * * * *"   # checks every 15 minutes; outside fight nights it works once an hour
   workflow_dispatch:
     inputs:
       force:
@@ -13,6 +13,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write
 
 concurrency:
   group: news-agent
@@ -44,24 +45,60 @@ jobs:
           AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH }}
           FORCE_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.force }}
 
-      - name: Save the agent's memory
-        run: |
-          git config user.name "undercard-agent"
-          git config user.email "undercard-agent@users.noreply.github.com"
-          git add agent/state.json
-          if [ "${{ vars.AUTO_PUBLISH }}" = "true" ]; then git add site/data/stories.json; fi
-          git commit -m "Agent: update memory" || exit 0
-          git push
+      - name: Results, previews, roundup and news briefs
+        working-directory: agent
+        run: python briefs.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_FAST_MODEL: ${{ vars.CLAUDE_FAST_MODEL }}
 
-      - name: Send new drafts for approval
-        # Quiet runs write no report, so there is nothing to send.
-        if: vars.AUTO_PUBLISH != 'true' && hashFiles('agent/last_run.md') != ''
+      - name: Publish
+        run: |
+          git config user.name "fightwhen-agent"
+          git config user.email "fightwhen-agent@users.noreply.github.com"
+          git add agent/state.json site/data/stories.json
+          [ -f agent/briefs_cache.json ] && git add agent/briefs_cache.json
+          git diff --cached --quiet && exit 0
+          git commit -m "News agent: new stories"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
+
+      - name: Tell you what went live
+        if: hashFiles('agent/published_now.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          body=$(python3 agent/notify.py)
+          [ -z "$body" ] && exit 0
+          num=$(gh issue list --state open --search "Published by the robots in:title" --json number --jq '.[0].number')
+          if [ -z "$num" ]; then
+            gh issue create --title "Published by the robots" --body "Every story the robots publish is listed here, so you can check them in one place." >/dev/null
+            num=$(gh issue list --state open --search "Published by the robots in:title" --json number --jq '.[0].number')
+          fi
+          gh issue comment "$num" --body "$body"
+
+      - name: Build the review copy
+        id: review
+        run: |
+          python3 -c "
+          import json
+          st=json.load(open('agent/state.json'))
+          pend=st.get('pending',[])
+          if pend:
+              live=json.load(open('site/data/stories.json'))
+              ids={s['id'] for s in live}
+              json.dump([s for s in pend if s['id'] not in ids]+live, open('site/data/stories.json','w'), ensure_ascii=False, indent=1)
+          print('pending=' + ('yes' if pend else 'no'), file=open('$GITHUB_OUTPUT','a'))
+          "
+
+      - name: Send stories that need your OK
+        if: steps.review.outputs.pending == 'yes' && hashFiles('agent/last_run.md') != ''
         uses: peter-evans/create-pull-request@v7
         with:
           branch: agent/new-stories
           base: main
           add-paths: site/data/stories.json
-          commit-message: "Agent: new story drafts"
-          title: "New stories from the news agent"
+          commit-message: "Agent: story drafts to review"
+          title: "Stories that need your OK"
           body-path: agent/last_run.md
           delete-branch: true

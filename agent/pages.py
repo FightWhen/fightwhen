@@ -280,7 +280,7 @@ def news_page(n, fight, more):
           "image": [img], "datePublished": n.get("published"), "mainEntityOfPage": url,
           "author": {"@type": "Organization", "name": "FightWhen", "url": BASE},
           "publisher": {"@type": "Organization", "name": "FightWhen", "logo": {"@type": "ImageObject", "url": f"{BASE}/apple-touch-icon.png"}},
-          "isBasedOn": n.get("clip") or n.get("url")}
+          "isBasedOn": n.get("clip") or n.get("url") or None}
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -310,11 +310,11 @@ blockquote cite{{display:block;font:500 14px Inter;color:var(--soft);margin-top:
 <p class="kick">{e(sport)}{" · " + e(n["mood"]) if n.get("mood") else ""}</p>
 <h1>{e(n["h"])}</h1>
 <p class="dek">{e(n.get("sum", ""))}</p>
-<p class="src">{e(pub)}{" · " if pub else ""}From <a href="{e(n.get("clip") or n.get("url"))}" target="_blank" rel="noopener">{e(n.get("src"))}</a></p>
+<p class="src">{e(pub)}{(" · From <a href=\"" + e(n.get("clip") or n.get("url")) + "\" target=\"_blank\" rel=\"noopener\">" + e(n.get("src")) + "</a>") if (n.get("clip") or n.get("url")) else ""}</p>
 {f'<a class="thumb" href="{e(n.get("url"))}" target="_blank" rel="noopener"><img src="{e(img)}" alt="" loading="lazy" width="480" height="270"></a>' if n.get("vid") else ""}
 {quote}
 {body}
-<p class="src">Written by FightWhen from <a href="{e(n.get("url"))}" target="_blank" rel="noopener">{e(n.get("src"))}’s video</a>. Watch the full interview there.</p>
+{(f'<p class="src">Written by FightWhen from <a href="{e(n.get("url"))}" target="_blank" rel="noopener">{e(n.get("src"))}’s video</a>. Watch the full interview there.</p>') if n.get("vid") else (f'<p class="src">Written by FightWhen from a report by <a href="{e(n.get("url"))}" target="_blank" rel="noopener">{e(n.get("src"))}</a>. Read the full story there.</p>') if n.get("url") else '<p class="src">Written by FightWhen from our fight schedule and results.</p>'}
 {fight_link}
 {f'<section><h2>More fight news</h2><ul class="news">{others}</ul></section>' if others else ""}
 <p class="muted foot"><a href="/">FightWhen</a> · When’s the fight? · <a href="/about/">About &amp; contact</a></p>

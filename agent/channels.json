@@ -1,5 +1,5 @@
 {
- "normal_hours_between_runs": 3,
+ "normal_hours_between_runs": 1,
  "max_video_age_days": 2,
  "draft_expiry_hours": 48,
  "max_transcripts_per_run": 40,
