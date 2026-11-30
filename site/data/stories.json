@@ -1,5 +1,61 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Hearn Says Dana White Mugged Himself Over Fury-Joshua Venue",
+  "sum": "Barry Hearn says the UK venue clause was non-negotiable, takes a swipe at Dana White, and calls Fury-Joshua a 50/50 fight.",
+  "tags": [
+   "Barry Hearn",
+   "Dana White",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "It's a bit boring, isn't it? I mean, you mugged yourself right off, son.",
+  "who": "Barry Hearn",
+  "ctx": "Interview with IFL TV at a Brentwood Town FC charity event",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Barry Hearn says he doesn't want to criticize Dana White, but he took a shot at him anyway. Hearn said that when White starts saying he knows the venue, it gets boring. He told White to \"come on\" and said he had mugged himself off.",
+   "Hearn said the fight had to be staged in the UK under the contract. He called that a fundamental clause, not something put in for fun, and said it will be honored. He said he was pleased with the stance his son Eddie took. He also admitted he doesn't know whether there will be one, two or three Fury-Joshua fights.",
+   "On the build-up, Hearn said he has no knowledge of the punch machine claim and doesn't really care. He said the fight needs the best man to win, and he predicted it will be 50/50. He also joked that “if either of them throw a jab, someone's going to boo”. He added that “We've waited 10 years for this fight.” On the undercard, he said the promoter has the final say, and he called Joe Cordina's place on it a no-brainer.",
+   "Why it matters: Hearn is on Joshua's side of the table, and he is publicly insisting the UK venue was written into the contract. His remarks add to the war of words with Dana White in the final week before December 11."
+  ],
+  "id": "hearn-says-dana-white-mugged-himself-over-fury-joshua-venue-nnrnef",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=NnrnEfG9-uE&t=668s",
+  "clip": "https://www.youtube.com/watch?v=NnrnEfG9-uE",
+  "vid": "NnrnEfG9-uE",
+  "published": "2026-11-30T21:22:31.608836Z"
+ },
+ {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Bad blood",
+  "h": "Luna Fires Back At Topuria Over Dislocated Shoulder Claims",
+  "sum": "Santiago Luna says the dislocated shoulder story is excuse-making and accuses the other side of lying about how his fight played out.",
+  "tags": [
+   "Santiago Luna",
+   "Ilia Topuria"
+  ],
+  "q": "I think you're just lying. You're just lying",
+  "who": "Santiago Luna",
+  "ctx": "Interview with MMA Fighting, responding to Ilia Topuria's comments",
+  "ev": "LUNA RESPONDS TO TOPURIA",
+  "body": [
+   "Santiago Luna has answered Ilia Topuria's comments about a dislocated shoulder. He rejects the idea that the other fighter went into the fight hurt and says any injury came during the fight, most likely from his own shots.",
+   "Luna says blaming an injury is a way of avoiding responsibility. He says the mature response is to “Go back and see what you got to work on”, then come back stronger. He adds that “Everyone fights injured and just no one talks about it”, and says he keeps his own problems to himself.",
+   "He also rejects claims that the other fighter didn't wrestle or use his left hand the way he normally does. Luna says it was the same style as always, that the other fighter felt his power in the clinch and backed off, and that he simply didn't let him do what he planned.",
+   "Why it matters: The dislocated shoulder explanation is now openly disputed by the man who won the fight, and Luna is calling it a lie. The exchange with Topuria could keep going."
+  ],
+  "id": "luna-fires-back-at-topuria-over-dislocated-shoulder-claims-6fwu--",
+  "src": "MMA Fighting",
+  "url": "https://www.youtube.com/watch?v=6fWU--B59Ys&t=148s",
+  "clip": "https://www.youtube.com/watch?v=6fWU--B59Ys",
+  "vid": "6fWU--B59Ys",
+  "published": "2026-11-30T21:22:31.608836Z"
+ },
+ {
   "fid": null,
   "c": "ufc",
   "mood": "Card change",
