@@ -1,5 +1,62 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Card change",
+  "h": "CSI Says No Mayweather vs Garcia Fight Until Contract Is Met",
+  "sum": "CSI Sports says a Floyd Mayweather vs Ryan Garcia fight cannot go ahead until Mayweather's obligations to the company are satisfied.",
+  "tags": [
+   "Floyd Mayweather",
+   "Ryan Garcia",
+   "CSI Sports",
+   "Mike Tyson",
+   "Manny Pacquiao"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bad Left Hook reports that CSI Sports has confirmed to ESPN it will stand in the way of a WBC welterweight title fight between Floyd Mayweather and Ryan Garcia. The company says the bout will not happen on February 6 or after until Mayweather's contractual obligations with CSI are met.",
+   "According to the item, CSI's statement was confirmed between the company, Garcia's attorney and Garcia's promoter. Both fighters had previously hinted at a meeting for the title, and CSI says it will take legal action if they try to proceed.",
+   "The item also says CSI gave Mayweather a $2 million advance this spring for a proposed fight with Mike Tyson and signed a separate exclusive deal for a follow-up bout against Manny Pacquiao worth $35 million. A CSI lawsuit reportedly accuses Mayweather of trying to enter an agreement with Netflix."
+  ],
+  "id": "brief-csi-says-no-mayweather-vs-garcia-fight-until-contract-is-met-365528",
+  "src": "Bad Left Hook",
+  "url": "https://www.badlefthook.com/boxing-news/120627/csi-shut-down-the-idea-of-floyd-mayweather-vs-ryan-garcia-boxing-news-2026",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-11-30T17:05:46Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Gallagher Expects Fury-Joshua To End In A Stoppage",
+  "sum": "Trainer Joe Gallagher says both heavyweights carry too much power to go 12 rounds, and lays out how an early or late finish could happen.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua",
+   "Joe Gallagher"
+  ],
+  "q": "both carry enough artillery that either one has got to get stopped",
+  "who": "Joe Gallagher, trainer",
+  "ctx": "Interview with The Ring Magazine's Louis Hart",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Trainer Joe Gallagher doesn't see Fury vs Joshua in Cardiff going the distance. He pushed back on talk of a 12-round fight and said both men have the firepower to end it.",
+   "Asked if it could be over inside a minute, Gallagher agreed it really could be. His scenario was Joshua throwing something sloppy and Fury slipping it and countering with the right hand and uppercut. He also described a slower route: Fury staying out of trouble early and draining Joshua's energy, then finishing him in rounds 10 or 11.",
+   "Gallagher called it a pick-your-winner fight and said he expects Fury to be the favorite. Joshua is the puncher, he said, and both men have vulnerabilities at this stage of their careers. He also defended Fury's power: “We'll go and ask Deontay Wilder that question.” Both have been down before, so he thinks the fight comes down to “It's who can get back up.”",
+   "Why it matters: Gallagher isn't in either corner, but his read points to a fight that could end early rather than turn into a long tactical contest. That fits with how many people are viewing the December 11 main event."
+  ],
+  "id": "gallagher-expects-fury-joshua-to-end-in-a-stoppage-ejnbmi",
+  "src": "The Ring Magazine",
+  "url": "https://www.youtube.com/watch?v=EjNBMi6PnUI&t=682s",
+  "clip": "https://www.youtube.com/watch?v=EjNBMi6PnUI",
+  "vid": "EjNBMi6PnUI",
+  "published": "2026-11-30T17:04:14.017083Z"
+ },
+ {
   "fid": "ben",
   "c": "boxing",
   "mood": "Callout",
