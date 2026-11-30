@@ -1,5 +1,241 @@
 [
  {
+  "fid": "2026-11-27-andy-cruz-artur-subkhankulov",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Cruz Edges Subkhankulov",
+  "sum": "Andy Cruz beat Artur Subkhankulov by split decision.",
+  "tags": [
+   "Andy Cruz",
+   "Artur Subkhankulov"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "ANDY CRUZ VS ARTUR SUBKHANKU",
+  "body": [
+   "Andy Cruz beat Artur Subkhankulov by split decision on Friday, November 27 at Wrestling Palace, Ufa, Russia.",
+   "The bout: Lightweight, vacant IBF title.",
+   "IBA.PRO 22. Cruz won a split decision (116-110, 116-110, 112-114). Both men were knocked down; Cruz dropped Subkhankulov in rounds 2 and 8."
+  ],
+  "id": "result-2026-11-27-andy-cruz-artur-subkhankulov-andy-cruz-artur-subkhankulov",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "result",
+  "published": "2026-11-30T01:57:21Z"
+ },
+ {
+  "fid": "2026-11-28-agit-kabayel-nelson-hysa",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Kabayel Stops Hysa in Round 2",
+  "sum": "Agit Kabayel beat Nelson Hysa by TKO in round 2.",
+  "tags": [
+   "Agit Kabayel",
+   "Nelson Hysa"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "AGIT KABAYEL VS NELSON HYSA:",
+  "body": [
+   "Agit Kabayel beat Nelson Hysa by TKO in round 2 on Saturday, November 28 at Merkur Spiel-Arena, Düsseldorf, Germany.",
+   "The bout: Heavyweight, title fight."
+  ],
+  "id": "result-2026-11-28-agit-kabayel-nelson-hysa-agit-kabayel-nelson-hysa",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "result",
+  "published": "2026-11-30T01:57:21Z"
+ },
+ {
+  "fid": "2026-12-04-dustin-pague-vs-mike-richman",
+  "c": "bkfc",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Pague vs Richman",
+  "sum": "Dustin Pague and Mike Richman headline Friday, December 4. Times, card and where to watch.",
+  "tags": [
+   "Dustin Pague",
+   "Mike Richman"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "DUSTIN PAGUE VS MIKE RICHMAN",
+  "body": [
+   "Dustin Pague and Mike Richman meet on Friday, December 4 at Giant Center, Hershey, PA.",
+   "The bout: Middleweight, main event.",
+   "Watch on BKFC+. Open the fight card below for the start time where you are.",
+   "Also on the card: Benjamin Moser vs Julian Valencia; Hunter Starner vs Blaine Shutt."
+  ],
+  "id": "preview-2026-12-04-dustin-pague-vs-mike-richman",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-11-30T01:57:21Z"
+ },
+ {
+  "fid": "2026-12-04-aaron-mckenna-jevgenijs-aleksejevs",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: McKenna vs Aleksejevs",
+  "sum": "Aaron McKenna and Jevgenijs Aleksejevs headline Friday, December 4. Times, card and where to watch.",
+  "tags": [
+   "Aaron McKenna",
+   "Jevgenijs Aleksejevs"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "AARON MCKENNA VS JEVGENIJS A",
+  "body": [
+   "Aaron McKenna and Jevgenijs Aleksejevs meet on Friday, December 4 at The Venue, Riyadh, Saudi Arabia.",
+   "The bout: title fight.",
+   "Open the fight card below for the start time where you are."
+  ],
+  "id": "preview-2026-12-04-aaron-mckenna-jevgenijs-aleksejevs",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-11-30T01:57:21Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Benavidez vs Cieślak",
+  "sum": "David Benavidez and Michał Cieślak headline Saturday, December 5. Times, card and where to watch.",
+  "tags": [
+   "David Benavidez",
+   "Michał Cieślak"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "DAVID BENAVIDEZ VS MICHAŁ CI",
+  "body": [
+   "David Benavidez (32-0) and Michał Cieślak (28-2) meet on Saturday, December 5 at Desert Diamond Arena, Glendale, AZ.",
+   "The bout: Cruiserweight, WBA, WBO and WBC titles.",
+   "Watch on PPV. Open the fight card below for the start time where you are.",
+   "Also on the card: Vergil Ortiz Jr. vs Brian Mendoza (Middleweight); Elijah Garcia vs Thomas O’Toole (Super middleweight); Luis Nunez vs Toshiki Shimomachi (Title eliminator)."
+  ],
+  "id": "preview-ben",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-11-30T01:57:21Z"
+ },
+ {
+  "fid": "2026-12-05-ufc-fight-night-adesanya-vs-m",
+  "c": "ufc",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Adesanya vs Magomedov",
+  "sum": "Adesanya and Magomedov headline Saturday, December 5. Times, card and where to watch.",
+  "tags": [
+   "Adesanya",
+   "Magomedov"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "UFC FIGHT NIGHT: ADESANYA VS",
+  "body": [
+   "Adesanya and Magomedov meet on Saturday, December 5 at Venue TBA.",
+   "Watch on Paramount+. Open the fight card below for the start time where you are."
+  ],
+  "id": "preview-2026-12-05-ufc-fight-night-adesanya-vs-m",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-11-30T01:57:21Z"
+ },
+ {
+  "fid": "2026-12-05-walker-rocha",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Walker vs Rocha",
+  "sum": "Walker and Rocha headline Saturday, December 5. Times, card and where to watch.",
+  "tags": [
+   "Walker",
+   "Rocha"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "WALKER VS ROCHA",
+  "body": [
+   "Walker and Rocha meet on Saturday, December 5 at Civic Hall, Wolverhampton, UK.",
+   "Open the fight card below for the start time where you are."
+  ],
+  "id": "preview-2026-12-05-walker-rocha",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-11-30T01:57:21Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Garcia Says He Can Exploit Ennis And Haney's Defense",
+  "sum": "Ryan Garcia dismisses the defense of Jaron Ennis and Devin Haney and says he could take advantage of both. Ennis, asked about Haney, says he has no thoughts.",
+  "tags": [
+   "Ryan Garcia",
+   "Jaron Ennis",
+   "Devin Haney"
+  ],
+  "q": "I know I could take advantage of both of those guys.",
+  "who": "Ryan Garcia",
+  "ctx": "Interview clip shared by FightHype",
+  "ev": "GARCIA VS ENNIS / HANEY",
+  "body": [
+   "Ryan Garcia says his own defense gets underrated and everyone else's gets overrated. He argues he is rarely marked up, even in 12-round fights, and that the shots that have hurt him were clean ones. He names Luke Campbell as one fighter who dropped him with a great shot, and says he got right back up.",
+   "He then turns to two of the sport's top names. Garcia says Boots Ennis and Devin Haney are given too much credit, saying of one of them “I don't think his defense is good.” He adds that he could take advantage of both.",
+   "The same clip includes Ennis fielding questions separately. Asked about Haney saying he wants to move up to 154 once he is undisputed champion at 147, Ennis says he has no thoughts on it and is not worried about any of these guys. Ennis does not respond to Garcia in the clip.",
+   "Why it matters: Garcia is putting two of the best-known names in the sport on notice. Neither Garcia nor Ennis has a fight with the other on the schedule, so this stays talk for now."
+  ],
+  "id": "garcia-says-he-can-exploit-ennis-and-haney-s-defense-3dadix",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=3dAdIxV5-D4&t=123s",
+  "clip": "https://www.youtube.com/watch?v=3dAdIxV5-D4",
+  "vid": "3dAdIxV5-D4",
+  "published": "2026-11-30T01:54:51.334525Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Benavidez Calls Cieslak A Champion But Warns Of The Monster",
+  "sum": "Benavidez says he respects Cieslak and expects a tough night, but promises his Monster side shows up if it gets hard.",
+  "tags": [
+   "Benavidez",
+   "Cieslak"
+  ],
+  "q": "I come ready for whoever. It doesn't matter who it is.",
+  "who": "David Benavidez",
+  "ctx": "Pre-fight press event, shown in a Boxing Insider camp video",
+  "ev": "BENAVIDEZ VS CIESLAK",
+  "body": [
+   "David Benavidez says he is deep into camp for his Dec 5 fight with Michal Cieslak. At the press event he said he had about 13 weeks of training done with another five to go.",
+   "He called Cieslak a great fighter and a champion who knows this is a big opportunity, and said he expects him to come ready. Benavidez says he is leaving nothing to chance and sees himself becoming a unified champion at cruiserweight.",
+   "Cieslak joined the event by video call, with the sound cutting out, and sounded confident. He praised Benavidez as a great fighter who throws a lot of punches. Benavidez answered with respect, saying “he's at this level for a reason,” but warned that if Cieslak wants to give him a hard time, his Monster side comes out.",
+   "Why it matters: Both men are talking respectfully, but Benavidez is clearly planning to turn any hard moments into a finish. A win keeps his bigger cruiserweight plans alive."
+  ],
+  "id": "benavidez-calls-cieslak-a-champion-but-warns-of-the-monster--hoxfe",
+  "src": "Boxing Insider",
+  "url": "https://www.youtube.com/watch?v=-HoxFEZEs1Y&t=320s",
+  "clip": "https://www.youtube.com/watch?v=-HoxFEZEs1Y",
+  "vid": "-HoxFEZEs1Y",
+  "published": "2026-11-30T01:54:51.334525Z"
+ },
+ {
   "fid": null,
   "c": "boxing",
   "mood": "Respect",
