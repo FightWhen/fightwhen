@@ -4,8 +4,9 @@ Checks the YouTube channels in channels.json for new videos, reads their
 transcripts, and asks Claude to write a short news story when a video has
 something fans care about. Every exact quote is checked against the
 transcript before a story is kept. New stories go into site/data/stories.json
-through a pull request you approve (or straight to the site if AUTO_PUBLISH
-is "true").
+straight to the site when they are safe (every quote checked, no claim about a
+card change or injury), and through a pull request you approve otherwise.
+Set the repository variable AUTO_PUBLISH to "false" to send everything for review.
 """
 
 import datetime as dt
@@ -443,28 +444,34 @@ def main():
             log(f"  rejected, quote not found in transcript: {bad[0][:80]}")
             continue
         story = clean(story, video, fights)
+        # Safe to publish by itself: quotes verified above, and it makes no claim that
+        # changes a fight (card changes and injuries always wait for a person).
+        story["_review"] = bool(result.get("schedule_alert")) or story["mood"] in ("Card change", "Injury")
         new.append(story)
-        log(f"  NEW STORY: {story['h']}")
+        log(f"  NEW STORY{' (needs your OK)' if story['_review'] else ''}: {story['h']}")
         if result.get("schedule_alert"):
             log(f"  ⚠ Schedule check: {result['schedule_alert']}")
 
     state["seen"] = state["seen"][-3000:]
-    state["pending"] = new + state["pending"]
+    auto = os.environ.get("AUTO_PUBLISH", "true") != "false"
+    live = [s for s in new if auto and not s["_review"]]
+    review = [s for s in new if s not in live]
+    for s in new:
+        s.pop("_review", None)
+    published = live + published
+    state["pending"] = review + state["pending"]
+    state["live"] = sorted({s["id"] for s in published})
     state["last_full_run"] = NOW.isoformat().replace("+00:00", "Z")
     save_json(STATE_PATH, state)
+    # stories.json on main = what is live. The workflow builds the review copy from state.
+    save_json(DATA / "stories.json", published)
+    save_json(AGENT / "published_now.json", [{"id": s["id"], "h": s["h"], "src": s["src"]} for s in live])
 
-    if os.environ.get("AUTO_PUBLISH") == "true":
-        save_json(DATA / "stories.json", new + published)
-        state["pending"] = []
-        save_json(STATE_PATH, state)
-    else:
-        # The pull request shows the site with every draft not yet approved.
-        save_json(DATA / "stories.json", state["pending"] + published)
-
-    REPORT_PATH.write_text(
-        "New drafts from the news agent. Merge this pull request to publish "
-        "them. Drafts you don't merge expire after two days.\n\n" + "\n".join(report) + "\n")
-    log(f"{len(new)} new stories, {len(state['pending'])} waiting for approval.")
+    if state["pending"]:
+        REPORT_PATH.write_text(
+            "Stories that need your OK (card changes, injuries, or anything flagged). Merge this pull "
+            "request to publish them. Drafts you don't merge expire after two days.\n\n" + "\n".join(report) + "\n")
+    log(f"{len(live)} published, {len(review)} new for review, {len(state['pending'])} waiting in total.")
 
 
 if __name__ == "__main__":

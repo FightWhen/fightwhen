@@ -1,0 +1,53 @@
+name: Remove a story
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "The story's id (from the 'Published by the robots' issue), or a few words of its headline"
+        required: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: fights-data
+  cancel-in-progress: false
+
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Take it down
+        env:
+          STORY: ${{ inputs.id }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          path = "site/data/stories.json"
+          want = os.environ["STORY"].strip().lower()
+          stories = json.load(open(path))
+          hits = [s for s in stories if s["id"].lower() == want] or [s for s in stories if want in s["h"].lower()]
+          if len(hits) != 1:
+              print(f"Found {len(hits)} matching stories; nothing removed. Use the exact id.")
+              for s in hits[:10]:
+                  print(" -", s["id"], "|", s["h"])
+              sys.exit(1)
+          stories = [s for s in stories if s["id"] != hits[0]["id"]]
+          json.dump(stories, open(path, "w"), ensure_ascii=False, indent=1)
+          open(path, "a").write("\n")
+          print("Removed:", hits[0]["h"])
+          PY
+          git config user.name "fightwhen-agent"
+          git config user.email "fightwhen-agent@users.noreply.github.com"
+          git add site/data/stories.json
+          git commit -m "Remove a story: ${STORY}"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
+
+      - name: Publish the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml
