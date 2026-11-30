@@ -1,5 +1,32 @@
 [
  {
+  "fid": "2027-01-16-rodriguez-garcia",
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Robert Garcia Offers Raymond Muratalla to Tank Davis",
+  "sum": "BoxingScene reports that Robert Garcia has offered Raymond Muratalla to Tank Davis following a call out tied to Bam Rodriguez.",
+  "tags": [
+   "Robert Garcia",
+   "Raymond Muratalla",
+   "Tank Davis",
+   "Bam Rodriguez"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that Robert Garcia has offered Raymond Muratalla to Tank Davis. The offer follows a call out tied to Bam Rodriguez.",
+   "The item does not give details on terms, dates or whether a bout has been agreed, so no fight is confirmed here."
+  ],
+  "id": "brief-robert-garcia-offers-raymond-muratalla-to-tank-davis-cd5f0c",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/robert-garcia-offers-raymond-muratall-to-tank-davis-after-bam-rodriguez-call-out",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-11-30T06:50:43Z"
+ },
+ {
   "fid": "2026-11-27-andy-cruz-artur-subkhankulov",
   "c": "boxing",
   "mood": "Result",
