@@ -1,5 +1,33 @@
 [
  {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Respect",
+  "h": "Stirling Would Fight Ulberg If Bareman Gives The Green Light",
+  "sum": "Navajo Stirling says he would fight teammate Carlos Ulberg if coach Eugene Bareman approved. Until then, he is staying loyal and staying out of the drama.",
+  "tags": [
+   "Navajo Stirling",
+   "Carlos Ulberg",
+   "Eugene Bareman"
+  ],
+  "q": "I'm loyal. I'm loyal to Eugene and whatever he's told me, I've always said yes.",
+  "who": "Navajo Stirling",
+  "ctx": "Interview on The MMA Hour with Ariel Helwani",
+  "ev": "STIRLING ON ULBERG",
+  "body": [
+   "Navajo Stirling says he would fight Carlos Ulberg if their coach, Eugene Bareman, said it was fine. Asked directly, he agreed he would do it if Bareman gave the okay. He also said he thinks Ulberg would feel the same.",
+   "The host framed it around Bareman's stance that teammates don't fight, and said Stirling had been silent at the press conference. Stirling said the three of them met separately and together and all agreed. He said he is “peace with the way everything's working out”.",
+   "Stirling also pushed back on fans and other fighters telling him to leave his gym. He said there is no gym like City Kickboxing. He said he will “fight anyone, brother,” but says he will keep following Bareman's plan. He wouldn't say whether that plan involves Ulberg moving up, only \"see what happens.\" He wants to watch Ulberg fight first before choosing his own next move, and he has had no word from the UFC about 2027.",
+   "Why it matters: The light heavyweight champion and the division's hottest contender train together. The only thing standing between them is a coaching decision, so any change in Bareman's stance would reshape the title picture."
+  ],
+  "id": "stirling-would-fight-ulberg-if-bareman-gives-the-green-light-cupdqi",
+  "src": "The MMA Hour",
+  "url": "https://www.youtube.com/watch?v=CUpdqilOHac&t=1479s",
+  "clip": "https://www.youtube.com/watch?v=CUpdqilOHac",
+  "vid": "CUpdqilOHac",
+  "published": "2026-11-30T23:40:06.695302Z"
+ },
+ {
   "fid": "2026-12-05-ufc-fight-night-adesanya-vs-m",
   "c": "ufc",
   "mood": "Calm before the storm",
