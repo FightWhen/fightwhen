@@ -1,5 +1,30 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Card change",
+  "h": "Vergil Ortiz Jnr Signs Agreement to Fight Jermell Charlo",
+  "sum": "Vergil Ortiz Jnr has signed an agreement to fight Jermell Charlo, according to BoxingScene.",
+  "tags": [
+   "Vergil Ortiz Jnr",
+   "Jermell Charlo"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that Vergil Ortiz Jnr has signed an agreement to fight Jermell Charlo.",
+   "The report does not give a date, venue or weight class for the bout."
+  ],
+  "id": "brief-vergil-ortiz-jnr-signs-agreement-to-fight-jermell-charlo-76c2d7",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/vergil-ortiz-jnr-signs-agreement-to-fight-jermell-charlo",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-11-30T14:58:19Z"
+ },
+ {
   "fid": "2026-12-18-chase-demoor-vs-andrei-arlovs",
   "c": "misfits",
   "mood": "Bad blood",
