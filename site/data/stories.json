@@ -1,5 +1,91 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Sanchez Says De La Hoya And Marquez Are Jealous Of Canelo",
+  "sum": "Trainer Abel Sanchez calls Canelo the face of boxing, accuses De La Hoya and Marquez of jealousy, and weighs in on a possible Crawford rematch.",
+  "tags": [
+   "Abel Sanchez",
+   "Canelo",
+   "De La Hoya",
+   "Crawford"
+  ],
+  "q": "He's doing good and they're not no longer in the spotlight.",
+  "who": "Abel Sanchez, trainer",
+  "ctx": "Interview with FightHype's Frankie Martinez",
+  "ev": "SANCHEZ ON CANELO",
+  "body": [
+   "Trainer Abel Sanchez told FightHype that Canelo is the face of boxing right now. He said Canelo is the one making the most money and the one driving the headlines, even as a late-career fighter who has to pick his fights carefully. Sanchez added that he thinks his side beat Canelo twice, but admires that you never hear anything bad about him in the news.",
+   "Asked about Oscar De La Hoya's list of the greatest Mexican fighters, Sanchez said a couple of fighters have jealous feelings toward Canelo. He named Marquez and De La Hoya, and said they are no longer in the spotlight while Canelo is winning and making money.",
+   "On a possible rematch with Crawford, Sanchez pointed out that Crawford is still inactive. He said that could mean some rust, which might help Canelo. But he was careful not to oversell it: “Crawford's a hell of a fighter, man.” He also said “It's going to be difficult to beat Crawford.”",
+   "Why it matters: A respected trainer is publicly accusing two Mexican boxing names of envy, and he is framing a Crawford rematch as one where Canelo's best hope is a rusty opponent. No rematch is confirmed in the video."
+  ],
+  "id": "sanchez-says-de-la-hoya-and-marquez-are-jealous-of-canelo-tz_lxi",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=Tz_LXicQ_U0&t=213s",
+  "clip": "https://www.youtube.com/watch?v=Tz_LXicQ_U0",
+  "vid": "Tz_LXicQ_U0",
+  "published": "2026-12-01T22:19:37.203092Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Garcia Turns Down Inoue Offer, Says Money Isn't Close To Double",
+  "sum": "Robert Garcia says the offer for Bam to face Inoue came with a take-it-or-leave-it deadline and was nowhere near the payday it was billed as. He's moving on.",
+  "tags": [
+   "Robert Garcia",
+   "Naoya Inoue",
+   "Bam"
+  ],
+  "q": "him trying to say that this is you either now or never. Then then then it's a never. Who cares?",
+  "who": "Robert Garcia",
+  "ctx": "Interview posted by Pro Box TV",
+  "ev": "GARCIA VS INOUE OFFER",
+  "body": [
+   "Robert Garcia says the offer to fight Naoya Inoue, which came through Eddie Hearn and Maxum, was not reasonable and not what his fighter deserves. He says he understands Hearn and Maxum are doing their jobs, but the numbers did not work.",
+   "Garcia says his side was told it was a now-or-never situation and that Bam could not take another fight first. He had wanted a fight at 118 in November or December before a bigger date in March. In his words, the offer was described as double what Bam has ever made, but it was “Not even close to double what BAM has ever made”. He adds that the promoter takes a cut of at least 20%.",
+   "Garcia says it is “not worth it for us” to even negotiate, so his camp is walking away. He says Bam is happy at 118 and will move to 122 only when it makes sense, not because someone is forcing the move.",
+   "Why it matters: Talks over an Inoue fight for Bam have stalled over money and timing. Garcia says the door is shut unless the terms and the schedule change."
+  ],
+  "id": "garcia-turns-down-inoue-offer-says-money-isn-t-close-to-doub-vi7n58",
+  "src": "Pro Box TV",
+  "url": "https://www.youtube.com/watch?v=vI7n58LA8N4&t=133s",
+  "clip": "https://www.youtube.com/watch?v=vI7n58LA8N4",
+  "vid": "vI7n58LA8N4",
+  "published": "2026-12-01T22:19:37.203092Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Bakole Picks Fury Over Joshua In Lopsided 80-20 Prediction",
+  "sum": "Co-main event fighter Martin Bakole says Fury is a heavy favorite over Joshua and gives Joshua only a slim chance of changing that.",
+  "tags": [
+   "Martin Bakole",
+   "Tyson Fury",
+   "Anthony Joshua",
+   "Deontay Wilder"
+  ],
+  "q": "But I don't see even 5050. No, it's 8020.",
+  "who": "Martin Bakole",
+  "ctx": "Interview with MMA Junkie's Jero Guerra",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Martin Bakole fights Deontay Wilder on the same Fury vs Joshua card on December 11. Asked for his prediction for the main event, he picked Fury without hesitation.",
+   "Bakole said, “Tyson is going to win the fight.” He didn't see the fight as close and put the split at 80-20 in Fury's favor.",
+   "He left Joshua one path, saying it would take “only if AJ surprise us with big punch.” His full line on how the fight ends was hard to follow in the captions, so no method is quoted here.",
+   "Why it matters: Bakole will be in the ring right before the main event, and he is leaning heavily toward Fury in a fight many fans see as close."
+  ],
+  "id": "bakole-picks-fury-over-joshua-in-lopsided-80-20-prediction-zgvedk",
+  "src": "MMA Junkie",
+  "url": "https://www.youtube.com/watch?v=ZGVedK2vhFs&t=826s",
+  "clip": "https://www.youtube.com/watch?v=ZGVedK2vhFs",
+  "vid": "ZGVedK2vhFs",
+  "published": "2026-12-01T22:19:37.203092Z"
+ },
+ {
   "fid": "2026-12-05-ufc-fight-night-adesanya-vs-m",
   "c": "ufc",
   "mood": "Defiant",

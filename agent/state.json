@@ -839,9 +839,108 @@
   "GX_f35sZkf0",
   "lfBHlA_iJSM",
   "rbRCe4CkA1c",
-  "1prcF_eNEOg"
+  "1prcF_eNEOg",
+  "T0C9Tm5QYzA",
+  "6mtY0j612rM",
+  "tUx4OLPNNsU",
+  "Tz_LXicQ_U0",
+  "juToDZgPCqw",
+  "vI7n58LA8N4",
+  "kfgF6SMPGFA",
+  "xf3xSfq4hMU",
+  "9q__6LFp3Bw",
+  "iD6nyRFt1NY",
+  "wNsox-T-jrY",
+  "ZGVedK2vhFs",
+  "-vrdnVWvCW8",
+  "vP7HmS8DwYU",
+  "z5lVTQyXOFc"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Mind games",
+   "h": "Paro's Promoter Says Haney Camp Is Trying To Rattle Him",
+   "sum": "No Limit's George says Haney's camp changed after the face-off, VADA was requested, and Paro wants Garcia and Lopez next.",
+   "tags": [
+    "Liam Paro",
+    "Devin Haney",
+    "Bill Haney",
+    "Ryan Garcia"
+   ],
+   "q": "I thought it was a way to shut everyone up and to to prove to the world, you know, what he stands for.",
+   "who": "George, Liam Paro's promoter (No Limit)",
+   "ctx": "Interview with FightHype",
+   "ev": "PARO VS HANEY",
+   "body": [
+    "Liam Paro's promoter says the Haney camp's mood shifted at the San Francisco face-off. He claims they expected a smaller man and found Paro looking down on them, and that they have been trying to put him off his fight ever since. He says it hasn't worked and Paro hasn't changed his training.",
+    "On VADA testing, he says Paro's side asked for it when they signed their contract and don't deal with the Haney side of the deal. He says he was surprised Haney didn't do it, and that Paro is ready to be tested any day of the week.",
+    "He has no hard feelings toward Bill Haney and even called him “Bill Haney is great entertainer”. Still, he says Paro's camp will fire straight back if the Haney side comes at them during fight week. Looking past December 19, he wants Ryan Garcia and Lopez. In his words, “We've said yes every time.”",
+    "Why it matters: The VADA dispute is the main sideshow before the Paro-Haney fight, and Paro's promoter is already pitching Garcia and Lopez as the next big fights if he wins."
+   ],
+   "id": "paro-s-promoter-says-haney-camp-is-trying-to-rattle-him-tux4ol",
+   "src": "FightHype",
+   "url": "https://www.youtube.com/watch?v=tUx4OLPNNsU&t=171s",
+   "clip": "https://www.youtube.com/watch?v=tUx4OLPNNsU",
+   "vid": "tUx4OLPNNsU",
+   "published": "2026-12-01T22:19:37.203092Z"
+  },
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Bad blood",
+   "h": "Haney Says He's Levels Above Paro, Who Calls It Cheap Talk",
+   "sum": "Haney and Paro traded barbs at the face-off, clashing over a past sparring session before both said they can stop each other on December 19.",
+   "tags": [
+    "Devin Haney",
+    "Liam Paro"
+   ],
+   "q": "I think that he's a good fighter. I think I'm levels above him.",
+   "who": "Devin Haney",
+   "ctx": "Face-off interview with DAZN Boxing",
+   "ev": "HANEY VS PARO",
+   "body": [
+    "Devin Haney and Liam Paro came face to face ahead of their December 19 title unification at 147 pounds in San Francisco. Haney called Paro a good fighter but said he is levels above him. Paro shrugged it off, saying “Talk's cheap to me” and that fight night is what counts.",
+    "Paro also said he believes he can hurt Haney, saying “I'm confident that I can hurt Devin.” He added that beating Haney would make him a superstar. Haney dismissed the names on Paro's résumé and questioned whether they were elite.",
+    "The sharpest moment came over a past sparring session. The two argued about what happened and whether an injury that scrapped a fight with Robbie Davies Jr. came from it. One called it an old eye injury and told the other to pull up the medical records. The interviewer also pressed them on the Ryan Garcia fight, a positive test and whether PEDs belong in boxing.",
+    "Why it matters: Two welterweight belts are on the line, and the interviewer said the winner could be lined up for a unification fight against the winner of a planned Ryan Garcia vs Teofimo Lopez bout next year. Both men said they can stop the other."
+   ],
+   "id": "haney-says-he-s-levels-above-paro-who-calls-it-cheap-talk-9q__6l",
+   "src": "DAZN Boxing",
+   "url": "https://www.youtube.com/watch?v=9q__6LFp3Bw&t=189s",
+   "clip": "https://www.youtube.com/watch?v=9q__6LFp3Bw",
+   "vid": "9q__6LFp3Bw",
+   "published": "2026-12-01T22:19:37.203092Z"
+  },
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Bad blood",
+   "h": "Paro Presses Haney Over VADA Testing Ahead Of Unification Fight",
+   "sum": "Paro says he hasn't accused Haney of anything but wants to know why the Haney camp is balking at VADA testing for their Dec. 19 unification fight.",
+   "tags": [
+    "Liam Paro",
+    "Devin Haney",
+    "Bill Haney"
+   ],
+   "q": "if you got nothing to hide, I don't understand why there's no signature on the piece of paper",
+   "who": "Liam Paro",
+   "ctx": "Interview on The Ariel Helwani Show",
+   "ev": "PARO VS HANEY",
+   "body": [
+    "IBF welterweight champion Liam Paro says a social media storm over drug testing came from one simple question: why did Haney's side change course on VADA? He insists nobody has accused anyone of anything, and says one signature could have fixed it.",
+    "Paro says that as of Dec. 1, his team's understanding is that the Haney camp has not signed up with VADA. He says Devin Haney tweeted that this would be his 14th straight fight with VADA testing, then Bill Haney said a day later they would not take part. Paro says that is not the same story from the same team. Helwani read out a Haney tweet claiming he enrolled two days earlier, and Paro called that an attempt to change the narrative.",
+    "Asked directly whether he thinks Haney is taking PEDs, Paro said he doesn't know and it is for commission testing and VADA to find out. He says he is enrolled with VADA and has been tested once since arriving in America. The fight goes ahead either way: “Fighters fight,” he said, adding that he hopes the commission tests Haney before the bout.",
+    "Why it matters: The testing row has put extra heat on a fight that was already big, with two welterweight belts on the line in San Francisco. Whether Haney's camp enrolls in VADA before Dec. 19 is now the story to watch."
+   ],
+   "id": "paro-presses-haney-over-vada-testing-ahead-of-unification-fi-vp7hms",
+   "src": "The MMA Hour",
+   "url": "https://www.youtube.com/watch?v=vP7HmS8DwYU&t=584s",
+   "clip": "https://www.youtube.com/watch?v=vP7HmS8DwYU",
+   "vid": "vP7HmS8DwYU",
+   "published": "2026-12-01T22:19:37.203092Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -962,7 +1061,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-01T20:38:26.310167Z",
+ "last_full_run": "2026-12-01T22:19:37.203092Z",
  "last_search": "2026-12-01T20:38:26.310167Z",
  "live": [
   "adesanya-says-shackles-are-off-ahead-of-magomedov-fight-y19ywv",
@@ -972,6 +1071,7 @@
   "arlovski-accuses-bkfc-of-ignoring-agreement-on-treatment-cos-5rwdft",
   "atlas-says-cruz-clearly-won-questions-split-decision-in-russ-zym5yx",
   "atlas-says-hysa-won-t-last-the-night-against-kabayel-yvg79u",
+  "bakole-picks-fury-over-joshua-in-lopsided-80-20-prediction-zgvedk",
   "bakole-replaces-opetaia",
   "benavidez-bigger-fight",
   "benavidez-calls-cieslak-a-champion-but-warns-of-the-monster--hoxfe",
@@ -1001,6 +1101,7 @@
   "gallagher-expects-fury-joshua-to-end-in-a-stoppage-ejnbmi",
   "garbrandt-says-he-s-moving-on-from-ufc-after-12-years-97s8wg",
   "garcia-says-he-can-exploit-ennis-and-haney-s-defense-3dadix",
+  "garcia-turns-down-inoue-offer-says-money-isn-t-close-to-doub-vi7n58",
   "garry-slams-dana-white-for-spinning-makhachev-loss-negativel-3toade",
   "haney-camp-stops-pushing-voluntary-testing-before-december-1-wfbdau",
   "hearn-accuses-dana-white-of-mocking-british-fans-over-fury-j-nitkug",
@@ -1055,6 +1156,7 @@
   "richman-believes-he-can-put-pague-away-in-hershey-main-event-g36pne",
   "richman-sees-pague-fight-ending-in-stoppage-or-decision-rlhybt",
   "romero-says-he-s-ducking-nobody-eyes-ortiz-showdown-xg8eux",
+  "sanchez-says-de-la-hoya-and-marquez-are-jealous-of-canelo-tz_lxi",
   "sanchez-says-haney-thinks-he-s-bigger-than-boxing-over-vada-zv_rgc",
   "sauerland-offers-hearn-and-white-10-million-each-to-fight-fnz0l_",
   "sauerland-will-call-froch-if-kessler-wants-trilogy-fight-2kaqh3",
