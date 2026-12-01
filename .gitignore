@@ -19,3 +19,4 @@ site/cal/
 site/fight/**/fight.ics
 agent/published_now.json
 agent/last_run.md
+site/es/
