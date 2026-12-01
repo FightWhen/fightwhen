@@ -216,6 +216,10 @@ def page(f, stories, bars, others, image=None):
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
     if result:
         ld["eventStatus"] = "https://schema.org/EventScheduled"
+    es_path = f"/es/pelea/{page_slug(f)}/" if f["d"] >= ES_SINCE else ""
+    hreflang = (f'\n<link rel="alternate" hreflang="en" href="{e(url)}"><link rel="alternate" hreflang="es" href="{BASE}{es_path}">'
+                f'<link rel="alternate" hreflang="x-default" href="{e(url)}">') if es_path else ""
+    es_link = f'<a class="lang" href="{es_path}" hreflang="es" lang="es">Español</a>' if es_path else ""
     title_tag = '<span class="belt">Title fight</span>' if TITLE_RE.search((f.get("t") or "") + " " + (f.get("u") or "")) else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -224,7 +228,7 @@ def page(f, stories, bars, others, image=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{e(url)}">
+<link rel="canonical" href="{e(url)}">{hreflang}
 <meta name="theme-color" content="#0F0E0C">
 <meta property="og:type" content="website"><meta property="og:site_name" content="FightWhen">
 <meta property="og:url" content="{e(url)}"><meta property="og:title" content="{e('What time is ' + name + '?')}">
@@ -235,10 +239,10 @@ def page(f, stories, bars, others, image=None):
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(faq, ensure_ascii=False)}</script>
-<style>{CSS}</style>
+<style>{CSS}{LANG_CSS}</style>
 </head>
 <body>
-<nav><div class="wrap"><a class="logo" href="/">{LOGO}<span>Fight<b>When</b></span></a><a class="all" href="/#fight-{e(f['id'])}">All fights</a></div></nav>
+<nav><div class="wrap"><a class="logo" href="/">{LOGO}<span>Fight<b>When</b></span></a>{es_link}<a class="all" href="/#fight-{e(f['id'])}">All fights</a></div></nav>
 <main class="wrap">
 <p class="kick">{e(sport)}{' · ' + e(f['t']) if f.get('t') else ''}</p>
 <h1>{e(h1)}</h1>
@@ -257,7 +261,7 @@ def page(f, stories, bars, others, image=None):
 <p class="muted foot">Times are shown in your own time zone once the page loads. Ring walks are estimates and move with the undercard. Every detail is confirmed by two sources before it goes live. <a href="/">FightWhen</a> · When’s the fight?</p>
 {SITENAV}
 </main>
-<script>{JS}</script>
+<script>{JS}</script>{lang_js(es_path)}
 </body>
 </html>
 """
@@ -351,6 +355,15 @@ def prerender_home(fights, stories, today):
                             ".pre a{color:#F2EBDD;text-decoration:none}</style>", 1)
     if 'class="sitenav"' not in html and SITENAV:
         html = html.replace("</div></footer>", SITENAV.replace('class="sitenav"', 'class="sitenav" style="display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:14px"') + "</div></footer>", 1)
+    if 'hreflang="es"' not in html:
+        html = html.replace("<title>", f'<link rel="alternate" hreflang="en" href="{BASE}/"><link rel="alternate" hreflang="es" href="{BASE}/es/">'
+                            f'<link rel="alternate" hreflang="x-default" href="{BASE}/">\n<title>', 1)
+    if ".langbar{" not in html:
+        html = html.replace("</style>", LANG_CSS + "</style>", 1)
+    if 'href="/es/"' not in html:
+        html = html.replace("</div></footer>", '<p style="margin-top:10px;font-size:14px"><a href="/es/" hreflang="es" lang="es">Español</a></p></div></footer>', 1)
+    if "fw-lang" not in html:
+        html = html.replace("</body>", lang_js("/es/").lstrip("\n") + "\n</body>", 1)
     home.write_text(html)
 
 
@@ -422,6 +435,38 @@ const c=document.querySelector("[data-cd]");if(c){const tick=()=>{const ms=new D
 const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);c.textContent=(d?d+"D ":"")+h+"H "+m+"M TO GO"};tick();setInterval(tick,3e4)}}catch(e){}})();
 """
 
+# Spanish speakers (by browser language or time zone) get a one-tap offer of the Spanish page.
+# No forced redirect: the choice is remembered, and English stays the default for everyone else.
+ES_ZONES = ("America/Mexico_City", "America/Monterrey", "America/Guadalajara", "America/Tijuana", "America/Cancun",
+            "America/Merida", "America/Chihuahua", "America/Hermosillo", "America/Mazatlan", "America/Bogota",
+            "America/Lima", "America/Santiago", "America/Caracas", "America/Guatemala", "America/El_Salvador",
+            "America/Tegucigalpa", "America/Managua", "America/Costa_Rica", "America/Panama", "America/Guayaquil",
+            "America/La_Paz", "America/Asuncion", "America/Montevideo", "America/Santo_Domingo", "America/Havana",
+            "America/Puerto_Rico", "Europe/Madrid", "Atlantic/Canary", "Africa/Ceuta")
+LANG_JS = """
+(()=>{try{const to="__ES__";if(!to||localStorage.getItem("fw-lang")==="en")return;
+const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"",lg=(navigator.languages||[navigator.language||""]).join(",").toLowerCase();
+const es=/(^|,)es\b/.test(lg)||__ZONES__.includes(tz)||tz.startsWith("America/Argentina/");if(!es)return;
+const b=document.createElement("div");b.className="langbar";b.lang="es";
+b.innerHTML='<span>¿Prefieres español?</span><a href="'+to+'">Ver en español</a><button type="button" aria-label="Cerrar">×</button>';
+b.querySelector("a").onclick=()=>{try{localStorage.setItem("fw-lang","es")}catch(e){}};
+b.querySelector("button").onclick=()=>{try{localStorage.setItem("fw-lang","en")}catch(e){}b.remove()};
+document.body.appendChild(b)}catch(e){}})();
+""".replace("__ZONES__", json.dumps(list(ES_ZONES)))
+LANG_CSS = (".lang{margin-left:auto;margin-right:14px;color:var(--soft,#A39A86);font-size:14px;text-decoration:none}.lang:hover{color:#F2EBDD}"
+            ".langbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:12px;"
+            "background:#1B1915;border:1px solid #3A3428;border-radius:999px;padding:8px 8px 8px 16px;box-shadow:0 8px 24px rgba(0,0,0,.45);"
+            "font:500 14px Inter,sans-serif;color:#F2EBDD;max-width:calc(100% - 24px)}"
+            ".langbar a{background:#C8102E;color:#fff;text-decoration:none;font-weight:700;padding:7px 14px;border-radius:999px;white-space:nowrap}"
+            ".langbar button{background:none;border:0;color:#A39A86;font-size:20px;line-height:1;cursor:pointer;padding:4px 8px}")
+
+
+def lang_js(es_path):
+    return f"\n<script>{LANG_JS.replace('__ES__', es_path)}</script>" if es_path else ""
+
+
+ES_SINCE = (dt.date.today() - dt.timedelta(days=30)).isoformat()
+
 
 ABOUT = """<!DOCTYPE html>
 <html lang="en">
@@ -488,6 +533,7 @@ def main():
     urls += seo_urls
     (SITE / "about").mkdir(exist_ok=True)
     (SITE / "about" / "index.html").write_text(ABOUT.format(base=BASE, css=CSS, logo=LOGO, mail=CONTACT))
+    images = {}
     for f in fights:
         if not f.get("id") or not f.get("d") or "/" in f["id"]:
             continue
@@ -501,6 +547,8 @@ def main():
             print(f"Share image for {f['id']} failed: {err.__class__.__name__}")
             made = False
         image = f"{BASE}/fight/{path}/share.png" if made else None
+        if image:
+            images[f["id"]] = image
         (d / "index.html").write_text(page(f, stories, bars, others, image))
         urls.append((f"{BASE}/fight/{path}/", today))
         if path != f["id"]:
@@ -511,6 +559,8 @@ def main():
                 f'<!DOCTYPE html><meta charset="utf-8"><link rel="canonical" href="{BASE}/fight/{path}/">'
                 f'<meta http-equiv="refresh" content="0; url=/fight/{path}/"><title>FightWhen</title>'
                 f'<a href="/fight/{path}/">Continue</a>')
+    import es
+    urls += es.build(fights, upcoming, images)
     (SITE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{e(u)}</loc><lastmod>{m}</lastmod></url>\n" for u, m in urls) + "</urlset>\n")

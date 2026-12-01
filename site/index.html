@@ -328,6 +328,8 @@ body.newsmode nav .tabs{background:var(--card2)}
 .pill.on{background:var(--ink);color:#0F0E0C;border-color:var(--ink)}
 .q blockquote,.pq{border-left-color:var(--red)}
 @media(max-width:900px){.nextcard>.nb{grid-template-columns:minmax(0,1fr);padding:12px 14px}.nextcard .cdbox{border-left:0;border-top:2px dashed #0F0E0C;padding:8px 0 0;display:flex;align-items:center;justify-content:space-between}}
+.promise{margin:0 0 12px;color:var(--soft);font-size:14px;line-height:1.45}.promise b{color:#F2EBDD;font-weight:600}
+@media(max-width:900px){.promise{font-size:13px;margin:2px 0 10px}}
 .ttl{display:inline-block;font:600 9px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#0F0E0C;background:var(--gold);padding:3px 5px;border-radius:3px;margin-left:8px;vertical-align:2px}.nstory{color:var(--gold)!important}.fnews a::after{color:var(--gold)}.fnews a:hover,.fnews a:focus-visible{color:var(--gold)}
 .clip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .clip .play{position:absolute;left:50%;top:50%;width:64px;height:44px;margin:-22px 0 0 -32px;border-radius:12px;background:rgba(15,14,12,.82)}
@@ -358,7 +360,7 @@ a.clip:hover .play{background:var(--red)}
 <div class="cdbox"><span class="cd" id="nb-cd"></span><small>until ringwalks</small></div>
 </div></div></div></section>
 
-<div data-home class="filters pad"><div class="wrap"><div class="pills" id="chips" role="group" aria-label="Choose which sports to show"></div></div></div>
+<div data-home class="filters pad"><div class="wrap"><p class="promise">Start times in your time zone, where to watch, and results. <b>Double-checked before anything goes live.</b></p><div class="pills" id="chips" role="group" aria-label="Choose which sports to show"></div></div></div>
 
 
 <main data-home class="split wrap pad">
