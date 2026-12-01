@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-01T02:22:55.462036+00:00",
+ "_last_full_run": "2026-12-01T04:29:34.759431+00:00",
  "wiki-ufc": {
   "fp": "7f873667aab8967a",
   "events": [
@@ -414,34 +414,12 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "pfl": {
-  "fp": "53cd606cd452b915",
+  "fp": "54350914c4dbbcc0",
   "events": [
-   {
-    "name": "PFL Dubai",
-    "date": "2026-12-01",
-    "start_utc": null,
-    "venue": null,
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "pfl"
-   },
-   {
-    "name": "PFL San Juan",
-    "date": "2026-12-01",
-    "start_utc": null,
-    "venue": null,
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "pfl"
-   },
    {
     "name": "PFL MENA 12",
     "date": "2026-12-11",
-    "start_utc": null,
+    "start_utc": "2026-12-11T14:00:00Z",
     "venue": "Dhahran Expo, Khobar, Saudi Arabia",
     "broadcaster": null,
     "price": null,
@@ -470,9 +448,31 @@
     "status": "scheduled",
     "bouts": [],
     "c": "pfl"
+   },
+   {
+    "name": "PFL Dubai",
+    "date": "2026-12-01",
+    "start_utc": null,
+    "venue": null,
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "pfl"
+   },
+   {
+    "name": "PFL San Juan",
+    "date": "2026-12-01",
+    "start_utc": null,
+    "venue": null,
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "pfl"
    }
   ],
-  "checked": "2026-12-01T00:09:59.904889+00:00"
+  "checked": "2026-12-01T04:29:34.759431+00:00"
  },
  "one": {
   "fp": "0f7f1c627d63e651",
@@ -587,7 +587,7 @@
   "checked": "2026-11-30T15:29:41.410479+00:00"
  },
  "matchroom": {
-  "fp": "ef322e7fa018c699",
+  "fp": "234b2994e2707a13",
   "events": [
    {
     "name": "Walker VS Rocha",
@@ -716,7 +716,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-01T02:22:55.462036+00:00"
+  "checked": "2026-12-01T04:29:34.759431+00:00"
  },
  "pbc": {
   "fp": "bccb8620d384c950",
@@ -1205,5 +1205,89 @@
   "fp": "e78cb63381b98e05",
   "bouts": [],
   "checked": "2026-11-29T03:12:04.654226+00:00"
+ },
+ "mvp": {
+  "fp": "1828eca7eb40cf37",
+  "events": [
+   {
+    "name": "Paul vs. Doumbé",
+    "date": "2026-12-24",
+    "start_utc": null,
+    "venue": "Coca-Cola Arena, Dubai, UAE",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [
+     {
+      "a": "Paul",
+      "b": "Doumbé",
+      "weight": null,
+      "title": false
+     }
+    ],
+    "c": "boxing"
+   },
+   {
+    "name": "Serrano vs Falzon",
+    "date": "2027-01-09",
+    "start_utc": null,
+    "venue": "Coliseo de Puerto Rico, San Juan, Puerto Rico",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [
+     {
+      "a": "Serrano",
+      "b": "Falzon",
+      "weight": null,
+      "title": false
+     }
+    ],
+    "c": "boxing"
+   },
+   {
+    "name": "MVPW 09 - Dubois vs Han",
+    "date": "2027-02-20",
+    "start_utc": null,
+    "venue": "GECU Arena at the Don Haskins Center, El Paso, TX",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [
+     {
+      "a": "Dubois",
+      "b": "Han",
+      "weight": null,
+      "title": false
+     }
+    ],
+    "c": "boxing"
+   }
+  ],
+  "checked": "2026-12-01T04:29:34.759431+00:00"
+ },
+ "boxxer": {
+  "fp": "023fe638f55777fe",
+  "events": [
+   {
+    "name": "AZIM VS Valenzuela",
+    "date": "2026-12-04",
+    "start_utc": null,
+    "venue": "Copper Box Arena, London",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [
+     {
+      "a": "Adam Azim",
+      "b": "Gabriel Gollaz Valenzuela",
+      "weight": "super lightweight",
+      "title": false
+     }
+    ],
+    "c": "boxing"
+   }
+  ],
+  "checked": "2026-12-01T04:29:34.759431+00:00"
  }
 }
