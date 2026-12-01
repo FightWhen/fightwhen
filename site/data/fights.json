@@ -213,6 +213,31 @@
   ]
  },
  {
+  "id": "2026-12-04-hasanboy-dusmatov-roderick-bautista",
+  "c": "boxing",
+  "d": "2026-12-04",
+  "day": "Fri",
+  "f": "Hasanboy Dusmatov vs Roderick Bautista: IBA President’s Cup finals",
+  "t": "title fight",
+  "v": "Sinan Erdem Dome, Istanbul",
+  "w": "TBA",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "Hasanboy Dusmatov",
+      "",
+      "Roderick Bautista",
+      "",
+      "title fight"
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "ben",
   "c": "boxing",
   "d": "2026-12-05",
