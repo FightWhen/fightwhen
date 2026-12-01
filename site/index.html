@@ -93,16 +93,15 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
 .met{font-family:Anton,Impact,sans-serif;font-size:24px;line-height:1;color:var(--ink,#F2EBDD);white-space:nowrap;letter-spacing:.01em}
 .met small{display:block;font-family:Inter,system-ui,sans-serif;font-size:10px;font-weight:600;letter-spacing:.1em;color:var(--soft);margin-top:4px;text-transform:uppercase}
 .met.tbd{font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--soft)}
-.after{margin-top:22px;display:grid;gap:14px}
-.ablk{border:1px solid #2A261D;border-radius:14px;padding:16px 18px}
-.ablk h3{margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);font-weight:600}
-.ablk ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.ablk li a{color:#F2EBDD;text-decoration:none;font-weight:600}.ablk li a:hover{text-decoration:underline}
-.ablk li span{display:block;color:var(--soft);font-size:13px;font-weight:400}
-.ablk .chips{display:flex;flex-wrap:wrap;gap:8px}
-.ablk .chips a{border:1px solid #3A352C;border-radius:99px;padding:6px 12px;color:#F2EBDD;text-decoration:none;font-size:13px;font-weight:600}
-.ablk .chips a:hover{border-color:#F2EBDD}
-.ablk p{margin:0 0 10px;color:var(--soft);font-size:14px}
+.calall{position:relative;margin-left:auto}
+.calbtn{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--gold,#D9A441);border-radius:99px;background:transparent;color:#F2EBDD;font:600 13px Inter,system-ui,sans-serif;padding:7px 12px;cursor:pointer}
+.calmenu{position:absolute;right:0;top:calc(100% + 8px);z-index:20;width:260px;background:#1B1915;border:1px solid #3A352C;border-radius:14px;padding:14px;display:grid;gap:8px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.calmenu[hidden]{display:none}.calmenu p{margin:0 0 4px;color:var(--soft);font-size:13px;line-height:1.45}
+.calmenu a{display:block;text-align:center;border:1px solid #3A352C;border-radius:99px;padding:9px;color:#F2EBDD;text-decoration:none;font-weight:600;font-size:14px}.calmenu a:hover{border-color:#F2EBDD}
+.foldli{list-style:none}.fold{width:100%;display:flex;align-items:center;gap:8px;background:#16140F;border:1px solid #2A261D;border-radius:14px;padding:12px 16px;color:#F2EBDD;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;text-align:left}
+.fold .fc{color:var(--soft);font-weight:500}.fold .fa{margin-left:auto;color:var(--soft)}.fold.later{justify-content:center;border-radius:99px;background:transparent}.fold:hover{border-color:#F2EBDD}
+.rows li.past .rowbtn{background:#141310}.rows li.past .fight{color:#D8D0C0}
+.rwon{color:#7BC47F;font-weight:700;font-size:15px;text-align:right;line-height:1.2}.rwon small{display:block;color:var(--soft);font-weight:500;font-size:12px}
 .net.watch{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border:1px solid var(--gold);border-radius:999px}.net.watch svg{color:var(--gold)}.net.tbd{color:var(--soft);font-weight:500}
 .fbars{margin:14px 0 4px;padding-top:12px;border-top:1px solid var(--line)}.fbars .lab{display:block;font:600 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}.fbars p{margin:4px 0;font-size:14px}.fbars small{color:var(--soft)}.fbars a{color:var(--gold);font-weight:600}
 .live{background:var(--red);color:#fff;font:700 11px/1 Inter,sans-serif;padding:5px 8px;border-radius:6px;animation:blink 1.2s steps(2) infinite}
@@ -260,6 +259,7 @@ nav .tabs[hidden]{display:none}
 .tabs button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .split{grid-template-columns:minmax(0,1fr);padding-top:12px}
 .split .head{display:none}
+.split #sched .head{display:flex;border:0;padding:0;margin:0 0 10px}.split #sched .head h2,.split #sched-count{display:none}
 .hl:not([hidden]){display:flex;gap:10px;align-items:center;margin:0 0 12px;padding:11px 14px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--yel);border-radius:12px;text-decoration:none;color:var(--ink)}
 .hl b{flex:none;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--yel)}
 .hl span{flex:1;font-weight:600;font-size:14px;line-height:1.3;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
@@ -352,10 +352,9 @@ a.clip:hover .play{background:var(--red)}
 
 <main data-home class="split wrap pad">
 <section class="col" id="sched" role="tabpanel" aria-labelledby="tab-sched">
-<div class="head"><h2>Schedule</h2><span id="sched-count"></span></div>
+<div class="head"><h2>Schedule</h2><span id="sched-count"></span><div class="calall"><button type="button" class="calbtn" id="calbtn" aria-expanded="false" aria-controls="calmenu"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg> Add all to calendar</button><div class="calmenu" id="calmenu" hidden><p>Every fight, in your calendar. Times update by themselves. To add one fight, open it below.</p><a href="webcal://fightwhen.com/cal/all.ics">Apple or Outlook</a><a href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Ffightwhen.com%2Fcal%2Fall.ics" target="_blank" rel="noopener">Google Calendar</a></div></div></div>
 <a class="hl" id="hl" hidden></a>
 <ul class="rows" id="rows"></ul>
-<div class="after" id="after"></div>
 </section>
 <section class="col" id="news" role="tabpanel" aria-labelledby="tab-news" hidden>
 <div class="head"><h2>News</h2><span>Straight from the fighters</span></div>
@@ -442,13 +441,7 @@ const est=estTimes(x).get("0-0");const t=est?+new Date(est):+new Date(x.utc)+(/m
 return{t:new Date(Math.round(t/3e5)*3e5).toISOString(),exact:false}};
 const fslug=n=>(n||"").replace(/[łŁ]/g,"l").replace(/[øØ]/g,"o").replace(/đ/g,"d").replace(/ß/g,"ss").replace(/æ/g,"ae").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,60);
 const realName=n=>n&&n.trim().split(/\s+/).length>=2&&!/^(tba|tbd|tbc|opponent)\b/i.test(n);
-const afterHtml=list=>{const now=new Date();const res=[];fights.filter(x=>on.includes(x.c)).forEach(x=>(x.card||[]).forEach((s,si)=>s.b.forEach((b,bi)=>{const r=b[5]&&b[5].res;if(!r)return;const big=(si===0&&bi===0)||/title/i.test(b[4]||"");if(!big)return;const d=new Date((x.utc||x.d+"T12:00:00Z"));if(now-d>21*864e5)return;const who=r.w==="d"?"Draw":r.w==="nc"?"No contest":(r.w==="a"?b[0]:b[2])+" by "+r.m+(r.r?", round "+r.r:"");res.push({x,b,who,d})})));res.sort((a,b)=>b.d-a.d);
-const top=[];const seen=new Set();list.slice(0,12).forEach(x=>(x.card&&x.card[0]&&x.card[0].b[0]?[x.card[0].b[0][0],x.card[0].b[0][2]]:[]).forEach(n=>{if(realName(n)&&!seen.has(fslug(n))){seen.add(fslug(n));top.push(n)}}));
-let h="";
-if(res.length)h+=`<div class="ablk"><h3>Recent results</h3><ul>${res.slice(0,5).map(o=>`<li><a href="/fight/${esc(o.x.id)}/">${esc(o.b[0])} vs ${esc(o.b[2])}</a><span>${esc(o.who)} · ${esc(fmt(o.d.toISOString(),{month:"short",day:"numeric"}))}</span></li>`).join("")}</ul></div>`;
-h+=`<div class="ablk"><h3>Never miss a fight</h3><p>Add every fight to your calendar. Start times update by themselves when they're announced.</p><div class="chips"><a href="webcal://fightwhen.com/cal/all.ics">Apple or Outlook</a><a href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent("webcal://fightwhen.com/cal/all.ics")}" target="_blank" rel="noopener">Google Calendar</a></div></div>`;
-if(top.length)h+=`<div class="ablk"><h3>Fighters to watch</h3><div class="chips">${top.slice(0,12).map(n=>`<a href="/fighter/${fslug(n)}/">${esc(n)}</a>`).join("")}</div></div>`;
-return h};
+
 let newsMore=0;
 /* Desktop: show only as many stories as fit beside the schedule, then a More news button. */
 const fitNews=()=>{const box=document.getElementById("quotes"),sc=document.getElementById("sched");if(!box||!sc)return;
@@ -460,12 +453,18 @@ keep=Math.min(arts.length,keep+newsMore);arts.forEach((a,i)=>a.hidden=i>=keep);
 if(keep<arts.length){box.insertAdjacentHTML("afterend",`<button type="button" class="nmore" id="nmore">More news <span>${arts.length-keep}</span></button>`);document.getElementById("nmore").onclick=()=>{newsMore+=6;fitNews()}}};
 addEventListener("resize",()=>{clearTimeout(window.__fn);window.__fn=setTimeout(fitNews,150)});
 addEventListener("load",()=>fitNews());document.fonts&&document.fonts.ready.then(()=>fitNews());
+let showPast=false,showLater=false;
+const startOf=x=>+new Date(x.utc||x.d+"T23:59:59Z");
+const isPastF=x=>x.utc?new Date(x.utc)<new Date()-6*36e5:new Date(x.d+"T23:59:59Z")<new Date()-864e5;
+const resHtml=x=>{const b=x.card&&x.card[0]&&x.card[0].b[0];const r=b&&b[5]&&b[5].res;if(!r)return`<span class="met tbd">Result coming</span>`;const who=r.w==="d"?"Draw":r.w==="nc"?"No contest":esc((r.w==="a"?b[0]:b[2]).split(" ").pop())+" won";return`<span class="rwon">${who}<small>${esc(r.m)}${r.r?`, round ${esc(r.r)}`:""}</small></span>`};
+const rowHtml=x=>{let date,when;if(x.utc){date=`${fmt(x.utc,{day:"numeric"})}<small>${esc(fmt(x.utc,{month:"short"}))} · ${esc(fmt(x.utc,{weekday:"short"}))}</small>`;when=`<p class="under"><span class="local">${esc(fmt(x.utc,{hour:"numeric",minute:"2-digit"}))} ${esc(abbr(x.utc))}</span> · ${esc(x.lab)}</p>`}else{const[,m,dd]=x.d.split("-");date=`${+dd}<small>${mon[+m-1]} · ${esc(x.day)}</small>`;when=`<p class="tba">Start time not announced</p>`}const me=mainTime(x),past=isPastF(x);return `<li class="${x.big?"big":""}${past?" past":""}"><button type="button" class="rowbtn" data-fid="${esc(x.id)}" aria-expanded="${openF.has(x.id)}" aria-controls="card-${esc(x.id)}"><div class="date">${date}</div><div><p class="fight">${esc(x.f)}${/\b(WBA|WBC|IBF|WBO|title|unification|championship)\b/i.test((x.t||"")+" "+(x.u||""))?'<span class="ttl">Title</span>':""}</p><p class="det">${esc([x.t,x.v].filter(Boolean).join(" · "))}</p>${x.u?`<p class="under">${esc(x.u)}</p>`:""}${when}${(n=>n?`<p class="under nstory">${n} ${n>1?"stories":"story"} in the news</p>`:"")(quotes.filter(q=>q.fid===x.id).length)}</div><div class="side">${isLive(x)?'<span class="live">LIVE</span>':""}${past?resHtml(x):me?`<span class="met">${me.exact?"":"≈ "}${esc(fmt(me.t,{hour:"numeric",minute:"2-digit"}))}<small>Main event · ${esc(abbr(me.t))}</small></span>`:`<span class="met tbd">Main event time TBA</span>`}${tag(x.c)}${past?"":x.w&&x.w!=="TBA"?`<span class="net watch"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="13" rx="2"/><path d="M8 21h8"/></svg>${esc(x.w)}${x.wp?` · ${esc(x.wp)}`:""}</span>`:`<span class="net tbd">TV TBA</span>`}<span class="chev" aria-hidden="true"></span></div></button><div class="fcard" id="card-${esc(x.id)}"${openF.has(x.id)?"":" hidden"}>${cardHtml(x)}${newsFor(x)}${calFor(x)}${barsFor(x)}</div></li>`};
 const render=()=>{
 const now=new Date();
 const list=fights.filter(x=>on.includes(x.c)&&!(x.utc?new Date(x.utc)<now-6*36e5:new Date(x.d+"T23:59:59Z")<now-864e5));
 document.getElementById("sched-count").textContent=list.length+(list.length===1?" event":" events");
-document.getElementById("rows").innerHTML=list.length?list.map(x=>{let date,when;if(x.utc){date=`${fmt(x.utc,{day:"numeric"})}<small>${esc(fmt(x.utc,{month:"short"}))} · ${esc(fmt(x.utc,{weekday:"short"}))}</small>`;when=`<p class="under"><span class="local">${esc(fmt(x.utc,{hour:"numeric",minute:"2-digit"}))} ${esc(abbr(x.utc))}</span> · ${esc(x.lab)}</p>`}else{const[,m,dd]=x.d.split("-");date=`${+dd}<small>${mon[+m-1]} · ${esc(x.day)}</small>`;when=`<p class="tba">Start time not announced</p>`}const me=mainTime(x);return `<li${x.big?' class="big"':""}><button type="button" class="rowbtn" data-fid="${esc(x.id)}" aria-expanded="${openF.has(x.id)}" aria-controls="card-${esc(x.id)}"><div class="date">${date}</div><div><p class="fight">${esc(x.f)}${/\b(WBA|WBC|IBF|WBO|title|unification|championship)\b/i.test((x.t||"")+" "+(x.u||""))?'<span class="ttl">Title</span>':""}</p><p class="det">${esc([x.t,x.v].filter(Boolean).join(" · "))}</p>${x.u?`<p class="under">${esc(x.u)}</p>`:""}${when}${(n=>n?`<p class="under nstory">${n} ${n>1?"stories":"story"} in the news</p>`:"")(quotes.filter(q=>q.fid===x.id).length)}</div><div class="side">${isLive(x)?'<span class="live">LIVE</span>':""}${me?`<span class="met">${me.exact?"":"≈ "}${esc(fmt(me.t,{hour:"numeric",minute:"2-digit"}))}<small>Main event · ${esc(abbr(me.t))}</small></span>`:`<span class="met tbd">Main event time TBA</span>`}${tag(x.c)}${x.w&&x.w!=="TBA"?`<span class="net watch"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="13" rx="2"/><path d="M8 21h8"/></svg>${esc(x.w)}${x.wp?` · ${esc(x.wp)}`:""}</span>`:`<span class="net tbd">TV TBA</span>`}<span class="chev" aria-hidden="true"></span></div></button><div class="fcard" id="card-${esc(x.id)}"${openF.has(x.id)?"":" hidden"}>${cardHtml(x)}${newsFor(x)}${calFor(x)}${barsFor(x)}</div></li>`}).join(""):`<li class="empty">Nothing on the calendar for these picks. Turn on another category above.</li>`;
-document.getElementById("after").innerHTML=list.length?afterHtml(list):"";
+const shownList=list.filter(x=>startOf(x)<=+now+92*864e5),later=list.length-shownList.length;
+const pastList=fights.filter(x=>on.includes(x.c)&&isPastF(x)&&+now-startOf(x)<=30*864e5).sort((a,b)=>startOf(b)-startOf(a));
+document.getElementById("rows").innerHTML=(pastList.length?`<li class="foldli"><button type="button" class="fold" id="pastfold" aria-expanded="${showPast}">Results from the last 30 days <span class="fc">${pastList.length}</span><span class="fa" aria-hidden="true">${showPast?"▴":"▾"}</span></button></li>`+(showPast?pastList.map(rowHtml).join(""):""):"")+(list.length?(showLater?list:shownList).map(rowHtml).join("")+(later&&!showLater?`<li class="foldli"><button type="button" class="fold later" id="laterbtn">Show later fights <span class="fc">${later}</span></button></li>`:""):`<li class="empty">Nothing on the calendar for these picks. Turn on another category above.</li>`);
 const inOn=quotes.filter(x=>on.includes(x.c));
 const nsports=[...new Set(inOn.map(x=>x.c))];
 if(newsSport!=="all"&&!nsports.includes(newsSport))newsSport="all";
@@ -483,7 +482,9 @@ tick();
 const tick=()=>{const nb=fights.find(x=>x.big);const ms=new Date(nb.utc)-new Date();const el=document.getElementById("nb-cd");if(isLive(nb)){el.textContent="Live now";return}if(ms<=0){el.textContent="Fight’s over";return}const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5);el.textContent=d>0?`${d}d ${h}h`:`${h}h ${Math.floor(ms%36e5/6e4)}m`};
 const ts=document.getElementById("tab-sched"),tn=document.getElementById("tab-news"),ps=document.getElementById("sched"),pn=document.getElementById("news");
 const show=n=>{const s=n==="sched";document.body.classList.toggle("newsmode",!s);ts.setAttribute("aria-selected",s);tn.setAttribute("aria-selected",!s);ps.hidden=!s;pn.hidden=s;store.set("uc-tab",n)};
-ts.addEventListener("click",()=>show("sched"));tn.addEventListener("click",()=>show("news"));
+ts.addEventListener("click",()=>show("sched"));
+{const cb=document.getElementById("calbtn"),cm=document.getElementById("calmenu");cb.addEventListener("click",e=>{e.stopPropagation();cm.hidden=!cm.hidden;cb.setAttribute("aria-expanded",!cm.hidden)});document.addEventListener("click",e=>{if(!cm.hidden&&!e.target.closest(".calall")){cm.hidden=true;cb.setAttribute("aria-expanded","false")}})}
+tn.addEventListener("click",()=>show("news"));
 show(store.get("uc-tab","sched"));
 const alias={uk:"gb",usa:"us",america:"us",britain:"gb"};
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").trim();
@@ -503,7 +504,7 @@ inp.addEventListener("blur",()=>{setTimeout(()=>{if(!box.hidden){inp.value=place
 inp.value=place?place.n:"";
 inp.placeholder=place?"Country, state or city":"Where are you? e.g. IL, UK";
 render();
-document.getElementById("rows").addEventListener("click",e=>{const b=e.target.closest(".rowbtn");if(!b)return;const id=b.dataset.fid,p=document.getElementById("card-"+id),o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));p.hidden=o;if(o)openF.delete(id);else openF.add(id)});
+document.getElementById("rows").addEventListener("click",e=>{if(e.target.closest("#pastfold")){showPast=!showPast;render();return}if(e.target.closest("#laterbtn")){showLater=true;render();return}const b=e.target.closest(".rowbtn");if(!b)return;const id=b.dataset.fid,p=document.getElementById("card-"+id),o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));p.hidden=o;if(o)openF.delete(id);else openF.add(id)});
 const sv=document.getElementById("story");
 const openStory=id=>{const i=quotes.findIndex(x=>x.id===id);const x=quotes[i];if(!x){home();return}
 const f=fightOf(x);
