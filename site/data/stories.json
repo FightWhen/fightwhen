@@ -1,5 +1,58 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Filip Hrgovic Wants $20 Million To Beat Anthony Joshua",
+  "sum": "BoxingNews24 reports that Filip Hrgovic has put a $20 million price on a fight with Anthony Joshua.",
+  "tags": [
+   "Filip Hrgovic",
+   "Anthony Joshua",
+   "Eddie Hearn"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingNews24 reports that Filip Hrgovic wants $20 million to face Anthony Joshua, and says a win would prove promoter Eddie Hearn wrong.",
+   "The item gives no further details on the terms, timing or whether any bout has been agreed."
+  ],
+  "id": "brief-filip-hrgovic-wants-20-million-to-beat-anthony-joshua-49e10d",
+  "src": "BoxingNews24",
+  "url": "https://www.boxingnews24.com/2026/12/filip-hrgovic-wants-20-million-to-beat-anthony-joshua-and-prove-eddie-hearn-wrong/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-01T07:11:08Z"
+ },
+ {
+  "fid": "2026-12-13-erislandy-lara-vs-tim-tszyu",
+  "c": "boxing",
+  "mood": "Mind games",
+  "h": "Lara Stands By Calling Tszyu A Basic Fighter",
+  "sum": "Asked if he still thinks Tszyu's style is basic, Lara says he does, pointing to the gap between his Cuban school and what Tszyu brings.",
+  "tags": [
+   "Erislandy Lara",
+   "Tim Tszyu"
+  ],
+  "q": "Cuban school is uh kind of a different level.",
+  "who": "Erislandy Lara",
+  "ctx": "Grand arrivals interview with FightHype in Gold Coast, through an interpreter",
+  "ev": "LARA VS TSZYU",
+  "body": [
+   "Erislandy Lara has not softened his view of Tim Tszyu. FightHype's Nick Nunan asked him about an earlier remark labeling Tszyu's style as very basic and whether he still stood by it. The answer was a flat yes.",
+   "Speaking through an interpreter, Lara struggled to put it into words. He said his Cuban school is on a different level, and that next to it he sees a basic fighter in Tszyu.",
+   "The jab came after Nunan told Lara that Tszyu had said he has so much respect for him. Lara kept his tone calm, saying “we're going to find out who's the best 160 lb fighter.” He added that he and Tszyu are there to show “We're here to fight and show that anything is possible.”",
+   "Why it matters: Lara is sticking to his criticism of Tszyu's style right as the two arrive for their Dec. 13 fight, and Tszyu will have to answer it in the ring."
+  ],
+  "id": "lara-stands-by-calling-tszyu-a-basic-fighter-agj4i_",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=aGJ4i__gJcY&t=173s",
+  "clip": "https://www.youtube.com/watch?v=aGJ4i__gJcY",
+  "vid": "aGJ4i__gJcY",
+  "published": "2026-12-01T07:09:13.250505Z"
+ },
+ {
   "fid": "2026-12-04-hasanboy-dusmatov-roderick-bautista",
   "c": "boxing",
   "mood": "Calm before the storm",
