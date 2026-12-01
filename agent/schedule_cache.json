@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-11-30T22:26:53.765743+00:00",
+ "_last_full_run": "2026-12-01T00:09:59.904889+00:00",
  "wiki-ufc": {
   "fp": "7f873667aab8967a",
   "events": [
@@ -144,7 +144,7 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "wiki-bkfc-year": {
-  "fp": "cf1c500990393eeb",
+  "fp": "d4f1919d00ba4ea2",
   "events": [
    {
     "name": "BKFC Fight Night Hershey: Pague vs. Richman",
@@ -169,24 +169,43 @@
     "c": "bkfc"
    }
   ],
-  "checked": "2026-11-28T04:47:48.187159+00:00"
+  "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "wiki-rizin-year": {
-  "fp": "27fe96a9c3c3709b",
+  "fp": "ab5ca3e9fdfd08b1",
   "events": [
    {
-    "name": "Super Rizin 6",
+    "name": "Super Rizin 6: Shiwasu No Owari Nagoya Gekokujo Matsuri",
     "date": "2026-12-31",
     "start_utc": null,
     "venue": "Vantelin Dome Nagoya, Nagoya, Japan",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Razhabali Shaydullaev",
+      "b": "Kyoma Akimoto",
+      "weight": "Featherweight",
+      "title": true
+     },
+     {
+      "a": "Luis Gustavo",
+      "b": "Mikuru Asakura",
+      "weight": "Lightweight",
+      "title": false
+     },
+     {
+      "a": "Saori Oshima",
+      "b": "Natalia Kuziutina",
+      "weight": "Women's Super Atomweight",
+      "title": true
+     }
+    ],
     "c": "rizin"
    }
   ],
-  "checked": "2026-11-28T04:47:48.187159+00:00"
+  "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "wiki-pfl": {
   "fp": "f2fc2380b6112d40",
@@ -395,12 +414,34 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "pfl": {
-  "fp": "9364c0edd81906e5",
+  "fp": "53cd606cd452b915",
   "events": [
+   {
+    "name": "PFL Dubai",
+    "date": "2026-12-01",
+    "start_utc": null,
+    "venue": null,
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "pfl"
+   },
+   {
+    "name": "PFL San Juan",
+    "date": "2026-12-01",
+    "start_utc": null,
+    "venue": null,
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "pfl"
+   },
    {
     "name": "PFL MENA 12",
     "date": "2026-12-11",
-    "start_utc": "2026-12-11T14:00:00Z",
+    "start_utc": null,
     "venue": "Dhahran Expo, Khobar, Saudi Arabia",
     "broadcaster": null,
     "price": null,
@@ -429,20 +470,9 @@
     "status": "scheduled",
     "bouts": [],
     "c": "pfl"
-   },
-   {
-    "name": "PFL Dubai",
-    "date": "2026-11-30",
-    "start_utc": null,
-    "venue": null,
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "pfl"
    }
   ],
-  "checked": "2026-11-30T21:09:51.600389+00:00"
+  "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "one": {
   "fp": "0f7f1c627d63e651",
@@ -557,7 +587,7 @@
   "checked": "2026-11-30T15:29:41.410479+00:00"
  },
  "matchroom": {
-  "fp": "234b2994e2707a13",
+  "fp": "498a5c26ef7974bb",
   "events": [
    {
     "name": "Walker VS Rocha",
@@ -686,7 +716,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-11-30T19:30:05.788900+00:00"
+  "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "pbc": {
   "fp": "bccb8620d384c950",
@@ -803,7 +833,7 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "queensberry": {
-  "fp": "78d1c62be4376659",
+  "fp": "41320005c9174d72",
   "events": [
    {
     "name": "New Year's Retribution",
@@ -878,7 +908,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-11-30T13:46:53.312037+00:00"
+  "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "card:Mike Richman": {
   "fp": "7c8c648861ea76c7",
@@ -899,9 +929,9 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "card:UFC Fight Night: Adesanya vs. Magomedov": {
-  "fp": "0c6a9adf4a61b548",
+  "fp": "71fef15ac1207d8c",
   "bouts": [],
-  "checked": "2026-11-30T03:26:44.231279+00:00"
+  "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "card:Tyson Fury vs. Anthony Joshua": {
   "fp": "ea800810fdd6b255",
@@ -919,9 +949,9 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "card:UFC 335": {
-  "fp": "68fd7ae16c3d4bdf",
+  "fp": "1f3b7189ef941f18",
   "bouts": [],
-  "checked": "2026-11-30T15:29:41.410479+00:00"
+  "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "card:Tim Tszyu vs. Erislandy Lara": {
   "fp": "31577417b20aa438",
@@ -980,9 +1010,9 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "wiki-zuffa-year": {
-  "fp": "8a02a288eea927cf",
+  "fp": "955460d290e1efed",
   "events": [],
-  "checked": "2026-11-28T04:47:48.187159+00:00"
+  "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "zuffa": {
   "fp": "93b576df3bbaf6bb",
@@ -1009,13 +1039,13 @@
   "checked": "2026-11-30T21:09:51.600389+00:00"
  },
  "iba": {
-  "fp": "73a83187d361c5d7",
+  "fp": "203e27663ac5753f",
   "events": [
    {
     "name": "IBA President’s Cup finals",
     "date": "2026-12-04",
     "start_utc": null,
-    "venue": "Sinan Erdem Dome, Istanbul, Türkiye",
+    "venue": "Sinan Erdem Dome, Istanbul",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -1030,7 +1060,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-11-30T19:30:05.788900+00:00"
+  "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "card:Zuffa Boxing": {
   "fp": "0809bf6763ae9d1a",
