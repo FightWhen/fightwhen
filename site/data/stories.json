@@ -1,6 +1,33 @@
 [
  {
   "fid": null,
+  "c": "ufc",
+  "mood": "Defiant",
+  "h": "Smith Denies Wife Allegations, Eyes UFC Desk Return",
+  "sum": "Anthony Smith speaks for the first time since prosecutors dropped all charges, admitting what he did wrong and laying out where he stands with the UFC.",
+  "tags": [
+   "Anthony Smith",
+   "UFC"
+  ],
+  "q": "did I do things that were wrong that night for sure. Did I do what they said I did? Absolutely not.",
+  "who": "Anthony Smith",
+  "ctx": "Studio interview on The Ariel Helwani Show",
+  "ev": "ANTHONY SMITH",
+  "body": [
+   "Anthony Smith sat down with Ariel Helwani days after Nebraska prosecutors dismissed all pending criminal charges from his late-July arrest. Smith denied the allegations, which included threatening his wife and trying to strike her with a vehicle. He said security footage, police witness statements and his wife's own account showed they didn't happen.",
+   "He did not claim a clean night. Smith said he drank too much, drove when he shouldn't have, and punched a car window in his garage. He also said he has spent months in therapy and church. He told Helwani, “I'm 100 days sober today.”",
+   "On his UFC future, Smith said he was suspended until further notice and that the UFC has stayed supportive. He said the plan is to be back on the desk in the first quarter, working once or twice a month, but that it isn't only the UFC's call. Executives at the network level could decide the damage is too great. He is also moving into full-time jiu-jitsu coaching in Omaha. Asked if he is done fighting, he said, “I haven't really thought about it.”",
+   "Why it matters: Smith's broadcast role has been in limbo since the arrest, and he is now saying publicly that a return is the goal. Whether he steps back into a cage is left open."
+  ],
+  "id": "smith-denies-wife-allegations-eyes-ufc-desk-return-cihney",
+  "src": "The MMA Hour",
+  "url": "https://www.youtube.com/watch?v=CIHNeymndJo&t=5191s",
+  "clip": "https://www.youtube.com/watch?v=CIHNeymndJo",
+  "vid": "CIHNeymndJo",
+  "published": "2026-12-01T02:53:44.449714Z"
+ },
+ {
+  "fid": null,
   "c": "boxing",
   "mood": "Hype",
   "h": "Brandon Mosqueda Faces Can Xu on Soro vs Liddard Undercard",
