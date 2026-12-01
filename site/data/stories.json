@@ -1,5 +1,117 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Edwards Backs Old Team GB Mate Joshua To Beat Fury",
+  "sum": "Charlie Edwards admits it's a hard fight to pick, then goes with Joshua, arguing AJ is freed from the weight of expectation this time.",
+  "tags": [
+   "Charlie Edwards",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "I'm going to back my man um from from day one from the GB squad, Anthony Joshua.",
+  "who": "Charlie Edwards",
+  "ctx": "Interview with Seconds Out",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Former world champion Charlie Edwards, who came through the GB squad with Joshua, says Fury-Joshua is a hard one to pick. In the end he sides with his old teammate.",
+   "Edwards thinks Joshua could look explosive and mentally strong. He says the pressure now is “pressure to be great, not pressure of expectation”. In his view the best are facing each other, even though both are past their primes, so Joshua can just lock in.",
+   "Asked whether Joshua was better under Rob McCracken or is right to be back with Ben Davison, Edwards says it's Joshua's choice and he still rates Davison as a great trainer. He says it's hard to claim AJ was at his best with McCracken, because prospects face lesser opponents and look better against them.",
+   "Why it matters: A fighter who knows Joshua from the amateur days is leaning towards him in a fight many see as a toss-up. His case rests on mindset rather than skills."
+  ],
+  "id": "edwards-backs-old-team-gb-mate-joshua-to-beat-fury-reux0v",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=REUX0Vs7LIs&t=801s",
+  "clip": "https://www.youtube.com/watch?v=REUX0Vs7LIs",
+  "vid": "REUX0Vs7LIs",
+  "published": "2026-12-01T18:27:01.953835Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Shane Fury Predicts Tyson Will Stop Joshua By Knockout",
+  "sum": "Shane Fury says Joshua is coming in too light and will tire, and he backs Tyson to win by knockout.",
+  "tags": [
+   "Shane Fury",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "final prediction is Tyson wins by a KO and it's not going to change",
+  "who": "Shane Fury",
+  "ctx": "Interview on Boxing King Media's Listen with Shane Fury",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Shane Fury has given his final prediction for Tyson Fury vs Anthony Joshua. He says it ends in a knockout for Tyson and that nothing will change his mind.",
+   "His game plan is simple. He says Joshua is coming in light to keep his wind, and Tyson will walk him down and hit him up and down. He believes Joshua's muscle has always been a weakness, and that “he's going to gas and Tyson's going to stop him”.",
+   "He puts Tyson's chances of a demolition at 95%. In his view, Joshua's only hope is catching Tyson on the chin. He also says Tyson is as fit as he's been and has had the best training camp.",
+   "Why it matters: Shane's prediction comes from inside the Fury camp. It shows how confident they are going into fight week, with no sign of a Joshua win in their thinking."
+  ],
+  "id": "shane-fury-predicts-tyson-will-stop-joshua-by-knockout-pbzg-k",
+  "src": "Boxing King Media",
+  "url": "https://www.youtube.com/watch?v=pbZG-K1cb70&t=2213s",
+  "clip": "https://www.youtube.com/watch?v=pbZG-K1cb70",
+  "vid": "pbZG-K1cb70",
+  "published": "2026-12-01T18:27:01.953835Z"
+ },
+ {
+  "fid": "2026-11-27-andy-cruz-artur-subkhankulov",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Atlas Says Cruz Clearly Won, Questions Split Decision In Russia",
+  "sum": "Teddy Atlas says Cruz dominated Subkhankulov in Russia but only got a split decision, and warns fighters on the road need two honest judges.",
+  "tags": [
+   "Andy Cruz",
+   "Artur Subkhankulov",
+   "Teddy Atlas"
+  ],
+  "q": "As brilliant and beautiful as the sport is, that's how ugly and dark the business can be.",
+  "who": "Teddy Atlas",
+  "ctx": "Analysis on The Fight with Teddy Atlas",
+  "ev": "CRUZ VS SUBKHANKULOV",
+  "body": [
+   "Teddy Atlas recapped Andy Cruz's world title win over Artur Subkhankulov in Russia and said the Cuban was the class of the ring. He said Cruz was accurate and precise, wasted nothing, and almost pitched a shutout.",
+   "The one blemish Atlas pointed to came in the eighth round, when Subkhankulov scored a knockdown late. Atlas said the ropes held him up, but the referee was right to rule it a knockdown. Subkhankulov also lost a point for rabbit punching, and Atlas gave the referee credit for that.",
+   "On the cards, one judge had it 114-112 and the other two had it 116-110, which made it a split decision. Atlas said he found two honest enough judges, but one score was far too close. He was careful on the point: “I'm not offering proof of this one,” he said, adding that the history of the sport is enough to raise suspicion.",
+   "Why it matters: Cruz leaves Russia with a world title, but the narrow card shows how close a clear win came to being a controversy. Atlas says anyone fighting in another man's home country needs to expect that risk."
+  ],
+  "id": "atlas-says-cruz-clearly-won-questions-split-decision-in-russ-zym5yx",
+  "src": "THE FIGHT with Teddy Atlas",
+  "url": "https://www.youtube.com/watch?v=zYM5yXbfEdw&t=360s",
+  "clip": "https://www.youtube.com/watch?v=zYM5yXbfEdw",
+  "vid": "zYM5yXbfEdw",
+  "published": "2026-12-01T18:27:01.953835Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Bad intentions",
+  "h": "Juarez Vows To Crush Vargas' Dreams On Benavidez Undercard",
+  "sum": "Omar Juarez says Emiliano Vargas is underestimating him and looking past him, and promises a dominant win in Arizona. He also ranks Tank above Hitchins and Carrington.",
+  "tags": [
+   "Omar Juarez",
+   "Emiliano Vargas",
+   "Gervonta Davis"
+  ],
+  "q": "I'm going to crush his dreams like he says he's going to crush mine.",
+  "who": "Omar Juarez",
+  "ctx": "Interview with Sean Zittel ahead of the Benavidez-Cieslak undercard",
+  "ev": "JUAREZ VS VARGAS",
+  "body": [
+   "Omar Juarez answered Emiliano Vargas, who said at the press conference that he was there to crush Juarez's dreams. Juarez says that has fired up his competitive side. He is aiming to beat Vargas in dominating fashion and show he took on too much.",
+   "Juarez says the media and Vargas are all underestimating him, and that his experience and what he brings on fight night haven't been seen yet. Vargas called him a pressure fighter, and Juarez says he'll be more than that. He describes Vargas as a good fighter but insists “He's just not better than me.”",
+   "He took Vargas talking about headlining his own event next year as disrespect. “He's looking past me,” Juarez said. He also says he is the first real fighter Vargas will face. Juarez says he has been sparring Bruce Carrington and Richardson Hitchins in camp and calls the work really good. He puts Tank Davis levels above both of them, citing timing, speed and experience.",
+   "Why it matters: Vargas is the 2025 Prospect of the Year and is being talked up for bigger things. Juarez is making it clear he won't be a stepping stone on Saturday."
+  ],
+  "id": "juarez-vows-to-crush-vargas-dreams-on-benavidez-undercard-rjkf56",
+  "src": "Sean Zittel",
+  "url": "https://www.youtube.com/watch?v=RjKF563yOPg&t=185s",
+  "clip": "https://www.youtube.com/watch?v=RjKF563yOPg",
+  "vid": "RjKF563yOPg",
+  "published": "2026-12-01T18:27:01.953835Z"
+ },
+ {
   "fid": "2027-01-30-daniel-dubois-joseph-parker",
   "c": "boxing",
   "mood": "Unfinished business",

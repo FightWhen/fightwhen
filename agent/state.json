@@ -804,9 +804,52 @@
   "OKoYnU557LQ",
   "vayQw7r1iwE",
   "Ng4Zdw4zRvo",
-  "HXDB9Ss3Ggk"
+  "HXDB9Ss3Ggk",
+  "f360vkAHi4Y",
+  "aMeUKMH0img",
+  "bR33KZXNA2w",
+  "REUX0Vs7LIs",
+  "pbZG-K1cb70",
+  "0oQylYKRjiY",
+  "zYM5yXbfEdw",
+  "JScZdSykiYo",
+  "VBmVB8mQCVU",
+  "wbhyujL0r2c",
+  "V1ZF4sL5dgY",
+  "p-y-X7HK9WI",
+  "uwiophE2QuE",
+  "RjKF563yOPg"
  ],
- "pending": [],
+ "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Callout",
+   "h": "Overeem Calls Out Verhoeven, Predicts Knockout In Boxing Debut",
+   "sum": "Alistair Overeem says Jimmy Manoa will be knocked out on Dec 24, then names Rico Verhoeven as the fight he wants in 2027.",
+   "tags": [
+    "Overeem",
+    "Verhoeven",
+    "Manoa"
+   ],
+   "q": "Jimmy is going to get knocked out with all due respect.",
+   "who": "Alistair Overeem",
+   "ctx": "Interview with iFL TV over Zoom",
+   "ev": "OVEREEM VS MANOA",
+   "body": [
+    "Alistair Overeem says camp is going great ahead of his boxing debut in Dubai on December 24. He says he was not looking for Jimmy Manoa specifically, but MVP offered him as an opponent and his team gladly accepted. He also says he talked with MVP about a Jake Paul fight on the card, but it never materialized.",
+    "Asked for a prediction, Overeem was blunt. He says he is in amazing shape, hungry, and expects a knockout. He said he “might” call out Verhoeven on the mic afterwards.",
+    "Verhoeven is the name he wants most. Overeem says they were scheduled to fight twice, and he blames Verhoeven's side for it not happening this year, saying his team's calls went unanswered. He says he will reach out again for 2027 but won't wait. If Verhoeven stays quiet, Overeem says, “the world will know he declined this fight.”",
+    "Why it matters: Overeem is turning his boxing debut into a launchpad for a Verhoeven fight, which he calls the one to make for the Netherlands. If it doesn't happen, he says he'll move on to other big names."
+   ],
+   "id": "overeem-calls-out-verhoeven-predicts-knockout-in-boxing-debu-br33kz",
+   "src": "iFL TV",
+   "url": "https://www.youtube.com/watch?v=bR33KZXNA2w&t=756s",
+   "clip": "https://www.youtube.com/watch?v=bR33KZXNA2w",
+   "vid": "bR33KZXNA2w",
+   "published": "2026-12-01T18:27:01.953835Z"
+  }
+ ],
  "channel_ids": {
   "EsNews Boxing (Elie Seckbach)": "UCI-Oq7oFGakzSzHFlTtsUsQ",
   "iFL TV": "UCdl_gZZR6BtKi45eHFGAduw",
@@ -841,7 +884,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-01T16:27:55.896491Z",
+ "last_full_run": "2026-12-01T18:27:01.953835Z",
  "last_search": "2026-12-01T16:27:55.896491Z",
  "live": [
   "adesanya-says-shackles-are-off-ahead-of-magomedov-fight-y19ywv",
@@ -849,6 +892,7 @@
   "aj-trust",
   "alvey-predicts-bkfc-title-by-july-2027-after-hershey-debut-lq3jql",
   "arlovski-accuses-bkfc-of-ignoring-agreement-on-treatment-cos-5rwdft",
+  "atlas-says-cruz-clearly-won-questions-split-decision-in-russ-zym5yx",
   "atlas-says-hysa-won-t-last-the-night-against-kabayel-yvg79u",
   "bakole-replaces-opetaia",
   "benavidez-bigger-fight",
@@ -872,6 +916,7 @@
   "cruz-beats-subkhankulov-to-win-vacant-ibf-lightweight-title-mlhgup",
   "diaz-accepts-emiliano-vargas-callout-for-boxing-fight-next-_y_78g",
   "dubois-says-he-ll-take-on-kabayel-and-wants-back-on-top-acaeuv",
+  "edwards-backs-old-team-gb-mate-joshua-to-beat-fury-reux0v",
   "fury-cleared-by-boxing-board-for-joshua-fight-davies-says-qskeaq",
   "fury-curtains",
   "gaethje-calls-tsarukyan-most-deserving-but-favors-volkanovsk-uxznx4",
@@ -893,6 +938,7 @@
   "hysa-weighs-in-15-pounds-heavier-than-kabayel-for-wbc-showdo-cexewz",
   "hysa-won-t-say-knockout-but-hints-at-one-against-kabayel-gjcb0x",
   "ingle-says-wilder-is-not-the-fighter-he-was-warns-of-bakole--rv2d2o",
+  "juarez-vows-to-crush-vargas-dreams-on-benavidez-undercard-rjkf56",
   "kabayel-open-to-dubois-hrgovic-or-fury-joshua-winner-next-5xlic3",
   "kabayel-retains-wbc-title-as-hysa-s-elbow-injury-ends-fight-ywnazf",
   "kabayel-says-he-feels-no-pressure-as-favorite-against-hysa-f5y18g",
@@ -934,6 +980,7 @@
   "sauerland-offers-hearn-and-white-10-million-each-to-fight-fnz0l_",
   "sauerland-will-call-froch-if-kessler-wants-trilogy-fight-2kaqh3",
   "shalom-vows-to-enforce-contract-over-bakole-s-wilder-fight-bzr0zr",
+  "shane-fury-predicts-tyson-will-stop-joshua-by-knockout-pbzg-k",
   "smith-denies-wife-allegations-eyes-ufc-desk-return-cihney",
   "song-says-cejudo-drinks-more-than-he-trains-before-raf-15-hh7pvb",
   "song-yadong-wants-dvalishvili-next-and-predicts-early-knocko-dw8bf0",
