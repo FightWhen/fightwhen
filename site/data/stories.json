@@ -1,6 +1,89 @@
 [
  {
   "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Brandon Mosqueda Faces Can Xu on Soro vs Liddard Undercard",
+  "sum": "Brandon Mosqueda has been matched with Can Xu on the undercard of Soro vs Liddard, according to Fight Magazine.",
+  "tags": [
+   "Brandon Mosqueda",
+   "Can Xu",
+   "Soro vs Liddard"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Fight Magazine reports that Brandon Mosqueda will face Can Xu on the undercard of Soro vs Liddard.",
+   "The report does not give further details about the bout, so the date, venue and other card information are not confirmed here."
+  ],
+  "id": "brief-brandon-mosqueda-faces-can-xu-on-soro-vs-liddard-undercard-4d49fc",
+  "src": "Fight Magazine",
+  "url": "https://www.fightmag.com/brandon-mosqueda-faces-can-xu-on-soro-vs-liddard-undercard/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-01T00:42:44Z"
+ },
+ {
+  "fid": "2027-01-30-daniel-dubois-joseph-parker",
+  "c": "boxing",
+  "mood": "Unfinished business",
+  "h": "Parker Says Failed Drug Test Nearly Ended His Career",
+  "sum": "Parker explains how a failed drug test left him thinking he was done, says he has forgiven his nutritionist, and looks ahead to Dubois on January 30.",
+  "tags": [
+   "Joseph Parker",
+   "Daniel Dubois",
+   "George Lockhart",
+   "Fabio Wardley"
+  ],
+  "q": "My career was almost ruined, of course, but it's life.",
+  "who": "Joseph Parker",
+  "ctx": "Interview on The Ariel Helwani Show",
+  "ev": "DUBOIS VS PARKER",
+  "body": [
+   "Joseph Parker says the failed drug test that followed his loss to Fabio Wardley left him in tears and convinced his boxing career was finished. He says he told his wife it was over, and admits there was some depression. He felt the whole world was on him.",
+   "Parker says the test that failed was taken on fight day, after he passed five others in camp. He says his longtime nutritionist, George Lockhart, took full ownership. Parker believes it was an accident, and he has forgiven him. The two are no longer working together, but he says they remain on great terms. He says he got his license back and was cleared two or three months ago.",
+   "On Dubois, Parker says he wanted the biggest fight available rather than a tune-up, and expects a different Dubois now that he holds the belt. He says movement will be key and he cannot let Dubois establish his jab. He also picked Fury to stop Joshua in round seven or eight. On the fallout from his own ordeal, he said “It's like double hit, you know?”",
+   "Why it matters: Parker returns on January 30 after a year out, a controversial stoppage loss and a test that nearly ended his career. He is going straight into a title fight and says a win would set up a Wardley rematch."
+  ],
+  "id": "parker-says-failed-drug-test-nearly-ended-his-career-txkpn-",
+  "src": "The MMA Hour",
+  "url": "https://www.youtube.com/watch?v=txKPn-lkMZU&t=678s",
+  "clip": "https://www.youtube.com/watch?v=txKPn-lkMZU",
+  "vid": "txKPn-lkMZU",
+  "published": "2026-12-01T00:41:36.991348Z"
+ },
+ {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Callout",
+  "h": "Gaethje Calls Tsarukyan Most Deserving But Favors Volkanovski",
+  "sum": "Gaethje says Tsarukyan has earned the next shot, but Volkanovski is the better stylistic matchup and the smarter business move if the pay is equal.",
+  "tags": [
+   "Justin Gaethje",
+   "Arman Tsarukyan",
+   "Alex Volkanovski"
+  ],
+  "q": "if I was getting paid the same, then the right business decision to make would be to fight Vulk.",
+  "who": "Justin Gaethje",
+  "ctx": "Golf course interview, shown on The Ariel Helwani Show",
+  "ev": "GAETHJE NEXT OPPONENT",
+  "body": [
+   "Justin Gaethje was asked who should be next for him, with Tsarukyan, Volkanovski and Ilia as the options. He said “It should be Armen.” and called Tsarukyan the most deserving of the group.",
+   "Then he split merit from business. Gaethje said Volkanovski would be the better matchup, and that if the pay were the same, he would pick him. His reasoning was style: Volkanovski is good at stopping takedowns, and Gaethje said he wouldn't be trying to take him down anyway.",
+   "He named a Topuria-type fighter as his stylistic perfect matchup: a striker who thinks he's the best in the world and also grapples well. He also said Ilia should fight Patty next. On the show, Helwani asked what happens to Tsarukyan if Gaethje-Volkanovski and Ilia-Patty both go ahead.",
+   "Why it matters: Gaethje is openly leaning toward Volkanovski even while admitting Tsarukyan has the stronger claim. That leaves Tsarukyan, who has waited on the sidelines, with no obvious next opponent."
+  ],
+  "id": "gaethje-calls-tsarukyan-most-deserving-but-favors-volkanovsk-uxznx4",
+  "src": "The MMA Hour",
+  "url": "https://www.youtube.com/watch?v=UxZNx4S1_OQ&t=24s",
+  "clip": "https://www.youtube.com/watch?v=UxZNx4S1_OQ",
+  "vid": "UxZNx4S1_OQ",
+  "published": "2026-12-01T00:41:36.991348Z"
+ },
+ {
+  "fid": null,
   "c": "ufc",
   "mood": "Respect",
   "h": "Stirling Would Fight Ulberg If Bareman Gives The Green Light",
