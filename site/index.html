@@ -269,6 +269,8 @@ nav .tabs[hidden]{display:none}
 .cdbox{text-align:left}
 }
 @media(min-width:901px){.col[hidden]{display:block}}
+.q[hidden]{display:none}
+.nmore{display:block;width:100%;margin-top:14px;padding:13px;border-radius:99px;border:1px solid var(--line);background:transparent;color:#F2EBDD;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}.nmore:hover{border-color:#F2EBDD}.nmore span{color:var(--soft);margin-left:4px}
 @media(max-width:520px){.rowbtn{grid-template-columns:3.2em minmax(0,1fr) auto;padding:12px}.side{grid-column:2;justify-items:start;display:flex;flex-wrap:wrap;gap:10px;align-items:center}.met{font-size:20px}.met small{display:inline;margin:0 0 0 6px}.date{font-size:24px}}
 
 #news .q{background:var(--card)}
@@ -447,6 +449,17 @@ if(res.length)h+=`<div class="ablk"><h3>Recent results</h3><ul>${res.slice(0,5).
 h+=`<div class="ablk"><h3>Never miss a fight</h3><p>Add every fight to your calendar. Start times update by themselves when they're announced.</p><div class="chips"><a href="webcal://fightwhen.com/cal/all.ics">Apple or Outlook</a><a href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent("webcal://fightwhen.com/cal/all.ics")}" target="_blank" rel="noopener">Google Calendar</a></div></div>`;
 if(top.length)h+=`<div class="ablk"><h3>Fighters to watch</h3><div class="chips">${top.slice(0,12).map(n=>`<a href="/fighter/${fslug(n)}/">${esc(n)}</a>`).join("")}</div></div>`;
 return h};
+let newsMore=0;
+/* Desktop: show only as many stories as fit beside the schedule, then a More news button. */
+const fitNews=()=>{const box=document.getElementById("quotes"),sc=document.getElementById("sched");if(!box||!sc)return;
+document.getElementById("nmore")?.remove();const arts=[...box.querySelectorAll("article.q")];arts.forEach(a=>a.hidden=false);
+if(!matchMedia("(min-width:901px)").matches||arts.length<4)return;
+const top=box.getBoundingClientRect().top,target=sc.getBoundingClientRect().bottom-top-64;
+let keep=arts.length;for(let i=0;i<arts.length;i++){if(arts[i].getBoundingClientRect().bottom-top>target){keep=Math.max(i,3);break}}
+keep=Math.min(arts.length,keep+newsMore);arts.forEach((a,i)=>a.hidden=i>=keep);
+if(keep<arts.length){box.insertAdjacentHTML("afterend",`<button type="button" class="nmore" id="nmore">More news <span>${arts.length-keep}</span></button>`);document.getElementById("nmore").onclick=()=>{newsMore+=6;fitNews()}}};
+addEventListener("resize",()=>{clearTimeout(window.__fn);window.__fn=setTimeout(fitNews,150)});
+addEventListener("load",()=>fitNews());document.fonts&&document.fonts.ready.then(()=>fitNews());
 const render=()=>{
 const now=new Date();
 const list=fights.filter(x=>on.includes(x.c)&&!(x.utc?new Date(x.utc)<now-6*36e5:new Date(x.d+"T23:59:59Z")<now-864e5));
@@ -460,6 +473,7 @@ document.getElementById("ntabs").innerHTML=nsports.length>1?[["all","All",inOn.l
 const qs=newsSport==="all"?inOn:inOn.filter(x=>x.c===newsSport);
 const hl=document.getElementById("hl");if(qs.length){hl.href="#story-"+qs[0].id;hl.innerHTML=`<b>Latest</b><span>${esc(qs[0].h)}</span>`;hl.hidden=false}else hl.hidden=true;
 document.getElementById("quotes").innerHTML=qs.length?qs.map((x,i)=>`<article class="q${i===0?" lead":""}"><a class="qa" href="#story-${x.id}"><div class="clip">${pic(x,i)}</div><div class="meta">${tag(x.c)}<span class="mood">${esc(x.mood)}</span></div><h3>${esc(x.h)}</h3><p class="sum">${esc(x.sum)}</p>${x.q?`<blockquote>“${esc(x.q)}”</blockquote><p class="who"><b>${esc(x.who)}</b> · ${esc(x.ctx)}</p>`:""}<p class="fts">${x.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</p><p class="rd">${meta(x)}</p></a></article>`).join(""):`<p class="empty">No quotes yet for these picks. More land after every fight night.</p>`;
+fitNews();
 document.getElementById("refs").innerHTML=quotes.filter(x=>x.url).map((x,i)=>`<li><span class="n">${i+1}</span> ${esc(x.who||x.src)}, “${esc(x.h)}”: <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)}</a>${x.clip?` · <a href="${esc(x.clip)}" target="_blank" rel="noopener">original video</a>`:""}</li>`).join("");
 const nb=fights.find(x=>x.big);
 document.getElementById("nb-when").textContent=`${fmt(nb.utc,{weekday:"short",month:"short",day:"numeric"})} · ${fmt(nb.utc,{hour:"numeric",minute:"2-digit"})} ${abbr(nb.utc)} · Cardiff · Netflix`;
