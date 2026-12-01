@@ -818,9 +818,87 @@
   "V1ZF4sL5dgY",
   "p-y-X7HK9WI",
   "uwiophE2QuE",
-  "RjKF563yOPg"
+  "RjKF563yOPg",
+  "UYcjOCm5XNw",
+  "kA4JITX2gxk",
+  "HVJi7gaAny8",
+  "6DYXbJGmQRM",
+  "Pu7YQ5pTYL4",
+  "OUFmzrj7xRc",
+  "CdkUe1tv2aQ",
+  "6glhUhVYUNQ",
+  "x47Xbk7eW8s",
+  "1yMSUxLJrWE",
+  "RWNguWgSSCY",
+  "3TOAdE5xOig",
+  "NnrXWuEN1Wg",
+  "1E85MXhnlaM",
+  "4Sk3HgK6Y8w",
+  "jCqKKAHS_9o",
+  "z3oc9yMLjM0",
+  "GX_f35sZkf0",
+  "lfBHlA_iJSM",
+  "rbRCe4CkA1c",
+  "1prcF_eNEOg"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Bad intentions",
+   "h": "Bakole Vows To Beat Wilder Up, Not Just Knock Him Out",
+   "sum": "Bakole says he's taking the Wilder fight to hurt him, confirms he has signed with Zuffa, and calls his former promoter Ben Shalom heartless.",
+   "tags": [
+    "Martin Bakole",
+    "Deontay Wilder",
+    "Ben Shalom",
+    "Anthony Joshua"
+   ],
+   "q": "I'm jumping in the ring not for knock him out but to beat him up",
+   "who": "Martin Bakole",
+   "ctx": "Interview with Fight Hub TV's Michelle Joy Phelps",
+   "ev": "BAKOLE VS WILDER",
+   "body": [
+    "Martin Bakole says he has wanted Deontay Wilder for a long time and doesn't understand why Wilder agreed to the fight. He says he is not just looking for a knockout. His plan is to give Wilder a beating, and he says a Wilder who gives up will be treated the same way as in an earlier fight he mentioned. He also says he is fit and that his movement and hand speed matter more to him than the scale.",
+    "Bakole confirmed he has signed with Zuffa Boxing, saying he could not be on this card otherwise. He then turned on his former promoter Ben Shalom. He claims Shalom never organized a fight for him in the UK while taking a cut of his Saudi purses, and says his contract had run out. Of Shalom he said: “I will not forgive him for that”.",
+    "On the heavyweight scene, Bakole picked Tyson Fury to beat Anthony Joshua \"100%\" and said of Joshua: “I think he should retire”. He also picked Oleksandr Usyk to beat David Benavidez if they meet. He says Turki Alalshikh promised him a big fight after he took the Wilder bout, though he says no title shot has been mentioned to him yet.",
+    "Why it matters: Bakole is 19 months out of the ring and has been criticized over his conditioning, and he is facing a heavy puncher with a lot on the line. He says a win would put him back in the WBA rankings and in line for a world title shot in 2027."
+   ],
+   "id": "bakole-vows-to-beat-wilder-up-not-just-knock-him-out-uycjoc",
+   "src": "Fight Hub TV",
+   "url": "https://www.youtube.com/watch?v=UYcjOCm5XNw&t=203s",
+   "clip": "https://www.youtube.com/watch?v=UYcjOCm5XNw",
+   "vid": "UYcjOCm5XNw",
+   "published": "2026-12-01T20:38:26.310167Z"
+  },
+  {
+   "fid": "2026-12-04-dustin-pague-vs-mike-richman",
+   "c": "bkfc",
+   "mood": "Bold prediction",
+   "h": "Pague Vows Richman Will Have To Kill Him To Stop Him",
+   "sum": "BKFC welterweight champ Dustin Pague expects to have his hand raised against Mike Richman in his Hershey hometown, and says he is staying at welterweight.",
+   "tags": [
+    "Dustin Pague",
+    "Mike Richman",
+    "Bryce Henry"
+   ],
+   "q": "he's going to have to kill me in there to stop me.",
+   "who": "Dustin Pague",
+   "ctx": "Interview with Caged Minds Combat Sports News",
+   "ev": "PAGUE VS RICHMAN",
+   "body": [
+    "Dustin Pague says he is confident heading into his catch weight fight with Mike Richman. He can't promise a specific finish or round, but he feels sure he will have his hand raised.",
+    "Pague says he is a fan of Richman and calls him a phenomenal fighter. He rates Richman's power as right in line with his last opponent, Julian Lane, but sees him as more precise, accurate and well timed. His plan is to stick and move, stay out of the way of the power shots and put Richman down. He adds that he can take a punch and will keep coming forward if he gets caught.",
+    "Pague says he is not leaving 165 pounds. Asked if the champion is moving up, he answered “I'm staying welterweight baby.” He says he would be open to a future jump up to steal another belt. He also praised Bryce Henry, who has been vocal about wanting a title shot, saying “Bryce is a beast.” He says he will sign whatever contract comes next.",
+    "Why it matters: Pague is making his first fight as world champion, in his hometown, with his kids watching for the first time. His confident words set up a clash of two big punchers, and a possible Bryce Henry title fight looms behind it."
+   ],
+   "id": "pague-vows-richman-will-have-to-kill-him-to-stop-him-jcqkka",
+   "src": "Caged Minds Combat Sports News ",
+   "url": "https://www.youtube.com/watch?v=jCqKKAHS_9o&t=675s",
+   "clip": "https://www.youtube.com/watch?v=jCqKKAHS_9o",
+   "vid": "jCqKKAHS_9o",
+   "published": "2026-12-01T20:38:26.310167Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -884,8 +962,8 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-01T18:27:01.953835Z",
- "last_search": "2026-12-01T16:27:55.896491Z",
+ "last_full_run": "2026-12-01T20:38:26.310167Z",
+ "last_search": "2026-12-01T20:38:26.310167Z",
  "live": [
   "adesanya-says-shackles-are-off-ahead-of-magomedov-fight-y19ywv",
   "aj-no-better-time",
@@ -923,6 +1001,7 @@
   "gallagher-expects-fury-joshua-to-end-in-a-stoppage-ejnbmi",
   "garbrandt-says-he-s-moving-on-from-ufc-after-12-years-97s8wg",
   "garcia-says-he-can-exploit-ennis-and-haney-s-defense-3dadix",
+  "garry-slams-dana-white-for-spinning-makhachev-loss-negativel-3toade",
   "haney-camp-stops-pushing-voluntary-testing-before-december-1-wfbdau",
   "hearn-accuses-dana-white-of-mocking-british-fans-over-fury-j-nitkug",
   "hearn-floats-catterall-walker-world-title-fight-if-belt-is-v-pqcruc",
