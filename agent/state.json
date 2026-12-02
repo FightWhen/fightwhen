@@ -941,9 +941,75 @@
   "Odh0NFA7YwA",
   "gRKyLmvT9YM",
   "3cUfoqziOnM",
-  "mE6p7KFirPU"
+  "mE6p7KFirPU",
+  "i1X-JvQS28k",
+  "Un8nO_V1eFE",
+  "PnlwcG2VAZM",
+  "1DgQFpcPWSw",
+  "cjSHzIPl8d4",
+  "JT8lUQrjVm4",
+  "YmSfTf7sBC8",
+  "pPd_sO-0NXQ",
+  "zVrBJlr5zYs",
+  "3zVvVM8Pv2U",
+  "Xkk-Xgxu264"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Bold prediction",
+   "h": "Haney Warns Paro He'll Get Hurt If Fight Turns Wild",
+   "sum": "Haney says his camp has studied his opponent's flaws and he'll make him pay, whether it's a boxing match or a brawl.",
+   "tags": [
+    "Devin Haney",
+    "Paro",
+    "Brian Norman"
+   ],
+   "q": "If he wants to box, we could box. But if he comes in and he gets crazy, he will get hurt.",
+   "who": "Devin Haney",
+   "ctx": "DAZN Boxing interview promoting Haney vs Paro, Dec. 19",
+   "ev": "HANEY VS PARO",
+   "body": [
+    "Asked what kind of fight he expects, Haney was told he isn't one for a firefight but doesn't often back down from one either. He said his camp has been studying his opponent and knows his flaws and tendencies.",
+    "Haney said he'll make his opponent pay no matter how he comes, and put it plainly: “I think I make him pay regardless”. If the other man wants a boxing match, Haney is happy to give him one.",
+    "If the fight turns wild, Haney says his opponent will be the one who suffers, and he compared it to a past fight: “similar to how Brian Norman did”.",
+    "Why it matters: Haney is telling Paro he's ready for either kind of fight, and that a brawl would play into his hands. The video promotes Haney vs Paro on Dec. 19 live on DAZN."
+   ],
+   "id": "haney-warns-paro-he-ll-get-hurt-if-fight-turns-wild-jt8luq",
+   "src": "DAZN Boxing",
+   "url": "https://www.youtube.com/watch?v=JT8lUQrjVm4&t=17s",
+   "clip": "https://www.youtube.com/watch?v=JT8lUQrjVm4",
+   "vid": "JT8lUQrjVm4",
+   "published": "2026-12-02T20:07:23.084809Z"
+  },
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Bold prediction",
+   "h": "Mendoza Predicts Ortiz Fight Won't Reach The Scorecards",
+   "sum": "Brian Mendoza expects a war with Vergil Ortiz that ends early, and says Ortiz's undefeated record and physical edges don't worry him.",
+   "tags": [
+    "Brian Mendoza",
+    "Vergil Ortiz"
+   ],
+   "q": "I just don't care, man. You're a human just like I am.",
+   "who": "Brian Mendoza",
+   "ctx": "Interview released by Premier Boxing Champions",
+   "ev": "MENDOZA VS ORTIZ",
+   "body": [
+    "Brian Mendoza says he sees his Dec. 5 fight with Vergil Ortiz ending before the final bell. He expects both men to trade heavy shots rather than box for the scorecards.",
+    "Mendoza says that style makes a decision unlikely. In his words, “we throw bombs, we go in there, we go to war.” He adds that he's fine with however many rounds it goes.",
+    "He also addressed the talk about undefeated records and \"the next monster.\" Mendoza says he doesn't care about how many people his opponent has knocked out, how strong or tall he is supposed to be, or any other advantage. He says he only worries about what he brings to the table.",
+    "Why it matters: Mendoza is telling fans to expect a firefight and says he isn't intimidated by Ortiz's reputation. That sets up a fight he thinks will be settled early."
+   ],
+   "id": "mendoza-predicts-ortiz-fight-won-t-reach-the-scorecards-zvrbjl",
+   "src": "Premier Boxing Champions",
+   "url": "https://www.youtube.com/watch?v=zVrBJlr5zYs&t=15s",
+   "clip": "https://www.youtube.com/watch?v=zVrBJlr5zYs",
+   "vid": "zVrBJlr5zYs",
+   "published": "2026-12-02T20:07:23.084809Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -1261,7 +1327,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-02T18:09:24.386897Z",
+ "last_full_run": "2026-12-02T20:07:23.084809Z",
  "last_search": "2026-12-02T16:13:41.757985Z",
  "live": [
   "adesanya-bets-experience-beats-magomedov-after-four-straight-i7gin6",
@@ -1340,6 +1406,7 @@
   "luna-fires-back-at-topuria-over-dislocated-shoulder-claims-6fwu--",
   "martin-wants-serrano-to-break-her-ko-record-in-farewell-figh-21xbvz",
   "matty-harris-teases-big-announcement-after-stunning-denmark--5hryme",
+  "mcguigan-picks-fury-on-points-or-late-over-joshua-un8no_",
   "mcguigan-picks-joshua-to-beat-fury-by-decision-or-stoppage-hdwbtq",
   "mendoza-accepts-ortiz-fight-vows-to-deliver-next-big-upset-0-ozsx",
   "mendoza-says-taking-ortiz-fight-was-an-easy-decision-hltfs3",
