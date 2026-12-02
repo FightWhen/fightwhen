@@ -1,6 +1,36 @@
 [
  {
   "fid": null,
+  "c": "ufc",
+  "mood": "Hype",
+  "h": "Pereira Expects Light Heavyweight Title Shot If He Drops Back Down",
+  "sum": "MMA Fighting reports Alex Pereira says a light heavyweight title shot is part of his contract if he moves back down.",
+  "tags": [
+   "Alex Pereira",
+   "Sergei Pavlovich",
+   "Ciryl Gane",
+   "Magomed Ankalaev",
+   "Israel Adesanya",
+   "UFC 335"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "MMA Fighting reports that Alex Pereira expects a UFC title fight in the near future, either way. He is focused on becoming the first UFC fighter to win a title in three divisions.",
+   "Pereira faces Sergei Pavlovich in the co-main event of UFC 335 on Dec. 12. The winner could become the next challenger for Ciryl Gane. Pereira says a light heavyweight title shot is written into his contract if he drops back down to 205 pounds.",
+   "Pereira previously held the light heavyweight title, defending it three times by knockout. He lost it to Magomed Ankalaev and won it back in the rematch before moving up to heavyweight."
+  ],
+  "id": "brief-pereira-expects-light-heavyweight-title-shot-if-he-drops-bac-545d59",
+  "src": "MMA Fighting",
+  "url": "https://www.mmafighting.com/ufc/524088/morning-report-alex-pereira-expects-light-heavyweight-title-shot-if-he-drops-back-down-thats-actually-in-my-contract",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-02T13:57:07Z"
+ },
+ {
+  "fid": null,
   "c": "boxing",
   "mood": "Hype",
   "h": "Hitchins vs Rodriguez Reportedly Headlines Feb. 5 Zuffa Boxing Card",
