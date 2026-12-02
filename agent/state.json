@@ -925,9 +925,81 @@
   "YhdMH8TP5Ak",
   "0WbvTWO88ZQ",
   "Wxe2fX4DSMQ",
-  "6U6pug4fTj8"
+  "6U6pug4fTj8",
+  "C1KK3kGfZRc",
+  "6srRi9MoVfY",
+  "51hho_5_PTI",
+  "_LcRlOuZ0Uk",
+  "HYoOyXqB6lE",
+  "7YSjZC9AZXY",
+  "B5rU77wBxCs",
+  "29ZV9rEnytM",
+  "RwHuSGIf1CY",
+  "FJNzgvjU2dE",
+  "PNBXPuPVkjk",
+  "kWGw6XYsN34",
+  "Odh0NFA7YwA",
+  "gRKyLmvT9YM",
+  "3cUfoqziOnM",
+  "mE6p7KFirPU"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Bad blood",
+   "h": "Shalom Hits Back At Bakole: Contract Stands, Fights Were Offered",
+   "sum": "Ben Shalom answers Bakole's 'heartless' claim, saying the heavyweight is still under contract and has been unavailable for every fight offered since.",
+   "tags": [
+    "Ben Shalom",
+    "Martin Bakole"
+   ],
+   "q": "he's been unavailable for all of those and then he pops up on a card without having signed or appeared to have signed a promoter in December",
+   "who": "Ben Shalom, promoter",
+   "ctx": "Interview with Seconds Out",
+   "ev": "SHALOM VS BAKOLE CONTRACT DI",
+   "body": [
+    "Promoter Ben Shalom has responded to Martin Bakole's claim that he was heartless. Shalom says Bakole still has contractual obligations to his business. He says he hasn't been able to speak to the fighter for some time because he believes Bakole was advised not to.",
+    "Shalom says his company has offered Bakole several fights since then and that Bakole was unavailable for all of them. He then questioned how Bakole ended up on a December card without apparently having signed a promoter, calling the situation shady.",
+    "On the pain Bakole described, Shalom said “I can only imagine what's being put in his ear”. He asked people to compare what Bakole earned before and after signing with him, saying “we changed his life completely”. He said he doesn't blame Bakole himself, but believes people around him are making a fortune. Asked whether the December fight will go ahead, he said he has offered a practical solution but wouldn't spell it out.",
+    "Why it matters: Bakole says he's moved on to a new deal, while his former promoter insists the contract still binds him. That leaves his December appearance and future plans hanging on a possible legal fight."
+   ],
+   "id": "shalom-hits-back-at-bakole-contract-stands-fights-were-offer-51hho_",
+   "src": "Seconds Out",
+   "url": "https://www.youtube.com/watch?v=51hho_5_PTI&t=418s",
+   "clip": "https://www.youtube.com/watch?v=51hho_5_PTI",
+   "vid": "51hho_5_PTI",
+   "published": "2026-12-02T18:09:24.386897Z"
+  },
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Callout",
+   "h": "Shalom Demands Thorsland Decide Before Friday's Interim Title Fight",
+   "sum": "Boxxer boss Ben Shalom says someone isn't being honest about Thorsland's weight plans and wants a ruling before two unbeaten fighters contest an interim belt.",
+   "tags": [
+    "Ben Shalom",
+    "Dina Thorsland",
+    "Franchesca Hennessy",
+    "Yana Wu"
+   ],
+   "q": "Make the decision now before Friday so that they can fight for the world title",
+   "who": "Ben Shalom, Boxxer founder and CEO",
+   "ctx": "Final press conference before Azim vs Valenzuela on DAZN",
+   "ev": "AZIM VS VALENZUELA",
+   "body": [
+    "Ben Shalom used the final press conference to lash out over the WBC interim women's bantamweight title. Franchesca Hennessy and Yana Wu, both unbeaten, fight for it on the Azim undercard.",
+    "Shalom pointed to Lauren Price becoming undisputed last week. He said Michaela Mayer and her promoters waited until the final week to say she was vacating for six months. In his telling, that delay is what held up a world title fight until something had to give.",
+    "He said Thorsland's manager is saying she is staying at the weight, while the promoter says she is going up. Danish news the day before reported she is going up, too. His verdict: “someone isn't being honest.” He added: “Put the fighters first and let them fight for a world title.”",
+    "Why it matters: Hennessy and Wu are risking their unbeaten records for an interim belt, and the winner is lined up to face Thorsland early in 2027. If she moves up in weight, the interim title could become the world title."
+   ],
+   "id": "shalom-demands-thorsland-decide-before-friday-s-interim-titl-_lcrlo",
+   "src": "Seconds Out",
+   "url": "https://www.youtube.com/watch?v=_LcRlOuZ0Uk&t=1325s",
+   "clip": "https://www.youtube.com/watch?v=_LcRlOuZ0Uk",
+   "vid": "_LcRlOuZ0Uk",
+   "published": "2026-12-02T18:09:24.386897Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -1189,7 +1261,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-02T16:13:41.757985Z",
+ "last_full_run": "2026-12-02T18:09:24.386897Z",
  "last_search": "2026-12-02T16:13:41.757985Z",
  "live": [
   "adesanya-bets-experience-beats-magomedov-after-four-straight-i7gin6",
@@ -1252,6 +1324,7 @@
   "hysa-weighs-in-15-pounds-heavier-than-kabayel-for-wbc-showdo-cexewz",
   "hysa-won-t-say-knockout-but-hints-at-one-against-kabayel-gjcb0x",
   "ingle-says-wilder-is-not-the-fighter-he-was-warns-of-bakole--rv2d2o",
+  "juarez-promises-to-embarrass-vargas-in-one-sided-beatdown-b5ru77",
   "juarez-vows-to-crush-vargas-dreams-on-benavidez-undercard-rjkf56",
   "kabayel-open-to-dubois-hrgovic-or-fury-joshua-winner-next-5xlic3",
   "kabayel-retains-wbc-title-as-hysa-s-elbow-injury-ends-fight-ywnazf",
@@ -1262,6 +1335,7 @@
   "kessler-calls-froch-a-chicken-after-comeback-win-in-denmark-edadj9",
   "kraus-says-whitaker-isn-t-ready-and-vows-to-knock-him-out-_is5li",
   "lara-stands-by-calling-tszyu-a-basic-fighter-agj4i_",
+  "liddard-picks-fury-over-joshua-says-style-suits-older-man-6srri9",
   "lopes-wants-war",
   "luna-fires-back-at-topuria-over-dislocated-shoulder-claims-6fwu--",
   "martin-wants-serrano-to-break-her-ko-record-in-farewell-figh-21xbvz",
@@ -1290,6 +1364,7 @@
   "result-2026-11-28-agit-kabayel-nelson-hysa-agit-kabayel-nelson-hysa",
   "richman-believes-he-can-put-pague-away-in-hershey-main-event-g36pne",
   "richman-sees-pague-fight-ending-in-stoppage-or-decision-rlhybt",
+  "romero-eyes-160-title-run-says-he-can-beat-ennis-ortiz-fundo-rwhusg",
   "romero-says-he-s-ducking-nobody-eyes-ortiz-showdown-xg8eux",
   "sanchez-says-de-la-hoya-and-marquez-are-jealous-of-canelo-tz_lxi",
   "sanchez-says-haney-thinks-he-s-bigger-than-boxing-over-vada-zv_rgc",
