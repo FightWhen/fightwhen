@@ -1,5 +1,33 @@
 [
  {
+  "fid": "2026-12-10-diaz-chaves",
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Diaz Says He'd Love To Fight Pit Bull Cruz At 140",
+  "sum": "Christopher Diaz, asked who he wants next, picks Pit Bull Cruz at 140 while hosts hype it as a multimillion-dollar fight.",
+  "tags": [
+   "Christopher Diaz",
+   "Isaac Cruz",
+   "Chaves"
+  ],
+  "q": "I would love to fight Pit Bull. 140.",
+  "who": "Christopher Diaz",
+  "ctx": "Podcast interview on Weighing In with Travis Hartman",
+  "ev": "DIAZ VS CHAVES",
+  "body": [
+   "Asked who he wants after his next fight, Diaz named Pit Bull Cruz at 140 pounds. The hosts had pushed him for a big name, and a money fight with Davis at 135 came up first.",
+   "The hosts loved the matchup. They called it a main event, or a co-main only on a huge card. One host said that as a TV executive he would pay millions for it, and another called it a “can't miss” fight.",
+   "Diaz also acknowledged the fight he has scheduled with Chaves, but said he is training with the bigger names in mind. The hosts framed Chaves as one rock in the middle of the road that has to be cleared first.",
+   "Why it matters: Diaz has Chaves on December 10, and he has now put Pit Bull Cruz on the table as his preferred next step if he wins."
+  ],
+  "id": "diaz-says-he-d-love-to-fight-pit-bull-cruz-at-140-y72vg3",
+  "src": "Weighing In with Travis Hartman",
+  "url": "https://www.youtube.com/watch?v=Y72VG3K1Xdc&t=40s",
+  "clip": "https://www.youtube.com/watch?v=Y72VG3K1Xdc",
+  "vid": "Y72VG3K1Xdc",
+  "published": "2026-12-02T04:40:29.734225Z"
+ },
+ {
   "fid": null,
   "c": "boxing",
   "mood": "Bad blood",
