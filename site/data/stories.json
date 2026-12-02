@@ -1,5 +1,33 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Hitchins vs Rodriguez Reportedly Headlines Feb. 5 Zuffa Boxing Card",
+  "sum": "Bad Left Hook reports that Richardson Hitchins is reportedly set to face Julian Rodriguez in a February 5 Zuffa Boxing main event.",
+  "tags": [
+   "Richardson Hitchins",
+   "Julian Rodriguez",
+   "Dan Rafael",
+   "Zuffa Boxing"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bad Left Hook reports, citing Dan Rafael, that former super lightweight champion Richardson Hitchins is reportedly set to open his 2027 campaign in a February 5 Zuffa Boxing main event against Julian Rodriguez.",
+   "Hitchins is 21-0 with 8 knockouts. He won the IBF belt over Liam Paro and made his first defense against George Kambosos Jr. He has since moved to welterweight, where he beat Ricardo Salas last July, and an attempted bout with Keyshawn Davis fell through.",
+   "Rodriguez is 26-1 with 15 knockouts and has won five straight fights, including three over undefeated opponents. His only loss came to Jose Pedraza in 2021."
+  ],
+  "id": "brief-hitchins-vs-rodriguez-reportedly-headlines-feb-5-zuffa-boxin-60f1c8",
+  "src": "Bad Left Hook",
+  "url": "https://www.badlefthook.com/boxing-news/120654/richardson-hitchins-vs-julian-rodriguez-reportedly-headlines-february-5th-zuffa-show",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-02T06:52:08Z"
+ },
+ {
   "fid": "2026-12-10-diaz-chaves",
   "c": "boxing",
   "mood": "Callout",
