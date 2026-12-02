@@ -868,9 +868,43 @@
   "HZ2mgrfC2Sc",
   "U_FXfkCaqww",
   "Nkv-QFiCcA0",
-  "WT7j4J3Klrc"
+  "WT7j4J3Klrc",
+  "WRVwjwES5CM",
+  "jnGwl-jLJsc",
+  "D8Xp56a4dfw",
+  "biztriVsNvY",
+  "xt8x6fOzPbc",
+  "QWxeq6fHCUo"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Respect",
+   "h": "Charlo Calls Ennis Possibly Toughest Fighter In The Division",
+   "sum": "Jermell Charlo praises Boots Ennis as a dangerous test and says Mendoza is no pushover against Ortiz, while saying he doesn't care who wins.",
+   "tags": [
+    "Jermell Charlo",
+    "Boots Ennis",
+    "Brian Mendoza"
+   ],
+   "q": "Boo is possibly the hardest fighter in the division at 54.",
+   "who": "Jermell Charlo",
+   "ctx": "Media workout in Sydney, Australia",
+   "ev": "CHARLO MEDIA WORKOUT",
+   "body": [
+    "Asked about Boots Ennis at the Sydney media workout, Charlo called him a solid fighter with a good amateur pedigree. He said that kind of background makes great fights for him.",
+    "Charlo pointed to Ennis's recent fights and said many people think they can edge him, but he is a tough fight. He said he is happy to take on the fighters in all the divisions he is moving through.",
+    "On Ortiz vs Mendoza, Charlo said Mendoza is no walk in the park and has been training with Lara. He said “Mendoza not no pushover.” He then added that he doesn't care who wins either fight.",
+    "Why it matters: A former champion returning after three years away is naming Ennis as the biggest obstacle in the division. That suggests Charlo is already thinking about who he wants to face next."
+   ],
+   "id": "charlo-calls-ennis-possibly-toughest-fighter-in-the-division-jngwl-",
+   "src": "FightHype",
+   "url": "https://www.youtube.com/watch?v=jnGwl-jLJsc&t=605s",
+   "clip": "https://www.youtube.com/watch?v=jnGwl-jLJsc",
+   "vid": "jnGwl-jLJsc",
+   "published": "2026-12-02T02:25:53.698866Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -1104,8 +1138,8 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-02T00:06:51.741887Z",
- "last_search": "2026-12-01T20:38:26.310167Z",
+ "last_full_run": "2026-12-02T02:25:53.698866Z",
+ "last_search": "2026-12-02T02:25:53.698866Z",
  "live": [
   "adesanya-bets-experience-beats-magomedov-after-four-straight-i7gin6",
   "adesanya-says-shackles-are-off-ahead-of-magomedov-fight-y19ywv",
@@ -1115,6 +1149,7 @@
   "arlovski-accuses-bkfc-of-ignoring-agreement-on-treatment-cos-5rwdft",
   "atlas-says-cruz-clearly-won-questions-split-decision-in-russ-zym5yx",
   "atlas-says-hysa-won-t-last-the-night-against-kabayel-yvg79u",
+  "bakole-confirms-zuffa-deal-rips-ex-promoter-shalom-as-heartl-wrvwjw",
   "bakole-picks-fury-over-joshua-in-lopsided-80-20-prediction-zgvedk",
   "bakole-replaces-opetaia",
   "benavidez-bigger-fight",
