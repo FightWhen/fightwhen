@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-02T18:14:14.638550+00:00",
+ "_last_full_run": "2026-12-02T20:25:12.511737+00:00",
  "wiki-ufc": {
   "fp": "179807d2a8b4f37d",
   "events": [
@@ -471,9 +471,9 @@
   "checked": "2026-12-02T03:39:43.118432+00:00"
  },
  "one": {
-  "fp": "f8ecd2ff54980450",
+  "fp": "501c154e2167f377",
   "events": [],
-  "checked": "2026-12-02T12:33:30.965644+00:00"
+  "checked": "2026-12-02T20:25:12.511737+00:00"
  },
  "bkfc": {
   "fp": "e54bd427482c44e5",
@@ -583,7 +583,7 @@
   "checked": "2026-11-30T15:29:41.410479+00:00"
  },
  "matchroom": {
-  "fp": "21c763dc1282526c",
+  "fp": "4d1f94f2d6faacbd",
   "events": [
    {
     "name": "Walker VS Rocha",
@@ -712,7 +712,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-02T18:14:14.638550+00:00"
+  "checked": "2026-12-02T20:25:12.511737+00:00"
  },
  "pbc": {
   "fp": "bccb8620d384c950",
@@ -907,9 +907,9 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "card:UFC Fight Night: Adesanya vs. Magomedov": {
-  "fp": "71fef15ac1207d8c",
+  "fp": "58ade6c1d62bfcc8",
   "bouts": [],
-  "checked": "2026-12-01T00:09:59.904889+00:00"
+  "checked": "2026-12-02T20:25:12.511737+00:00"
  },
  "card:Tyson Fury vs. Anthony Joshua": {
   "fp": "ea800810fdd6b255",
@@ -993,7 +993,7 @@
   "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "zuffa": {
-  "fp": "3db41e8c1ccff94d",
+  "fp": "575898b22fd9ffd5",
   "events": [
    {
     "name": "Riyadh Season Zuffa Boxing 14",
@@ -1006,24 +1006,24 @@
     "bouts": [
      {
       "a": "Aaron McKenna",
-      "b": "Jevgenijs \"The Hurricane\" Aleksejevs",
-      "weight": null,
+      "b": "Jevgenijs “The Hurricane” Aleksejevs",
+      "weight": "Middleweight",
       "title": true
      }
     ],
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-02T18:14:14.638550+00:00"
+  "checked": "2026-12-02T20:25:12.511737+00:00"
  },
  "iba": {
-  "fp": "203e27663ac5753f",
+  "fp": "607f930f9f9047cd",
   "events": [
    {
-    "name": "IBA President’s Cup finals",
+    "name": "IBA President's Cup finals",
     "date": "2026-12-04",
     "start_utc": null,
-    "venue": "Sinan Erdem Dome, Istanbul",
+    "venue": "Sinan Erdem Dome, Istanbul, Türkiye",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -1038,7 +1038,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-01T00:09:59.904889+00:00"
+  "checked": "2026-12-02T20:25:12.511737+00:00"
  },
  "card:Zuffa Boxing": {
   "fp": "0809bf6763ae9d1a",
