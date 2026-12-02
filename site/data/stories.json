@@ -1,5 +1,61 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Bakole Tells Joshua To Retire After Fury Fight, Citing Risk",
+  "sum": "Martin Bakole says Anthony Joshua should walk away after facing Tyson Fury, arguing the risk is now too high and the money already made.",
+  "tags": [
+   "Martin Bakole",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "But it's too risk for Joshua now. I think he should retire. Make a good money.",
+  "who": "Martin Bakole",
+  "ctx": "Interview with Fight Hub TV",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Martin Bakole thinks Anthony Joshua should call it a day once the Tyson Fury fight is over. He says that after this fight, fighters have “nothing to lose”, so he asks why not retire.",
+   "Bakole says that if fighters stay in the game, it should only be to make money off their name. He says the risk is now too high for Joshua and that he should take a good payday and stop.",
+   "He also points to Joshua's life outside the ring, saying he has a future and a son and daughter now. The conversation also touches on his standing in the UK as a two-time champ and on how much he has already achieved.",
+   "Why it matters: Fury vs Joshua is already framed as a huge night, and a fellow heavyweight openly suggesting it could be Joshua's last adds a retirement storyline to the build-up."
+  ],
+  "id": "bakole-tells-joshua-to-retire-after-fury-fight-citing-risk-f_ovlm",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=F_OVLMCY2zM&t=7s",
+  "clip": "https://www.youtube.com/watch?v=F_OVLMCY2zM",
+  "vid": "F_OVLMCY2zM",
+  "published": "2026-12-02T16:13:41.757985Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Matty Harris Teases Big Announcement After Stunning Denmark Knockout",
+  "sum": "Heavyweight Matty Harris says news is coming after his first-round knockout in Denmark, but he won't name an opponent or say what is in the works.",
+  "tags": [
+   "Matty Harris",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "I know we're going to be having some exciting news soon.",
+  "who": "Matty Harris",
+  "ctx": "Post-fight interview with iFL TV",
+  "ev": "MATTY HARRIS",
+  "body": [
+   "Matty Harris says his right hand ended the night in the first round in Denmark, with around a minute left in the round by his own estimate. He admitted he started fast, then settled in and followed a game plan from his corner: “Double jab, step, bang, bang.”",
+   "Asked what comes next, Harris said he gets a week off before heading back to training in Spain. He teased that something is in the works and will be announced soon, but he wouldn't give details. When pressed on whether a big fight is lined up, he replied, “Mind your damn business.”",
+   "Harris said he wants to be pushing for titles but insisted there's no rush. He praised his team for moving him at a pace that lets him build his profile and keep learning. He also joked that he probably won't watch Fury vs Joshua because he'll be in camp, then said he might go, or else watch on TV.",
+   "Why it matters: Harris is stacking knockouts at heavyweight and hinting that his next move is close. Fans should watch for an announcement soon."
+  ],
+  "id": "matty-harris-teases-big-announcement-after-stunning-denmark--5hryme",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=5HrYMEeAqlo&t=160s",
+  "clip": "https://www.youtube.com/watch?v=5HrYMEeAqlo",
+  "vid": "5HrYMEeAqlo",
+  "published": "2026-12-02T16:13:41.757985Z"
+ },
+ {
   "fid": null,
   "c": "ufc",
   "mood": "Hype",
