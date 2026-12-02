@@ -1,5 +1,87 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Card change",
+  "h": "Ryan Garcia and Teofimo Lopez Agree Terms for February 6 Fight",
+  "sum": "BoxingScene reports that Ryan Garcia and Teofimo Lopez have agreed terms for a fight on February 6.",
+  "tags": [
+   "Ryan Garcia",
+   "Teofimo Lopez"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that Ryan Garcia and Teofimo Lopez have agreed terms for a fight set for February 6.",
+   "The item does not give further details such as the venue, weight class or broadcaster."
+  ],
+  "id": "brief-ryan-garcia-and-teofimo-lopez-agree-terms-for-february-6-fig-b68268",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/ryan-garcia-and-teofimo-lopez-agree-terms-for-february-6-fight",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-02T22:10:58Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Shalom Slams Zuffa Interference, Rules Out Talks With Dana White",
+  "sum": "Promoter Ben Shalom says he won't speak to Dana White or Nick Khan, accusing a public company of interfering with every contract possible.",
+  "tags": [
+   "Ben Shalom",
+   "Dana White",
+   "Nick Khan"
+  ],
+  "q": "They're a public company that are funded by external sources that are not good for boxing and that have targeted an independent business",
+  "who": "Ben Shalom",
+  "ctx": "Interview with iFL TV",
+  "ev": "SHALOM VS ZUFFA",
+  "body": [
+   "Asked whether he has spoken to Dana White or Nick Khan during the dispute over his fighters, Shalom said no and asked what there was to talk about. He also ruled out a conversation with anyone from that side.",
+   "Shalom claimed Nick Khan called him and pressured him to release someone from an injunction. He also said a Zuffa Boxing deal was being credited to a former head of boxing at his company, and that the first Zuffa Boxing show had three or four fighters from his stable on it.",
+   "He said he believes a conspiracy to interfere with his business began in 2023, targeting his fighters, finances and staff. He said he has handed the matter to lawyers and that they have told him he's talking too much. Of the way this will end, he said “it won't end well.”",
+   "Why it matters: Shalom's refusal to engage with Zuffa's leadership suggests the fight over fighter contracts is heading further into the legal arena, with a few fighters from his stable caught in the middle."
+  ],
+  "id": "shalom-slams-zuffa-interference-rules-out-talks-with-dana-wh-qezcrn",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=qeZcrnTkocI&t=881s",
+  "clip": "https://www.youtube.com/watch?v=qeZcrnTkocI",
+  "vid": "qeZcrnTkocI",
+  "published": "2026-12-02T22:07:55.990491Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Romero Vows To Steal The Show On Benavidez Card",
+  "sum": "Unbeaten prospect Marco Romero says he'll open the Dec. 5 card with a statement and claims a win seals Prospect of the Year.",
+  "tags": [
+   "Marco Romero",
+   "David Benavidez",
+   "Vergil Ortiz",
+   "Emiliano Vargas"
+  ],
+  "q": "I'm gonna steal the show, steal all the fans",
+  "who": "Marco Romero",
+  "ctx": "Interview with Sean Zittel",
+  "ev": "ROMERO ON DEC. 5 BENAVIDEZ C",
+  "body": [
+   "Marco Romero (16-0, 14 KOs) says he is going into his Dec. 5 fight determined to take the spotlight on a stacked card that includes David Benavidez, Vergil Ortiz and Emiliano Vargas. He knows everyone on the bill wants the same thing.",
+   "Romero is set to open the night, which he sees as a chance to set the tone. He says he'll do something impressive every time he steps in the ring, and that \"it's just a matter of what and when.\"",
+   "He makes his case for Prospect of the Year by pointing to seven fights last year, six this year, a deal with a big promotional company and two strong national TV showings. He says “with this win on December 5th is going to solidify it for sure”. He also says he's a full-package fighter who mixes aggression with counterpunching and takes his footwork from Lomachenko.",
+   "Why it matters: Romero is opening a card full of Mexican-American stars, and he is telling fans exactly what he plans to do with that slot. A big performance could win him a new fan base and strengthen his Prospect of the Year claim."
+  ],
+  "id": "romero-vows-to-steal-the-show-on-benavidez-card-xnixic",
+  "src": "Sean Zittel",
+  "url": "https://www.youtube.com/watch?v=XniXIcxfIG4&t=55s",
+  "clip": "https://www.youtube.com/watch?v=XniXIcxfIG4",
+  "vid": "XniXIcxfIG4",
+  "published": "2026-12-02T22:07:55.990491Z"
+ },
+ {
   "fid": "fj",
   "c": "boxing",
   "mood": "Bold prediction",
