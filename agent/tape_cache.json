@@ -1177,5 +1177,28 @@
   "values": {},
   "conflicts": [],
   "sources": []
+ },
+ "hasanboy-dusmatov": {
+  "v": 2,
+  "checked": "2026-12-02",
+  "values": {
+   "dob": "1993-06-24",
+   "height_in": 61.5,
+   "stance": "Southpaw",
+   "country": "UZB",
+   "record": "7-0"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Hasanboy Dusmatov"
+  ]
+ },
+ "roderick-bautista": {
+  "v": 2,
+  "checked": "2026-12-02",
+  "values": {},
+  "conflicts": [],
+  "sources": []
  }
 }
