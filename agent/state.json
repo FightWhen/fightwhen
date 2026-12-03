@@ -1062,9 +1062,92 @@
   "-9pc-gXsH2Y",
   "HPNV1zBDGVw",
   "1K1TFK-YHbc",
-  "weFA3daEbQI"
+  "weFA3daEbQI",
+  "T4TkuMm8ntY",
+  "8QrcF0DKVoU",
+  "gWcyV7IoDKU",
+  "DGDujdxSpMM",
+  "cza33rbrjAw",
+  "mwxMgdbt09w",
+  "O_XucYFkWCk",
+  "v5PKmCl66dM",
+  "ocdYfGUjqR8",
+  "v9u-AtGyAdE",
+  "cWGCcTEv9Rk",
+  "wUogOti_x5w",
+  "d3UiYbrshDY",
+  "D8mp4i3_2hU",
+  "Niihvr5Ejn4",
+  "kRcsbj5wpVg",
+  "wqdBGkEAAwc",
+  "qGrmuT9-MoM",
+  "EscMVUzQGdc",
+  "X838UswnJ6M",
+  "T6p0IZsOUqI",
+  "9zGVnb7io_8",
+  "kHhG10JiP8E",
+  "WsgOqMTXN-E",
+  "lC5vEe7nHQ8",
+  "ChDc8qTUdA8"
  ],
- "pending": [],
+ "pending": [
+  {
+   "fid": "2026-12-05-ufc-fight-night-adesanya-vs-m",
+   "c": "ufc",
+   "mood": "Card change",
+   "h": "Kopylov Steps In On Three Days' Notice To Face Adesanya",
+   "sum": "Shara Bullet is out of the Adesanya main event, and Roman Kopylov takes the fight with only three days to prepare.",
+   "tags": [
+    "Israel Adesanya",
+    "Roman Kopylov",
+    "Shara Bullet"
+   ],
+   "q": "I think he's probably going to go for broke, which makes for a pretty exciting fight.",
+   "who": "Mike Heck, MMA Fighting",
+   "ctx": "MMA Fighting breaking news reaction show",
+   "ev": "ADESANYA VS KOPYLOV",
+   "body": [
+    "UFC Saudi Arabia has lost its original main event. Shara Bullet is out of his fight with Israel Adesanya, and Roman Kopylov is replacing him. MMA Fighting's Mike Heck says Kopylov is “stepping in on 3 days notice”.",
+    "Heck and Alexander K. Lee called it a big hit to the card. Lee said he was disappointed because he wanted to see Bullet against Adesanya, though he praised Kopylov for smartly taking the opportunity. Heck called it “house money as it gets” for Kopylov, who he said has nothing to lose and will likely go all out.",
+    "The analysts also noted Adesanya is on a four-fight losing streak. They discussed his camp change and the split with City Kickboxing. Lee said a loss to Kopylov might be the last time we see Adesanya in the octagon, and both suggested the Machado Garry vs Amosov co-main event carries more divisional stakes.",
+    "Why it matters: Adesanya's comeback attempt now comes against a late-notice opponent with little to lose. A fifth straight loss would raise serious questions about his future, and Kopylov could turn the opportunity into a career-defining win."
+   ],
+   "id": "kopylov-steps-in-on-three-days-notice-to-face-adesanya-x838us",
+   "src": "MMA Fighting",
+   "url": "https://www.youtube.com/watch?v=X838UswnJ6M&t=202s",
+   "clip": "https://www.youtube.com/watch?v=X838UswnJ6M",
+   "vid": "X838UswnJ6M",
+   "published": "2026-12-03T15:05:20.956350Z"
+  },
+  {
+   "fid": null,
+   "c": "ufc",
+   "mood": "Bold prediction",
+   "h": "Santos Vows To Knock Out Abdullaev And Prove Dana Wrong",
+   "sum": "Mairon Santos says the hype around Akbar Abdullaev is overblown and promises a knockout to send a message to the UFC and Dana White.",
+   "tags": [
+    "Mairon Santos",
+    "Akbar Abdullaev",
+    "Dana White"
+   ],
+   "q": "I guarantee I'll give my life to knock this guy out, to send a message to the UFC",
+   "who": "Mairon Santos",
+   "ctx": "Interview with MMA Fighting",
+   "ev": "SANTOS VS ABDULLAEV",
+   "body": [
+    "Mairon Santos says Dana White's praise for Akbar Abdullaev has built up a lot of hype. He points out that White called Abdullaev maybe the greatest talent to come out of the Contender Series. Santos argues that White is less involved in the UFC than he used to be and saw the fighter without knowing his history.",
+    "Santos thinks beating Abdullaev will mean more than beating a 15th-ranked fighter, or even the opponent he was originally supposed to face, Woody. He says people now treat Abdullaev like a god after a 19-second knockout in a Contender Series mismatch against a short-notice opponent. Santos says he isn't convinced: he believes in himself far more than in anyone who has fought Abdullaev, and says “There are levels and I'm on a higher level.”",
+    "He is aiming for the finish and says it could still turn into a three-round war. His prediction is a knockout, and he wants it to send a message to White that the hype belongs with him.",
+    "Why it matters: Santos is framing this fight as a chance to take over the hype from a fighter White has praised publicly. A statement win would put him in the spotlight."
+   ],
+   "id": "santos-vows-to-knock-out-abdullaev-and-prove-dana-wrong-t6p0iz",
+   "src": "MMA Fighting",
+   "url": "https://www.youtube.com/watch?v=T6p0IZsOUqI&t=112s",
+   "clip": "https://www.youtube.com/watch?v=T6p0IZsOUqI",
+   "vid": "T6p0IZsOUqI",
+   "published": "2026-12-03T15:05:20.956350Z"
+  }
+ ],
  "channel_ids": {
   "EsNews Boxing (Elie Seckbach)": "UCI-Oq7oFGakzSzHFlTtsUsQ",
   "iFL TV": "UCdl_gZZR6BtKi45eHFGAduw",
@@ -1099,7 +1182,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-03T12:33:12.262610Z",
+ "last_full_run": "2026-12-03T15:05:20.956350Z",
  "last_search": "2026-12-03T12:33:12.262610Z",
  "live": [
   "adesanya-bets-experience-beats-magomedov-after-four-straight-i7gin6",

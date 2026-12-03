@@ -1,5 +1,31 @@
 [
  {
+  "fid": "2026-12-05-ufc-fight-night-adesanya-vs-m",
+  "c": "ufc",
+  "mood": "Card change",
+  "h": "Adesanya Gets New Opponent After Magomedov Withdraws",
+  "sum": "Bloody Elbow reports that Shara Magomedov has pulled out of the UFC Saudi Arabia main event, and Israel Adesanya now has a new opponent.",
+  "tags": [
+   "Israel Adesanya",
+   "Shara Magomedov",
+   "UFC Saudi Arabia"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bloody Elbow reports that Shara Magomedov has withdrawn from the main event at UFC Saudi Arabia.",
+   "As a result, Israel Adesanya has been given a new opponent for the bout."
+  ],
+  "id": "brief-adesanya-gets-new-opponent-after-magomedov-withdraws-d667d1",
+  "src": "Bloody Elbow",
+  "url": "https://bloodyelbow.com/2026/12/03/israel-adesanya-gets-new-opponent-as-shara-magomedov-withdraws-from-ufc-saudi-arabia-main-event/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-03T15:07:49Z"
+ },
+ {
   "fid": "2026-12-20-jarrell-miller-vs-tony-yoka",
   "c": "boxing",
   "mood": "Bold prediction",
