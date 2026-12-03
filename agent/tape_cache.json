@@ -1200,5 +1200,57 @@
   "values": {},
   "conflicts": [],
   "sources": []
+ },
+ "adam-azim": {
+  "v": 2,
+  "checked": "2026-12-03",
+  "values": {
+   "height_in": 71.0,
+   "stance": "Orthodox",
+   "country": "GBR",
+   "record": "15-0"
+  },
+  "conflicts": [
+   "dob: 2002-01-01 (Wikidata), 2002-07-21 (Wikipedia: Adam Azim)"
+  ],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Adam Azim"
+  ]
+ },
+ "gabriel-gollaz-valenzuela": {
+  "v": 2,
+  "checked": "2026-12-03",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "serrano": {
+  "v": 2,
+  "checked": "2026-12-03",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "falzon": {
+  "v": 2,
+  "checked": "2026-12-03",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "dubois": {
+  "v": 2,
+  "checked": "2026-12-03",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "han": {
+  "v": 2,
+  "checked": "2026-12-03",
+  "values": {},
+  "conflicts": [],
+  "sources": []
  }
 }

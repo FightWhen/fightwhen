@@ -270,10 +270,27 @@
     "b": [
      [
       "Adam Azim",
-      "",
+      "15-0",
       "Gabriel Gollaz Valenzuela",
       "",
-      "super lightweight"
+      "super lightweight",
+      {
+       "tape": {
+        "a": [
+         "",
+         "5′11″",
+         "",
+         "Orthodox"
+        ],
+        "b": [
+         "",
+         "",
+         "",
+         ""
+        ]
+       },
+       "ca": "GBR"
+      }
      ]
     ]
    }
@@ -1298,7 +1315,8 @@
       "",
       "Falzon",
       "",
-      ""
+      "",
+      {}
      ]
     ]
    }
@@ -1661,7 +1679,8 @@
       "",
       "Han",
       "",
-      ""
+      "",
+      {}
      ]
     ]
    }
