@@ -455,10 +455,7 @@ const cats=[
 {id:"rizin",n:"RIZIN",s:"Pride’s heir",c:"#f472b6"}
 ];
 const load=p=>fetch(p,{cache:"no-store"}).then(r=>r.json());
-const [fights,quotes,bars,ranks]=await Promise.all([load("data/fights.json"),load("data/stories.json"),load("data/bars.json").catch(()=>[]),load("data/poster.json").catch(()=>[])]);
-/* The poster: the biggest fight in the next 7 days, or the biggest coming up if nothing big is on that week. Scores come from agent/poster.py. */
-const pickNb=()=>{const sc=Object.fromEntries((ranks||[]).map(r=>[r.id,r.s])),st=x=>+new Date(x.utc||x.d+"T23:59:59Z"),now=Date.now();const up=fights.filter(x=>sc[x.id]!=null&&st(x)>now-6*36e5);if(!up.length)return fights.find(x=>x.big)||fights[0];const wk=up.filter(x=>st(x)<=now+7*864e5),pool=wk.length&&Math.max(...wk.map(x=>sc[x.id]))>=10?wk:up;return pool.reduce((a,x)=>sc[x.id]>sc[a.id]||(sc[x.id]===sc[a.id]&&st(x)<st(a))?x:a)};
-const NB=pickNb();fights.forEach(x=>{x.big=x===NB?1:0});
+const [fights,quotes,bars]=await Promise.all([load("data/fights.json"),load("data/stories.json"),load("data/bars.json").catch(()=>[])]);
 const barsFor=x=>{const ppv=/ppv/i.test((x.w||"")+" "+(x.wp||""))||x.big;const b=(bars||[]).filter(r=>(r.fights||[]).includes(x.id)||(ppv&&r.ppv));return b.length?`<div class="fbars"><span class="lab">Watch it at a bar</span>${b.map(r=>`<p><b>${esc(r.name)}</b> <small>${esc([r.town,r.note].filter(Boolean).join(" · "))}</small>${r.map?` <a href="${esc(r.map)}" target="_blank" rel="noopener">Map</a>`:""}</p>`).join("")}</div>`:""};
 load("data/status.json").then(st=>{const t=Object.values(st||{}).sort().pop();if(t)document.getElementById("upd").textContent=" Last checked "+new Date(t).toLocaleString([], {month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+"."}).catch(()=>{});
 
@@ -547,15 +544,12 @@ document.getElementById("quotes").innerHTML=qs.length?qs.map((x,i)=>`<article cl
 fitNews();
 document.getElementById("refs-n").textContent=quotes.filter(x=>x.url).length;
 document.getElementById("refs").innerHTML=quotes.filter(x=>x.url).map((x,i)=>`<li><span class="n">${i+1}</span> ${esc(x.who||x.src)}, “${esc(x.h)}”: <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)}</a>${x.clip?` · <a href="${esc(x.clip)}" target="_blank" rel="noopener">original video</a>`:""}</li>`).join("");
-const nb=NB,nbT=nb.utc||new Date().toISOString(),mb=((nb.card||[]).find(c=>c&&c.b&&c.b.length)||{b:[]}).b[0],last=n=>String(n).trim().split(/\s+/).pop();
-const pair=mb&&mb[0]&&mb[2]?[mb[0],mb[2]]:(nb.f.split(":").pop().match(/(.+?)\s+vs\.?\s+(.+)/i)||[]).slice(1);
-document.getElementById("nb-bout").innerHTML=pair.length===2?`${esc(last(pair[0]))} <span>vs</span> ${esc(last(pair[1]))}`:esc(nb.f);
-const city=(nb.v||"").includes(",")?nb.v.split(",").slice(1).join(",").trim():nb.v;
-document.getElementById("nb-when").textContent=[nb.utc?`${fmt(nb.utc,{weekday:"short",month:"short",day:"numeric"})} · ${fmt(nb.utc,{hour:"numeric",minute:"2-digit"})} ${abbr(nb.utc)}`:`${fdate(nb)} · Time TBA`,city&&city!=="Venue TBA"?city:"",nb.w&&nb.w!=="TBA"?nb.w:""].filter(Boolean).join(" · ");
-document.getElementById("tzname").textContent=place?abbr(nbT):`${abbr(nbT)} (auto)`;
+const nb=fights.find(x=>x.big);
+document.getElementById("nb-when").textContent=`${fmt(nb.utc,{weekday:"short",month:"short",day:"numeric"})} · ${fmt(nb.utc,{hour:"numeric",minute:"2-digit"})} ${abbr(nb.utc)} · Cardiff · Netflix`;
+document.getElementById("tzname").textContent=place?abbr(nb.utc):`${abbr(nb.utc)} (auto)`;
 tick();
 };
-const tick=()=>{const nb=NB;const ms=new Date(nb.utc||nb.d+"T23:59:59Z")-new Date();const el=document.getElementById("nb-cd");if(isLive(nb)){el.textContent="Live now";return}if(ms<=0){el.textContent="Fight’s over";return}const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5);el.textContent=d>0?`${d}d ${h}h`:`${h}h ${Math.floor(ms%36e5/6e4)}m`};
+const tick=()=>{const nb=fights.find(x=>x.big);const ms=new Date(nb.utc)-new Date();const el=document.getElementById("nb-cd");if(isLive(nb)){el.textContent="Live now";return}if(ms<=0){el.textContent="Fight’s over";return}const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5);el.textContent=d>0?`${d}d ${h}h`:`${h}h ${Math.floor(ms%36e5/6e4)}m`};
 const ts=document.getElementById("tab-sched"),tn=document.getElementById("tab-news"),ps=document.getElementById("sched"),pn=document.getElementById("news");
 const show=n=>{const s=n==="sched";document.body.classList.toggle("newsmode",!s);ts.setAttribute("aria-selected",s);tn.setAttribute("aria-selected",!s);ps.hidden=!s;pn.hidden=s;store.set("uc-tab",n)};
 ts.addEventListener("click",()=>show("sched"));

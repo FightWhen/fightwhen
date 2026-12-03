@@ -328,7 +328,7 @@ blockquote cite{{display:block;font:500 14px Inter;color:var(--soft);margin-top:
 """
 
 
-def prerender_home(fights, stories, today, nb=None):
+def prerender_home(fights, stories, today):
     """Put plain, crawlable versions of the schedule and news into the home page.
     The page's script replaces them with the full design as soon as it runs."""
     home = SITE / "index.html"
@@ -364,11 +364,6 @@ def prerender_home(fights, stories, today, nb=None):
         html = html.replace("</div></footer>", '<p style="margin-top:10px;font-size:14px"><a href="/es/" hreflang="es" lang="es">Español</a></p></div></footer>', 1)
     if "fw-lang" not in html:
         html = html.replace("</body>", lang_js("/es/").lstrip("\n") + "\n</body>", 1)
-    if nb:
-        import poster
-        a, b = poster.main_bout(nb)
-        bout = (f"{e(a.split()[-1])} <span>vs</span> {e(b.split()[-1])}" if a and b else e(nb["f"]))
-        html = re.sub(r'(<h1 class="bout" id="nb-bout">).*?(</h1>)', lambda m: m.group(1) + bout + m.group(2), html, count=1)
     home.write_text(html)
 
 
@@ -611,9 +606,7 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(news_page(n, by_id.get(n.get("fid")), same))
         urls.append((f"{BASE}/news/{n['id']}/", (n.get("published") or today)[:10]))
-    import poster
-    scores = poster.build(fights, SITE / "data" / "poster.json")
-    prerender_home(fights, stories, today, poster.pick(fights, scores))
+    prerender_home(fights, stories, today)
     (SITE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{e(u)}</loc><lastmod>{m}</lastmod></url>\n" for u, m in urls) + "</urlset>\n")
