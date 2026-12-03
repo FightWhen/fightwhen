@@ -1,5 +1,31 @@
 [
  {
+  "fid": "2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Azim vs Valenzuela",
+  "sum": "Adam Azim and Gabriel Gollaz Valenzuela headline Friday, December 4. Times, card and where to watch.",
+  "tags": [
+   "Adam Azim",
+   "Gabriel Gollaz Valenzuela"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "AZIM VS VALENZUELA",
+  "body": [
+   "Adam Azim and Gabriel Gollaz Valenzuela meet on Friday, December 4 at Copper Box Arena, London.",
+   "The bout: super lightweight.",
+   "Open the fight card below for the start time where you are."
+  ],
+  "id": "preview-2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-12-03T04:55:57Z"
+ },
+ {
   "fid": null,
   "c": "boxing",
   "mood": "Card change",
