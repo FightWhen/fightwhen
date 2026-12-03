@@ -1,7 +1,7 @@
 {
- "_last_full_run": "2026-12-03T15:51:32.731176+00:00",
+ "_last_full_run": "2026-12-03T18:20:08.533664+00:00",
  "wiki-ufc": {
-  "fp": "c3608ea67ea73a6e",
+  "fp": "2fa47addd90d5edc",
   "events": [
    {
     "name": "UFC Fight Night 300",
@@ -92,7 +92,7 @@
     "c": "ufc"
    },
    {
-    "name": "UFC Fight Night 295",
+    "name": "UFC Fight Night: Adesanya vs. Kopylov",
     "date": "2026-12-05",
     "start_utc": null,
     "venue": "anb Arena, Riyadh, Saudi Arabia",
@@ -103,7 +103,7 @@
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-03T01:17:10.026972+00:00"
+  "checked": "2026-12-03T18:20:08.533664+00:00"
  },
  "wiki-bkfc-year": {
   "fp": "d4f1919d00ba4ea2",
@@ -233,28 +233,42 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "ufc": {
-  "fp": "5c3fae3ab19093f5",
+  "fp": "0cc98eca1bad5280",
   "events": [
    {
-    "name": "Adesanya vs Kopylov",
+    "name": "UFC Saudi Arabia",
     "date": "2026-12-05",
-    "start_utc": "2026-12-05T18:00:00Z",
+    "start_utc": "2026-12-06T02:00:00Z",
     "venue": "Riyadh, Saudi Arabia",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Adesanya",
+      "b": "Kopylov",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
     "name": "Oliveira vs Lopes",
     "date": "2026-12-12",
-    "start_utc": "2026-12-13T02:00:00Z",
+    "start_utc": "2026-12-13T01:00:00Z",
     "venue": "T-Mobile Arena, Las Vegas, NV",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Oliveira",
+      "b": "Lopes",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -265,29 +279,50 @@
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Rodriguez",
+      "b": "Garcia",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
     "name": "Brady vs Bonfim",
     "date": "2027-01-23",
-    "start_utc": "2027-01-24T01:00:00Z",
+    "start_utc": "2027-01-24T02:00:00Z",
     "venue": "Meta APEX, Las Vegas, NV",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Brady",
+      "b": "Bonfim",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
     "name": "Van vs Kape",
     "date": "2027-01-30",
-    "start_utc": "2027-01-31T02:00:00Z",
-    "venue": "Scotiabank Arena, Toronto, ON, Canada",
+    "start_utc": "2027-01-31T01:00:00Z",
+    "venue": "Scotiabank Arena, Toronto ON",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Van",
+      "b": "Kape",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -298,18 +333,32 @@
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Salkilld",
+      "b": "Saint Denis",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
     "name": "Pyfer vs Nickal",
     "date": "2027-02-13",
-    "start_utc": "2027-02-14T01:00:00Z",
+    "start_utc": "2027-02-13T22:00:00Z",
     "venue": "Rocket Arena, Cleveland, OH",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Pyfer",
+      "b": "Nickal",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -320,11 +369,18 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "TBD",
+      "b": "TBD",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-03T15:51:32.731176+00:00"
+  "checked": "2026-12-03T18:20:08.533664+00:00"
  },
  "pfl": {
   "fp": "3f8e471857cc37ad",
@@ -478,10 +534,10 @@
   "checked": "2026-11-30T15:29:41.410479+00:00"
  },
  "matchroom": {
-  "fp": "a22556f72b2feccf",
+  "fp": "21c763dc1282526c",
   "events": [
    {
-    "name": "Walker VS Rocha",
+    "name": "Walker vs Rocha",
     "date": "2026-12-05",
     "start_utc": null,
     "venue": "Civic Hall, Wolverhampton, UK",
@@ -499,7 +555,7 @@
     "c": "boxing"
    },
    {
-    "name": "Diaz VS Chaves",
+    "name": "Diaz vs Chaves",
     "date": "2026-12-10",
     "start_utc": null,
     "venue": "Caribe Royale, Orlando, Florida, USA",
@@ -517,7 +573,7 @@
     "c": "boxing"
    },
    {
-    "name": "Fury VS Joshua",
+    "name": "Fury vs Joshua",
     "date": "2026-12-11",
     "start_utc": null,
     "venue": "Principality Stadium, Cardiff, UK",
@@ -535,7 +591,7 @@
     "c": "boxing"
    },
    {
-    "name": "Bivol VS Smith",
+    "name": "Bivol vs Smith",
     "date": "2026-12-12",
     "start_utc": null,
     "venue": "UMMC Arena, Yekaterinburg, Russia",
@@ -553,7 +609,7 @@
     "c": "boxing"
    },
    {
-    "name": "Soro VS Liddard",
+    "name": "Soro vs Liddard",
     "date": "2026-12-12",
     "start_utc": null,
     "venue": "Salle des Étoiles, Monte Carlo, Monaco",
@@ -571,7 +627,7 @@
     "c": "boxing"
    },
    {
-    "name": "Miller VS Yoka",
+    "name": "Miller vs Yoka",
     "date": "2026-12-20",
     "start_utc": null,
     "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
@@ -589,7 +645,7 @@
     "c": "boxing"
    },
    {
-    "name": "Ennis VS Kelly",
+    "name": "Ennis vs Kelly",
     "date": "2027-02-27",
     "start_utc": null,
     "venue": "State Farm Arena, Atlanta, Georgia, USA",
@@ -607,7 +663,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-03T15:51:32.731176+00:00"
+  "checked": "2026-12-03T18:20:08.533664+00:00"
  },
  "pbc": {
   "fp": "bccb8620d384c950",
@@ -807,9 +863,9 @@
   "checked": "2026-12-02T20:25:12.511737+00:00"
  },
  "card:Tyson Fury vs. Anthony Joshua": {
-  "fp": "ea800810fdd6b255",
+  "fp": "8b7036609fe0f6bd",
   "bouts": [],
-  "checked": "2026-11-28T23:03:26.851524+00:00"
+  "checked": "2026-12-03T18:20:08.533664+00:00"
  },
  "card:Bare Knuckle Fighting Championship": {
   "fp": "c7295b16ef0bf1b8",
@@ -888,7 +944,7 @@
   "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "zuffa": {
-  "fp": "46ade75606f9b2ff",
+  "fp": "d6914ad5bd730e15",
   "events": [
    {
     "name": "Riyadh Season Zuffa Boxing 14",
@@ -901,15 +957,15 @@
     "bouts": [
      {
       "a": "Aaron McKenna",
-      "b": "Jevgenijs Aleksejevs",
-      "weight": "Middleweight",
+      "b": "Jevgenijs \"The Hurricane\" Aleksejevs",
+      "weight": null,
       "title": true
      }
     ],
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-03T06:48:34.994656+00:00"
+  "checked": "2026-12-03T18:20:08.533664+00:00"
  },
  "iba": {
   "fp": "607f930f9f9047cd",
@@ -1080,7 +1136,7 @@
   "checked": "2026-11-29T03:12:04.654226+00:00"
  },
  "mvp": {
-  "fp": "1828eca7eb40cf37",
+  "fp": "b9b09586b52a8b46",
   "events": [
    {
     "name": "Paul vs. Doumbé",
@@ -1137,7 +1193,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-01T04:29:34.759431+00:00"
+  "checked": "2026-12-03T18:20:08.533664+00:00"
  },
  "boxxer": {
   "fp": "023fe638f55777fe",
@@ -1167,5 +1223,10 @@
   "fp": "94b2d63d8a4dbf34",
   "bouts": [],
   "checked": "2026-12-03T01:17:10.026972+00:00"
+ },
+ "card:UFC Fight Night: Adesanya vs. Kopylov": {
+  "fp": "425fc69ddb28b1df",
+  "bouts": [],
+  "checked": "2026-12-03T18:20:08.533664+00:00"
  }
 }

@@ -460,6 +460,31 @@
   ]
  },
  {
+  "id": "2026-12-05-adesanya-kopylov",
+  "c": "ufc",
+  "d": "2026-12-05",
+  "day": "Sat",
+  "f": "UFC Fight Night: Adesanya vs. Kopylov",
+  "t": "",
+  "v": "Venue TBA",
+  "w": "TBA",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "Adesanya",
+      "",
+      "Kopylov",
+      "",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-10-diaz-chaves",
   "c": "boxing",
   "d": "2026-12-10",
