@@ -1,5 +1,145 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Schofield Sr. Rejects Mason Offer And Asks Fans To Pick Fight",
+  "sum": "Schofield Sr. says the Mason fight is stuck on money, a rematch clause and drug testing, and Rayo's April timeline won't work either.",
+  "tags": [
+   "Schofield Sr.",
+   "Mason",
+   "Rayo"
+  ],
+  "q": "They want to meet us at 1.1. No rematch, no random drug test, no none of that.",
+  "who": "Schofield Sr.",
+  "ctx": "Video update posted by Fight Hub TV",
+  "ev": "SCHOFIELD VS MASON TALKS",
+  "body": [
+   "Schofield Sr. says negotiations for a fight with Mason have hit a wall. According to him, the other side wants to meet at 1.1 million, while he is asking for 1.5, a rematch clause and random drug testing. He says that fight is supposed to be in Vegas.",
+   "He calls 1.5 his side being nice and fair to make the fight happen for the fans. He says they aren't turning the fight down, but will walk away if the other side won't meet it, adding that it's “enough time wasted”.",
+   "On Rayo, Schofield Sr. says that camp wants to wait until April, and that won't happen. If Rayo is next up and it's a mandate, he says the fight has to be made for the end of February or March.",
+   "Why it matters: Schofield Sr. says he's caught between two fights, with neither one booked. He closed by telling fans “Y'all make the decision.”"
+  ],
+  "id": "schofield-sr-rejects-mason-offer-and-asks-fans-to-pick-fight-6ywmny",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=6YWMnYnIt9Q&t=7s",
+  "clip": "https://www.youtube.com/watch?v=6YWMnYnIt9Q",
+  "vid": "6YWMnYnIt9Q",
+  "published": "2026-12-03T21:17:45.002144Z"
+ },
+ {
+  "fid": "2027-01-30-daniel-dubois-joseph-parker",
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Dubois Would Rather Face Fury Than Joshua For Unification",
+  "sum": "Dubois says he'll fight whoever wants it, but picks Fury over Joshua, and would travel to Germany for Kabayel. He also welcomes Warren's three-fight plan.",
+  "tags": [
+   "Daniel Dubois",
+   "Tyson Fury",
+   "Anthony Joshua",
+   "Agit Kabayel"
+  ],
+  "q": "now they got to come to me. You know, I'm the world champion. You know, there's a target on my back",
+  "who": "Daniel Dubois",
+  "ctx": "Interview with iFL TV",
+  "ev": "DUBOIS VS PARKER",
+  "body": [
+   "Daniel Dubois says the heavyweight division now has to come to him. Asked who he would rather unify against, Kabayel or the winner of Fury vs Joshua, he said Kabayel, then added that he would take on whoever is chasing him.",
+   "The interviewer said Frank Warren wants Dubois to fight three times next year, with at least one a unification. Dubois called it a quick turnaround but said he loves it. He also said he'd happily go to Germany to face Kabayel.",
+   "On Fury vs Joshua, Dubois said he can't call a winner: “Maybe I favor Fury, but I can't really call it.” Asked who he'd rather face, including a rematch with Joshua, he answered: “I'd rather fight Fury.”",
+   "Why it matters: Dubois is already lined up to face Joseph Parker, but he is publicly setting out his next move. A unification, with Fury his first choice, would come after that fight."
+  ],
+  "id": "dubois-would-rather-face-fury-than-joshua-for-unification-cffjxs",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=CffjXSaV7dM&t=121s",
+  "clip": "https://www.youtube.com/watch?v=CffjXSaV7dM",
+  "vid": "CffjXSaV7dM",
+  "published": "2026-12-03T21:17:45.002144Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "McGuigan Says Joshua Must Hurt Fury Early To Win",
+  "sum": "Shane McGuigan thinks Joshua has a real chance in the opening rounds but fades against a more efficient boxer. He says Joshua has to make a dent early.",
+  "tags": [
+   "Shane McGuigan",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "AJ has to have the mindset to go out there and hurt him early and and take him out.",
+  "who": "Shane McGuigan",
+  "ctx": "Interview with Boxing King Media",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Shane McGuigan was asked about Fury vs Joshua while talking up Adam Azim's fight. He said Joshua's punch resistance was never amazing and is not what it once was. He also said anyone can get hurt in pro boxing with small gloves on.",
+   "McGuigan believes Fury's style is the problem for Joshua. He said Fury frustrates opponents, while Joshua doesn't spend time doing that. In his view the longer the fight goes, the more it favours the more efficient boxer. He pointed to moments in Joshua's career where the pace dropped late on. Fury, he said, is not as big a puncher but is a much more efficient boxer.",
+   "His read on Joshua's chances is clear: “AJ does have a chance in the first half of the fight, the first four five rounds”. He said Joshua has to let his hands go in bursts, recover and go again to unsettle Fury. Otherwise, “He simply is going to figure you out”. McGuigan also confirmed he had been contacted before about working with Joshua.",
+   "Why it matters: A top trainer is saying Joshua's route to victory is a fast start, and that the fight tilts toward Fury if it goes deep. That sets the terms fans will be watching for on fight night."
+  ],
+  "id": "mcguigan-says-joshua-must-hurt-fury-early-to-win-q6b7fz",
+  "src": "Boxing King Media",
+  "url": "https://www.youtube.com/watch?v=Q6B7fz-VPRg&t=534s",
+  "clip": "https://www.youtube.com/watch?v=Q6B7fz-VPRg",
+  "vid": "Q6B7fz-VPRg",
+  "published": "2026-12-03T21:17:45.002144Z"
+ },
+ {
+  "fid": "2027-01-30-daniel-dubois-joseph-parker",
+  "c": "boxing",
+  "mood": "Unfinished business",
+  "h": "Parker Says He Learned Of Dubois Pullout On Social Media",
+  "sum": "Parker says nobody told his camp the first Dubois fight was off. He says this time he's after the belt, not revenge.",
+  "tags": [
+   "Joseph Parker",
+   "Daniel Dubois"
+  ],
+  "q": "Not really vengeance. I just want to fight. I don't really care about vengeance",
+  "who": "Joseph Parker",
+  "ctx": "The First Words interview with Queensberry Promotions",
+  "ev": "DUBOIS VS PARKER",
+  "body": [
+   "Joseph Parker says he has no interest in making the Daniel Dubois rematch about revenge. Asked about the first fight that never happened, he said it didn't happen then and it is happening now, and he just wants to fight.",
+   "Parker gave his side of how the first fight fell apart. He says he was on his way to the press conference when he “found out on social media that he pulled out of the fight.” He added that it “Would have been nice if someone told us beforehand.”",
+   "He acknowledged that Dubois's team said the fighter was sick and examined by doctors, and said that if there is proof, you have to accept it. Dubois, in the same video, said he got ill in the last couple of days and couldn't fight, and that he is a better and stronger fighter now. Parker said his goal is to become a two time world champion.",
+   "Why it matters: Dubois has talked up vengeance and unfinished business, while Parker is playing down the grudge and keeping his focus on the title. The first fight collapsed at the last minute, so how the two men describe it sets the tone for Manchester on January 30."
+  ],
+  "id": "parker-says-he-learned-of-dubois-pullout-on-social-media-uyrqtm",
+  "src": "Queensberry Promotions",
+  "url": "https://www.youtube.com/watch?v=uYRQTMlj7LE&t=62s",
+  "clip": "https://www.youtube.com/watch?v=uYRQTMlj7LE",
+  "vid": "uYRQTMlj7LE",
+  "published": "2026-12-03T21:17:45.002144Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Romero Promises Dominant Showing Against Stewart On Benavidez Card",
+  "sum": "Marco Antonio Romero says he'll deliver another dominant performance against Crew Stewart and cement his claim as prospect of the year.",
+  "tags": [
+   "Marco Antonio Romero",
+   "Crew Stewart",
+   "David Benavidez"
+  ],
+  "q": "when the Shark sees a sees an opening, it goes in for the bite",
+  "who": "Marco Antonio Romero",
+  "ctx": "Interview with Premier Boxing Champions",
+  "ev": "ROMERO VS STEWART",
+  "body": [
+   "Marco Antonio Romero says fans should expect more of the same on Saturday, Dec. 5. He called this his breakout year and said he is developing into the world champion he wants to be. PBC is promoting the clip alongside the Benavidez vs. Cieslak card.",
+   "The interviewer pointed to three straight first-round knockouts. Romero credited his focus and said his last three opponents all left an opening he could feel. He promised \"another dominant performance\" against Stewart.",
+   "He called Stewart tough and said he has been in with some great guys. Romero said he never takes an opponent lightly, that he has been in camp pretty much all year, and that it is his sixth fight. He wants to give the Arizona fans another great fight. Asked if he should be prospect of the year, he said “I'm going to solidify that for sure.”",
+   "Why it matters: Romero is staking his prospect-of-the-year claim on this fight, and a fourth straight first-round finish would back it up."
+  ],
+  "id": "romero-promises-dominant-showing-against-stewart-on-benavide-wx26cj",
+  "src": "Premier Boxing Champions",
+  "url": "https://www.youtube.com/watch?v=WX26cJZA1rQ&t=40s",
+  "clip": "https://www.youtube.com/watch?v=WX26cJZA1rQ",
+  "vid": "WX26cJZA1rQ",
+  "published": "2026-12-03T21:17:45.002144Z"
+ },
+ {
   "fid": "2026-12-05-adesanya-kopylov",
   "c": "ufc",
   "mood": "Calm before the storm",
