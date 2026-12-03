@@ -229,14 +229,14 @@ def page(f, stories, bars, others, image=None):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{e(url)}">{hreflang}
-<meta name="theme-color" content="#0F0E0C">
+<meta name="theme-color" content="#EADCBE">
 <meta property="og:type" content="website"><meta property="og:site_name" content="FightWhen">
 <meta property="og:url" content="{e(url)}"><meta property="og:title" content="{e('What time is ' + name + '?')}">
 <meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{image or BASE + '/og.png'}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Oswald:wght@500;600;700&family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(faq, ensure_ascii=False)}</script>
 <style>{CSS}{LANG_CSS}</style>
@@ -293,18 +293,18 @@ def news_page(n, fight, more):
 <title>{e(n["h"])} | FightWhen</title>
 <meta name="description" content="{e(n.get("sum", ""))}">
 <link rel="canonical" href="{e(url)}">
-<meta name="theme-color" content="#0F0E0C">
+<meta name="theme-color" content="#EADCBE">
 <meta property="og:type" content="article"><meta property="og:site_name" content="FightWhen"><meta property="og:url" content="{e(url)}">
 <meta property="og:title" content="{e(n["h"])}"><meta property="og:description" content="{e(n.get("sum", ""))}"><meta property="og:image" content="{e(img)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Oswald:wght@500;600;700&family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}
-.art p{{color:#D8D0C0;font-size:17px;line-height:1.65}}
+.art p{{color:var(--ink);font-size:17px;line-height:1.65}}.art .kick{{color:var(--red);font-size:12px}}.art .dek,.art .src{{color:var(--soft)}}.art h1{{font-size:clamp(30px,4.6vw,46px)}}
 blockquote{{margin:22px 0;padding:6px 0 6px 18px;border-left:4px solid var(--red);font-size:20px;line-height:1.45}}
 blockquote cite{{display:block;font:500 14px Inter;color:var(--soft);margin-top:8px;font-style:normal}}
-.thumb{{display:block;margin:20px 0 0;border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:var(--card)}}
+.thumb{{display:block;margin:20px 0 0;border-radius:0;border:1.5px solid var(--ink);overflow:hidden;aspect-ratio:16/9;background:var(--card)}}
 .thumb img{{width:100%;height:100%;object-fit:cover;display:block}}
 .src{{font-size:14px;color:var(--soft)}}</style>
 </head>
@@ -352,7 +352,7 @@ def prerender_home(fights, stories, today):
                             f'<script type="application/ld+json">{json.dumps(ld)}</script>\n<title>', 1)
     if ".pre{" not in html:
         html = html.replace("</style>", ".pre{list-style:none;padding:10px 0;border-bottom:1px solid #2A261D;color:#A39A86;font-size:15px}"
-                            ".pre a{color:#F2EBDD;text-decoration:none}</style>", 1)
+                            ".pre a{color:var(--ink);text-decoration:none}</style>", 1)
     if 'class="sitenav"' not in html and SITENAV:
         html = html.replace("</div></footer>", SITENAV.replace('class="sitenav"', 'class="sitenav" style="display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:14px"') + "</div></footer>", 1)
     if 'hreflang="es"' not in html:
@@ -426,6 +426,35 @@ CSS += (".calbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}"
         ".cbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:8px;"
         "border:1px solid var(--gold);color:var(--ink);font-weight:600;font-size:14px;text-decoration:none}"
         ".cbtn:hover{background:var(--gold);color:var(--bg)}")
+# Fight-poster look (matches the home page): cream paper, black ink, poster red.
+CSS += """
+:root{color-scheme:light;--bg:#EADCBE;--card:#F2E6CB;--ink:#1C1712;--soft:#5B4D3B;--line:#C9B48C;--line2:#1C1712;--red:#A51F1A;--gold:#8C3A16;--paper:#F6ECD6}
+body{background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .22 0 0 0 0 .12 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)' opacity='.35'/%3E%3C/svg%3E")}
+a{color:var(--red)}a:hover{color:var(--ink)}
+nav{border-bottom:2px solid var(--ink);box-shadow:0 -4px 0 var(--ink) inset}
+.logo{font-family:'Alfa Slab One',Georgia,serif;text-transform:uppercase;letter-spacing:0}.logo svg circle:first-child{fill:#1C1712}
+.kick{font-family:Oswald,sans-serif;color:var(--red);letter-spacing:.2em}
+h1{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;letter-spacing:0;line-height:1.05;text-shadow:3px 2px 0 rgba(165,31,26,.4)}
+.dek,details p{color:var(--soft)}
+h2{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;font-size:24px;border-bottom:4px double var(--ink)}
+.ticket{background:var(--card);border:3px solid var(--ink);border-radius:0;padding:5px}
+.ticket .in{border:1.5px solid var(--ink);border-radius:0;color:var(--ink)}
+.big{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;color:var(--ink)}
+.lab2{color:var(--ink);font-family:Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.cd{background:transparent;color:var(--ink);border:2px dashed var(--ink);border-radius:0;font-family:Oswald,sans-serif}
+.belt{background:var(--red);color:var(--paper);border-radius:0}
+.box,.zones li,.wrow,.facts li{background:var(--card);border:1.5px solid var(--ink);border-radius:0}
+.wico{border-radius:0;background:var(--bg);color:var(--ink)}
+.btn,.cbtn{border-radius:0;border:2px solid var(--ink);background:transparent;color:var(--ink);font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.btn{background:var(--red);border-color:var(--red);color:var(--paper)}.btn:hover{color:var(--paper)}
+.cbtn:hover{background:var(--ink);color:var(--paper)}
+.card .res,summary::after{color:var(--red)}
+.lab{color:var(--red)}
+.zones span,h3{font-family:Oswald,sans-serif;letter-spacing:.1em}
+.all,.lang{white-space:nowrap}
+@media(max-width:520px){.logo{font-size:20px;gap:6px}.logo svg{width:28px;height:28px}.lang{margin-right:10px}}
+.list .dt{color:var(--red);font-family:Oswald,sans-serif}.list .dt b{font-family:'Alfa Slab One',Georgia,serif}.list a:hover{color:var(--red)}
+"""
 JS = """
 (()=>{const tz=Intl.DateTimeFormat().resolvedOptions().timeZone;const f=(iso,o)=>new Intl.DateTimeFormat("en-US",{timeZone:tz,...o}).format(new Date(iso));
 const ab=iso=>new Intl.DateTimeFormat("en-US",{timeZone:tz,timeZoneName:"short"}).formatToParts(new Date(iso)).find(p=>p.type==="timeZoneName").value;
@@ -453,12 +482,12 @@ b.querySelector("a").onclick=()=>{try{localStorage.setItem("fw-lang","es")}catch
 b.querySelector("button").onclick=()=>{try{localStorage.setItem("fw-lang","en")}catch(e){}b.remove()};
 document.body.appendChild(b)}catch(e){}})();
 """.replace("__ZONES__", json.dumps(list(ES_ZONES)))
-LANG_CSS = (".lang{margin-left:auto;margin-right:14px;color:var(--soft,#A39A86);font-size:14px;text-decoration:none}.lang:hover{color:#F2EBDD}"
+LANG_CSS = (".lang{margin-left:auto;margin-right:14px;color:var(--soft,#5B4D3B);font-size:14px;text-decoration:none}.lang:hover{color:var(--red,#A51F1A)}"
             ".langbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:12px;"
-            "background:#1B1915;border:1px solid #3A3428;border-radius:999px;padding:8px 8px 8px 16px;box-shadow:0 8px 24px rgba(0,0,0,.45);"
-            "font:500 14px Inter,sans-serif;color:#F2EBDD;max-width:calc(100% - 24px)}"
-            ".langbar a{background:#C8102E;color:#fff;text-decoration:none;font-weight:700;padding:7px 14px;border-radius:999px;white-space:nowrap}"
-            ".langbar button{background:none;border:0;color:#A39A86;font-size:20px;line-height:1;cursor:pointer;padding:4px 8px}")
+            "background:#F6ECD6;border:2px solid #1C1712;border-radius:0;padding:8px 8px 8px 16px;box-shadow:0 8px 24px rgba(28,23,18,.25);"
+            "font:500 14px Inter,sans-serif;color:#1C1712;max-width:calc(100% - 24px)}"
+            ".langbar a{background:#A51F1A;color:#F6ECD6;text-decoration:none;font-weight:700;padding:7px 14px;border-radius:999px;white-space:nowrap}"
+            ".langbar button{background:none;border:0;color:#5B4D3B;font-size:20px;line-height:1;cursor:pointer;padding:4px 8px}")
 
 
 def lang_js(es_path):
@@ -476,9 +505,9 @@ ABOUT = """<!DOCTYPE html>
 <title>About FightWhen · Contact</title>
 <meta name="description" content="FightWhen shows when every big boxing, UFC, MMA and bare knuckle fight starts in your time zone, where to watch it, and the news around it.">
 <link rel="canonical" href="{base}/about/">
-<meta name="theme-color" content="#0F0E0C">
+<meta name="theme-color" content="#EADCBE">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Oswald:wght@500;600;700&family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
 <style>{css}
 .prose p,.prose li{{color:#C8BFAE}}.prose b{{color:var(--ink)}}.prose ul{{padding-left:20px}}
 .mail{{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:8px;background:var(--gold);color:var(--bg);font-weight:700;text-decoration:none;margin-top:6px}}
