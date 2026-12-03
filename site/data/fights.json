@@ -238,6 +238,31 @@
   ]
  },
  {
+  "id": "2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
+  "c": "boxing",
+  "d": "2026-12-04",
+  "day": "Fri",
+  "f": "AZIM vs Valenzuela",
+  "t": "super lightweight",
+  "v": "Copper Box Arena, London",
+  "w": "TBA",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "Adam Azim",
+      "",
+      "Gabriel Gollaz Valenzuela",
+      "",
+      "super lightweight"
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "ben",
   "c": "boxing",
   "d": "2026-12-05",
@@ -370,7 +395,7 @@
   "day": "Sat",
   "f": "UFC Fight Night: Adesanya vs Magomedov",
   "t": "Middleweight",
-  "v": "Venue TBA",
+  "v": "Riyadh, Saudi Arabia",
   "w": "Paramount+",
   "id": "2026-12-05-ufc-fight-night-adesanya-vs-m",
   "utc": "2026-12-05T18:00:00Z",
@@ -1238,6 +1263,31 @@
   ]
  },
  {
+  "id": "2027-01-09-serrano-falzon",
+  "c": "boxing",
+  "d": "2027-01-09",
+  "day": "Sat",
+  "f": "Serrano vs Falzon",
+  "t": "",
+  "v": "Coliseo de Puerto Rico, San Juan, Puerto Rico",
+  "w": "TBA",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "Serrano",
+      "",
+      "Falzon",
+      "",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "2027-01-16-rodriguez-garcia",
   "c": "ufc",
   "d": "2027-01-16",
@@ -1570,6 +1620,31 @@
        "ca": "GBR",
        "cb": "GBR"
       }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-02-20-dubois-han",
+  "c": "boxing",
+  "d": "2027-02-20",
+  "day": "Sat",
+  "f": "MVPW 09 - Dubois vs Han",
+  "t": "",
+  "v": "GECU Arena at the Don Haskins Center, El Paso, TX",
+  "w": "TBA",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "Dubois",
+      "",
+      "Han",
+      "",
+      ""
      ]
     ]
    }
