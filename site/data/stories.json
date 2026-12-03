@@ -1,5 +1,30 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "David Benavidez Signs Deal to Co-Promote His Fights With PBC",
+  "sum": "David Benavidez has signed a deal with PBC to co-promote his fights, according to BoxingScene.",
+  "tags": [
+   "David Benavidez",
+   "PBC"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that David Benavidez has signed a deal to co-promote his fights with PBC.",
+   "The item does not give any further terms or details of the agreement."
+  ],
+  "id": "brief-david-benavidez-signs-deal-to-co-promote-his-fights-with-pbc-db5d0f",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/david-benavidez-signs-deal-to-co-promote-his-fights-with-pbc",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-03T07:21:14Z"
+ },
+ {
   "fid": "2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
   "c": "boxing",
   "mood": "Calm before the storm",
