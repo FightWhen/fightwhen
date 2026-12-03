@@ -80,12 +80,12 @@ def shell(title, desc, url, inner, ld=(), image=None, nav=("All fights", "/")):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{e(url)}">
-<meta name="theme-color" content="#0F0E0C">
+<meta name="theme-color" content="#EADCBE">
 <meta property="og:type" content="website"><meta property="og:site_name" content="FightWhen"><meta property="og:url" content="{e(url)}">
 <meta property="og:title" content="{e(title.split(' | ')[0])}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{e(image or P.BASE + '/og.png')}"><meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Oswald:wght@500;600;700&family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
 {lds}
 <style>{P.CSS}{EXTRA_CSS}</style>
 </head>
