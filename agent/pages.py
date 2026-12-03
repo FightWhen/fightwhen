@@ -368,7 +368,9 @@ def prerender_home(fights, stories, today, nb=None):
         import poster
         a, b = poster.main_bout(nb)
         bout = (f"{e(a.split()[-1])} <span>vs</span> {e(b.split()[-1])}" if a and b else e(nb["f"]))
-        html = re.sub(r'(<h1 class="bout" id="nb-bout">).*?(</h1>)', lambda m: m.group(1) + bout + m.group(2), html, count=1)
+        long_ = len((a.split()[-1] + b.split()[-1]) if a and b else nb["f"]) > 15
+        html = re.sub(r'<h1 class="bout[^"]*" id="nb-bout">.*?</h1>',
+                      lambda m: f'<h1 class="bout{" long" if long_ else ""}" id="nb-bout">{bout}</h1>', html, count=1)
     home.write_text(html)
 
 
@@ -612,8 +614,8 @@ def main():
         (d / "index.html").write_text(news_page(n, by_id.get(n.get("fid")), same))
         urls.append((f"{BASE}/news/{n['id']}/", (n.get("published") or today)[:10]))
     import poster
-    scores = poster.build(fights, SITE / "data" / "poster.json")
-    prerender_home(fights, stories, today, poster.pick(fights, scores))
+    scores, pin = poster.build(fights, SITE / "data" / "poster.json")
+    prerender_home(fights, stories, today, poster.pick(fights, scores, pin))
     (SITE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{e(u)}</loc><lastmod>{m}</lastmod></url>\n" for u, m in urls) + "</urlset>\n")
