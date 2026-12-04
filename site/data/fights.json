@@ -467,7 +467,7 @@
   "f": "UFC Fight Night: Adesanya vs. Kopylov",
   "t": "",
   "v": "Venue TBA",
-  "w": "TBA",
+  "w": "Paramount+",
   "auto": 1,
   "card": [
    {
@@ -482,7 +482,9 @@
      ]
     ]
    }
-  ]
+  ],
+  "utc": "2026-12-06T02:00:00Z",
+  "lab": "Main card"
  },
  {
   "id": "2026-12-10-diaz-chaves",
