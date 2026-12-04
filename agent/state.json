@@ -1275,9 +1275,46 @@
   "KJgChLluC4k",
   "q6yGN6uAHGo",
   "hY2uCl5NpAM",
-  "QXoNR8bmLPw"
+  "QXoNR8bmLPw",
+  "XFCsTHQ0dYM",
+  "jwafylFG-zE",
+  "4wUaK1AUQyU",
+  "9gOwxzSyyJ4",
+  "npdMErdQLo8",
+  "m9WISjQj1Pk",
+  "jR7OkjhpLms",
+  "T5aHiYq-cMM",
+  "BR14dtqZctQ"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Bad blood",
+   "h": "Shalom Slams Dana White's Sky Boxing, Says It Won't Last",
+   "sum": "Ben Shalom says Dana White's Zuffa Boxing on Sky doesn't understand British boxing and only exists because of its backing. He also says he doesn't think it will last.",
+   "tags": [
+    "Ben Shalom",
+    "Dana White",
+    "Zuffa Boxing"
+   ],
+   "q": "They're not promoters. They don't care about British boxing. They don't even understand it. They can hardly pronounce the fighters.",
+   "who": "Ben Shalom",
+   "ctx": "Interview with Seconds Out",
+   "ev": "SHALOM VS ZUFFA BOXING",
+   "body": [
+    "Ben Shalom was asked how the Zuffa Boxing shows on Sky Sports compare with what he put on in his own first year there. He said it was hard for him to comment, then went on to do exactly that. In his view the operation only exists because it is being bankrolled, and when the bankroll stops, so does the project.",
+    "He said he doesn't think it will last, and called the product itself obviously awful because it doesn't understand British boxing. He also admitted he is not a neutral voice, saying he has a big legal case going on with Sky. At one point he said “The product itself is disastrous.”",
+    "Pressed on Dana White personally, Shalom said he doesn't think White has the capability to do anything in boxing without Saudi backing. He said White shouldn't be near British boxing at all. He later added it isn't personal, and that his issue is how the whole thing was set up and what he called an abuse of power. On the promoter question he said, “They're not a real promoter, are they?”",
+    "Why it matters: One of British boxing's biggest promoters is publicly questioning whether the Sky and Zuffa partnership can survive, which makes the rivalry between the two camps hard to ignore."
+   ],
+   "id": "shalom-slams-dana-white-s-sky-boxing-says-it-won-t-last-xfcsth",
+   "src": "Seconds Out",
+   "url": "https://www.youtube.com/watch?v=XFCsTHQ0dYM&t=434s",
+   "clip": "https://www.youtube.com/watch?v=XFCsTHQ0dYM",
+   "vid": "XFCsTHQ0dYM",
+   "published": "2026-12-04T13:14:17.374309Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -1369,7 +1406,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-04T11:56:45.892998Z",
+ "last_full_run": "2026-12-04T13:14:17.374309Z",
  "last_search": "2026-12-04T10:53:15.658057Z",
  "live": [
   "adesanya-bets-experience-beats-magomedov-after-four-straight-i7gin6",
@@ -1424,6 +1461,7 @@
   "cejudo-says-he-picks-on-tsarukyan-out-of-respect-eifuw8",
   "charlo-calls-ennis-possibly-toughest-fighter-in-the-division-jngwl-",
   "charlo-declares-tszyu-fight-dead-expects-lara-to-win-mmqb0c",
+  "chisora-hits-back-at-froch-over-davison-comments-jwafyl",
   "cieslak-belts-to-poland",
   "cruz-beats-subkhankulov-to-win-vacant-ibf-lightweight-title-mlhgup",
   "diaz-accepts-emiliano-vargas-callout-for-boxing-fight-next-_y_78g",
@@ -1562,6 +1600,7 @@
   "tsarukyan-says-gaethje-must-drop-belt-to-face-volkanovski-jvrx_t",
   "tszyu-admits-he-s-rage-baiting-charlo-ahead-of-lara-fight-p3hpcw",
   "valenzuela-plans-to-test-azim-s-chin-on-friday-night-nvqt5k",
+  "valenzuela-says-azim-has-never-faced-a-boxer-who-moves-4wuak1",
   "vargas-doubles-down-on-crushing-juarez-s-dreams-2hbwy-",
   "vargas-vows-to-squash-juarez-and-chase-world-title-shot-ahw1lw",
   "walker-accuses-rocha-of-quitting-promises-to-give-him-hell-w5nq0x",
