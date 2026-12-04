@@ -1265,9 +1265,46 @@
   "0XDvu6GyOT4",
   "VKDgTC6bVlo",
   "oXpUgDRrsj0",
-  "zT-EjVtu9Eo"
+  "zT-EjVtu9Eo",
+  "aZmtrBiZ058",
+  "w4aKV-uEjRg",
+  "9kul54j26tk",
+  "8h9C0oDaae4",
+  "363bHaX86ZE",
+  "fNztkuDefZY",
+  "KJgChLluC4k",
+  "q6yGN6uAHGo"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Hungry",
+   "h": "Hennessy Calls Wonyou Fight Her Breakout, Wants Title Clarity",
+   "sum": "Fran Hennessy says her Dec 4 fight will show how good she is, and she wants the belt situation settled before the bell. Both fighters also picked a Fury-Joshua winner.",
+   "tags": [
+    "Fran Hennessy",
+    "Johanna Wonyou",
+    "Tyson Fury",
+    "Anthony Joshua"
+   ],
+   "q": "this isn't false confidence. This is knowing what I can do and I do feel like this fight's going to bring that out in me.",
+   "who": "Fran Hennessy",
+   "ctx": "Fight week interview with Boxing King Media",
+   "ev": "HENNESSY VS WONYOU",
+   "body": [
+    "Fran Hennessy says her Dec 4 fight with Johanna Wonyou is her breakout moment. She said a lot of people didn't expect her to take it, and that she said yes the moment it was offered. She called it a fight that will show everyone how good she is.",
+    "The interviewer raised rumours that a fighter is moving up and that a decision on the belt is still awaited. Hennessy said her focus is on Wonyou, but she wants the situation sorted before the fight so both women get their moment on the night. “I hope that they do right by us if they are vacating,” she said.",
+    "Wonyou was just as bullish, saying it's not if she wins but when. She said she sees the fight as all about her. Asked whether it ends early, she would only say, \"you're going to watch it on the fourth.\" She also picked Fury on points in Fury vs Joshua, saying “this fight is a bit late.” Hennessy wants Joshua to win. She thinks it could go the distance, and that any knockout would come late.",
+    "Why it matters: Both women are treating this as a career-defining night, and the belt situation could decide what is on the line. Hennessy is asking for that to be settled before the fight, not after."
+   ],
+   "id": "hennessy-calls-wonyou-fight-her-breakout-wants-title-clarity-w4akv-",
+   "src": "Boxing King Media",
+   "url": "https://www.youtube.com/watch?v=w4aKV-uEjRg&t=316s",
+   "clip": "https://www.youtube.com/watch?v=w4aKV-uEjRg",
+   "vid": "w4aKV-uEjRg",
+   "published": "2026-12-04T10:53:15.658057Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -1330,8 +1367,8 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-04T09:51:30.969573Z",
- "last_search": "2026-12-04T05:55:04.876368Z",
+ "last_full_run": "2026-12-04T10:53:15.658057Z",
+ "last_search": "2026-12-04T10:53:15.658057Z",
  "live": [
   "adesanya-bets-experience-beats-magomedov-after-four-straight-i7gin6",
   "adesanya-says-shackles-are-off-ahead-of-magomedov-fight-y19ywv",
