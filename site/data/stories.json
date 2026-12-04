@@ -1,5 +1,140 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Fury vs Joshua",
+  "sum": "Tyson Fury and Anthony Joshua headline Friday, December 11. Times, card and where to watch.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "TYSON FURY VS ANTHONY JOSHUA",
+  "body": [
+   "Tyson Fury (36-2-1) and Anthony Joshua (30-4) meet on Friday, December 11 at Principality Stadium, Cardiff.",
+   "The bout: Heavyweight, 12 rounds.",
+   "Watch on Netflix. Open the fight card below for the start time where you are.",
+   "Also on the card: Deontay Wilder vs Martin Bakole (Heavyweight); Da’Mazion Vanhouter vs Michael Essomba (Heavyweight)."
+  ],
+  "id": "preview-fj",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-12-04T01:27:45Z"
+ },
+ {
+  "fid": "2026-12-11-henry-collard",
+  "c": "bkfc",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Henry vs Collard",
+  "sum": "Henry and Collard headline Friday, December 11. Times, card and where to watch.",
+  "tags": [
+   "Henry",
+   "Collard"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "BKFC 97 HOLLYWOOD, FL: HENRY",
+  "body": [
+   "Henry and Collard meet on Friday, December 11 at Venue TBA.",
+   "Open the fight card below for the start time where you are."
+  ],
+  "id": "preview-2026-12-11-henry-collard",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-12-04T01:27:45Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Stevenson Reportedly Signs With Matchroom In Multi-Fight Deal",
+  "sum": "Shakur Stevenson has reportedly agreed a multi-fight co-promotional deal with Eddie Hearn's Matchroom, ending the guessing since his split from Zuffa Boxing.",
+  "tags": [
+   "Shakur Stevenson",
+   "Eddie Hearn",
+   "Matchroom Boxing"
+  ],
+  "q": "Shakur Stevenson promotion and matchroom promotion headed by Eddie Hearn have indeed come to terms",
+  "who": "Radio Rahim, Seconds Out",
+  "ctx": "Breaking news report citing Ring Magazine",
+  "ev": "STEVENSON X MATCHROOM",
+  "body": [
+   "Shakur Stevenson has reportedly signed a co-promotional deal with Matchroom Boxing, according to a Ring Magazine report. The report describes it as a multi-fight deal, and Matchroom will represent him in his next fight.",
+   "The \"co\" side of the deal is Stevenson's own company, Shakur Stevenson Promotions, which he announced on social media after leaving Zuffa Boxing a couple of months ago. Both sides have said that split was amicable, though they disagree on who ended it.",
+   "Details are thin. The host says “we do not know how many fights that multi refers to” and suggests three is standard. He also assumes the Morataya fight comes first, but that is his own speculation and nothing has been announced. The deal was confirmed only by the Ring Magazine report.",
+   "Why it matters: Stevenson was one of the most sought-after free agents in boxing, and his next move was the subject of constant speculation. A Matchroom deal settles where he lands and sets up his next fight."
+  ],
+  "id": "stevenson-reportedly-signs-with-matchroom-in-multi-fight-dea-roinul",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=roInuL9seFk&t=436s",
+  "clip": "https://www.youtube.com/watch?v=roInuL9seFk",
+  "vid": "roInuL9seFk",
+  "published": "2026-12-04T01:23:35.163762Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Benavidez Scripts Cieslak Fight: Broken Nose, Knockdowns, Body Shot",
+  "sum": "Benavidez walks through how he expects Saturday to go, from a jab-first start to a left hook to the body to end it.",
+  "tags": [
+   "Benavidez",
+   "Cieslak"
+  ],
+  "q": "I bust his face. Probably break his nose with the jab.",
+  "who": "David Benavidez",
+  "ctx": "Interview on Inside The Ring with The Ring Magazine",
+  "ev": "BENAVIDEZ VS CIESLAK",
+  "body": [
+   "David Benavidez gave a step-by-step picture of how he sees his fight with Michal Cieslak playing out this Saturday. He says he will feel out his opponent's punches early, then set everything up with the jab.",
+   "From there, he expects the jab to do damage, then wants to add left hooks and combinations that he thinks will produce a couple of knockdowns. He closes the script with a finish: “And then I end the night with the left hook to the body.”",
+   "Benavidez also called his opponent a real threat, saying he has a good jab and sets things up well. He said he is relaxed after a 16-week camp and feels no pressure. He ended by picturing himself as a three-time world champion with his hand raised.",
+   "Why it matters: Benavidez is fighting for three belts and a chance to become undisputed, and he is putting specific predictions on the line. If the jab-and-body-shot plan works, it would back up his claim that he carries real power at cruiserweight."
+  ],
+  "id": "benavidez-scripts-cieslak-fight-broken-nose-knockdowns-body--ci09at",
+  "src": "The Ring Magazine",
+  "url": "https://www.youtube.com/watch?v=Ci09AtqeUcQ&t=126s",
+  "clip": "https://www.youtube.com/watch?v=Ci09AtqeUcQ",
+  "vid": "Ci09AtqeUcQ",
+  "published": "2026-12-04T01:23:35.163762Z"
+ },
+ {
+  "fid": null,
+  "c": "bkfc",
+  "mood": "Callout",
+  "h": "Selmani Calls Out Former WWE Colleague Lashley For BKFC Fight",
+  "sum": "Gzim Selmani says he would fight Bobby Lashley in BKFC and wants it made. The obstacle is Lashley's contract with Tony Khan.",
+  "tags": [
+   "Gzim Selmani",
+   "Bobby Lashley",
+   "BKFC"
+  ],
+  "q": "Would you fight him? I said absolutely 100% I would fight him.",
+  "who": "Gzim Selmani",
+  "ctx": "Interview with MMA Fighting",
+  "ev": "SELMANI VS LASHLEY",
+  "body": [
+   "Gzim Selmani says he wants a BKFC fight with his former WWE colleague Bobby Lashley. He points to their shared history: a Bellator card in 2013 or 14, then WWE, where his last WrestleMania match was against Lashley in a Philadelphia street fight.",
+   "Selmani says the two always had a backstage argument over who would win a real fight. He told Lashley he would box him and punch him out, while Lashley said he would take him to the ground. Lashley was the one who first brought up BKFC near the end of Selmani's WWE run.",
+   "Selmani says he never pitched the fight to BKFC himself, but was later asked whether he would fight Lashley. He says he is fully in. He argues the matchup works because it is “Both WWE guys, former champions, you know, let's do this.”",
+   "Why it matters: Nothing is booked, and Selmani says Lashley is under contract with Tony Khan, so Khan would have to let him fight. If BKFC can get it done, Selmani says, “I think it will be a huge success.”"
+  ],
+  "id": "selmani-calls-out-former-wwe-colleague-lashley-for-bkfc-figh-evqsi7",
+  "src": "MMA Fighting",
+  "url": "https://www.youtube.com/watch?v=EVQSI7Re1fA&t=97s",
+  "clip": "https://www.youtube.com/watch?v=EVQSI7Re1fA",
+  "vid": "EVQSI7Re1fA",
+  "published": "2026-12-04T01:23:35.163762Z"
+ },
+ {
   "fid": "ben",
   "c": "boxing",
   "mood": "Card change",
