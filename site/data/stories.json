@@ -1,5 +1,113 @@
 [
  {
+  "fid": "2026-12-24-jake-paul-vs-cedric-doumbe",
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Jake Paul vs Cédric Doumbé Lands on Prime Video and DAZN PPV",
+  "sum": "BoxingNews24 reports that Jake Paul vs Cédric Doumbé is set for December 24, with Prime Video and DAZN PPV carrying it.",
+  "tags": [
+   "Jake Paul",
+   "Cédric Doumbé"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingNews24 reports that Jake Paul and Cédric Doumbé are booked to fight on December 24.",
+   "The bout is listed for Prime Video and as a DAZN pay-per-view."
+  ],
+  "id": "brief-jake-paul-vs-cedric-doumbe-lands-on-prime-video-and-dazn-ppv-beb14b",
+  "src": "BoxingNews24",
+  "url": "https://www.boxingnews24.com/2026/12/jake-paul-cedric-doumbe-lands-on-prime-video-and-dazn-ppv-for-december-24/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-04T14:37:58Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Former Heavyweight Champion Calls Out Anthony Joshua for Rematch",
+  "sum": "Boxing News reports that a former heavyweight champion has called out Anthony Joshua for a rematch.",
+  "tags": [
+   "Anthony Joshua"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Boxing News reports that a former heavyweight champion has called out Anthony Joshua for a rematch.",
+   "According to the headline, the former champion says he wants to knock Joshua out before he retires.",
+   "The item does not name the former champion or give any date, venue or confirmed bout details."
+  ],
+  "id": "brief-former-heavyweight-champion-calls-out-anthony-joshua-for-rem-97bd06",
+  "src": "Boxing News",
+  "url": "https://boxingnewsonline.net/news/heavyweight-champion-wants-joshua-rematch/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-04T14:37:58Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Makhmudov Picks Fury Over Joshua, Calls Him Smart But Crazy",
+  "sum": "Having fought Fury, Makhmudov says he is sure who wins next week, and he stays tight-lipped when asked about Itauma.",
+  "tags": [
+   "Makhmudov",
+   "Fury",
+   "Joshua",
+   "Itauma"
+  ],
+  "q": "fan fan of Joshua not like that, but my my opinion is for sure is Fury.",
+  "who": "Arslanbek Makhmudov",
+  "ctx": "Interview with Seconds Out at the IBA Global Forum",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Arslanbek Makhmudov has picked Tyson Fury to beat Anthony Joshua next week. He said he has fought Fury himself and knows what he brings.",
+   "He called Joshua a good athlete with good power. He described Fury as very smart, and also “a crazy guy”. He admitted Joshua fans won't like his pick but stood by it.",
+   "Asked when he returns to the ring, Makhmudov said he expects February. The interviewer asked about Moses Itauma, and Makhmudov would not be drawn. “I cannot talking about this stuff,” he said, adding that he hopes there will be good news soon. He did not confirm an opponent or a date.",
+   "Why it matters: A fighter who has shared the ring with Fury is backing him over Joshua. His February return, and the Itauma question he dodged, will be worth watching."
+  ],
+  "id": "makhmudov-picks-fury-over-joshua-calls-him-smart-but-crazy-8-kn3u",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=8-Kn3uSysZo&t=156s",
+  "clip": "https://www.youtube.com/watch?v=8-Kn3uSysZo",
+  "vid": "8-Kn3uSysZo",
+  "published": "2026-12-04T14:35:55.046007Z"
+ },
+ {
+  "fid": "2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Khan Backs Friend Azim To Stop Valenzuela In About Six",
+  "sum": "Abdul Khan, fighting on the same card, says Azim is too sharp for Valenzuela. He also picks Fury to win inside five rounds.",
+  "tags": [
+   "Abdul Khan",
+   "Adam Azim",
+   "Valenzuela",
+   "Tyson Fury"
+  ],
+  "q": "I feel like um Adam will get him out of there in about six.",
+  "who": "Abdul Khan",
+  "ctx": "Interview with Boxing King Media ahead of Friday's card",
+  "ev": "AZIM VS VALENZUELA",
+  "body": [
+   "Abdul Khan is back on Friday's card after six months of grinding in the gym. Asked for an unbiased view of the main event, he admitted he is friends with Azim. He still called it a good fight that Azim wins, as he sees Azim as sharper than the other man.",
+   "Khan has his own fight on the bill against a tough, durable opponent. He says he wants a “clinical, disciplined performance” and promises a more mature version of himself, with a knockout welcome if it comes. His coach wants him to get past Friday and then work toward being mandated for a Commonwealth title shot.",
+   "Khan was also asked about Fury vs Joshua next week. He went with Fury, saying “I think Fury within five.” He thinks Fury has more left, but he won't write off Joshua's power if it lands.",
+   "Why it matters: Predictions on a card often come from people who have been in camp around the fighters. Khan expects a stoppage for Azim and a short night for Fury vs Joshua."
+  ],
+  "id": "khan-backs-friend-azim-to-stop-valenzuela-in-about-six-sr7qlw",
+  "src": "Boxing King Media",
+  "url": "https://www.youtube.com/watch?v=sR7QLW5o0zM&t=122s",
+  "clip": "https://www.youtube.com/watch?v=sR7QLW5o0zM",
+  "vid": "sR7QLW5o0zM",
+  "published": "2026-12-04T14:35:55.046007Z"
+ },
+ {
   "fid": "fj",
   "c": "boxing",
   "mood": "Bad blood",
