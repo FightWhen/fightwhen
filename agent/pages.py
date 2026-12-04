@@ -298,7 +298,7 @@ def news_page(n, fight, more):
 <meta property="og:title" content="{e(n["h"])}"><meta property="og:description" content="{e(n.get("sum", ""))}"><meta property="og:image" content="{e(img)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Oswald:wght@500;600;700&family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Oswald:wght@500;600;700&family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}
 .art p{{color:var(--ink);font-size:17px;line-height:1.65}}.art .kick{{color:var(--red);font-size:12px}}.art .dek,.art .src{{color:var(--soft)}}.art h1{{font-size:clamp(30px,4.6vw,46px)}}
@@ -306,7 +306,20 @@ blockquote{{margin:22px 0;padding:6px 0 6px 18px;border-left:4px solid var(--red
 blockquote cite{{display:block;font:500 14px Inter;color:var(--soft);margin-top:8px;font-style:normal}}
 .thumb{{display:block;margin:20px 0 0;border-radius:0;border:1.5px solid var(--ink);overflow:hidden;aspect-ratio:16/9;background:var(--card)}}
 .thumb img{{width:100%;height:100%;object-fit:cover;display:block}}
-.src{{font-size:14px;color:var(--soft)}}</style>
+.src{{font-size:14px;color:var(--soft)}}
+/* old newspaper: cooler newsprint than the poster cream */
+body{{background-color:#E9E5D8}}
+.art h1{{font-family:'Playfair Display',Georgia,serif;font-weight:900;text-transform:none;letter-spacing:-.01em;line-height:1.04;text-shadow:none}}
+.art .kick{{font-family:Oswald,sans-serif;letter-spacing:.18em;text-transform:uppercase}}
+.art .dek{{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:20px;line-height:1.4;color:#3F3428}}
+.art .src{{font-family:Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;font-size:12px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;color:var(--ink)}}
+.art p{{font-family:'Source Serif 4',Georgia,serif}}
+.art .thumb+p::first-letter{{float:left;font:900 64px/.82 'Playfair Display',Georgia,serif;margin:6px 8px 0 0}}
+.thumb{{position:relative;background:#DCD7C8}}.thumb img{{filter:grayscale(1) contrast(1.15) brightness(1.04);transition:filter .25s}}
+.thumb::after{{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(28,23,18,.32) 1px,transparent 1.4px);background-size:4px 4px;mix-blend-mode:multiply;transition:opacity .25s}}
+.thumb:hover img{{filter:none}}.thumb:hover::after{{opacity:0}}
+blockquote{{border-left:0;border-top:4px solid var(--ink);border-bottom:4px solid var(--ink);padding:14px 0;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;font-size:24px;line-height:1.25}}
+blockquote cite{{font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase}}</style>
 </head>
 <body>
 <nav><div class="wrap"><a class="logo" href="/">{LOGO}<span>Fight<b>When</b></span></a><a class="all" href="/#story-{e(n["id"])}">All news</a></div></nav>
