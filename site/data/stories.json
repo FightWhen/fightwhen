@@ -1,5 +1,33 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Garcia Says Inoue Offer Isn't Double, Asks Who's Ducking",
+  "sum": "Robert Garcia says the reported $6 million offer for Bam Rodriguez shrinks after Matchroom's cut. He asks whether Inoue's side is the one ducking.",
+  "tags": [
+   "Robert Garcia",
+   "Bam Rodriguez",
+   "Naoya Inoue"
+  ],
+  "q": "So so it's not double what what Bam has ever made.",
+  "who": "Robert Garcia",
+  "ctx": "Interview with FightHype",
+  "ev": "INOUE VS RODRIGUEZ",
+  "body": [
+   "Asked about Inoue's reported offer of around $6 million to Bam Rodriguez, which was described as double his biggest purse, Garcia pushed back. He says a cut has to go to Matchroom, and that after it the money comes out at a little over four.",
+   "Garcia says Bam wants the fight and has told him to make it happen. But he says his job is also to protect his fighter, and he won't take a bad deal just to boost his own cut. “I'm not stupid.”",
+   "He accepts Inoue can ask for a bigger share in Japan, but says Bam is the biggest fight Inoue could have. He floated the idea that the other side is making low offers because they know they'll be turned down, asking “what if they're the ones ducking?” Garcia wouldn't name a number, saying Eddie knows it and that it's fair.",
+   "Why it matters: The sides appear to be far apart on money and the split, and Garcia is now publicly questioning whether Inoue's camp wants the fight. No date or deal has been announced."
+  ],
+  "id": "garcia-says-inoue-offer-isn-t-double-asks-who-s-ducking-vam5ik",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=vam5ikHMtEg&t=31s",
+  "clip": "https://www.youtube.com/watch?v=vam5ikHMtEg",
+  "vid": "vam5ikHMtEg",
+  "published": "2026-12-04T22:39:01.444292Z"
+ },
+ {
   "fid": "ben",
   "c": "boxing",
   "mood": "Bold prediction",
