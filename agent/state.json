@@ -1361,9 +1361,46 @@
   "5w14C48ZXH0",
   "PhaUxJWKEUA",
   "f3nUVUJUNfc",
-  "PVHV5bt8Ve8"
+  "PVHV5bt8Ve8",
+  "W78istU0h9k",
+  "yzPPPviq0EU",
+  "8VowGMk8fSc",
+  "bhNqHRRT9jM",
+  "ZET9Ntt03Pk",
+  "CFKsnv2KPqY",
+  "a9Gpv31u2NU",
+  "bGd0vx8kT7Q"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Hungry",
+   "h": "Venado Lopez Rules Out 126, Eyes Navarrete And Foster Next",
+   "sum": "Lopez says he's done making 126, is open to 135, and wants the champions at 130. He also sketched a game plan for Angel Garcia.",
+   "tags": [
+    "Venado Lopez",
+    "Angel Garcia",
+    "Emmanuel Navarrete",
+    "O'Shaquie Foster"
+   ],
+   "q": "I want to fight the best. I want to see what level of boxing I'm at.",
+   "who": "Luis \"Venado\" Lopez",
+   "ctx": "ProBox TV interview with Chris Algieri and Robert Garcia, with Garcia relaying some answers",
+   "ev": "LOPEZ VS A. GARCIA",
+   "body": [
+    "Luis \"Venado\" Lopez says he feels much better at 130 and is chasing the big fights after bouncing back from his last loss. He said everybody crucifies you after a defeat, but he learned from his mistakes and now feels focused and ready.",
+    "Ahead of Saturday's fight with Angel Garcia, Lopez called his opponent a tough man who keeps coming forward. If Garcia can take his punch, Lopez said he will adjust by using his legs more and working angles. He also said he'll bring the show to his first fight in Florida: “I'm going to go put up a show”.",
+    "Lopez said a fight with Emmanuel Navarrete interests him, calling it two crazy fighters swinging at each other. He also named champions like Foster as targets, saying he wants to test himself against the best and would consider retiring if he isn't ready for them. On weight, relayed by Robert Garcia, he ruled out a return to 126 but said 135 is a real possibility: “126 never again”.",
+    "Why it matters: Lopez is lining up Navarrete and the 130-pound champions while saying a move to 135 is possible, so a win over Garcia could shape his next move."
+   ],
+   "id": "venado-lopez-rules-out-126-eyes-navarrete-and-foster-next-zet9nt",
+   "src": "Pro Box TV",
+   "url": "https://www.youtube.com/watch?v=ZET9Ntt03Pk&t=430s",
+   "clip": "https://www.youtube.com/watch?v=ZET9Ntt03Pk",
+   "vid": "ZET9Ntt03Pk",
+   "published": "2026-12-04T20:44:41.526812Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -1596,7 +1633,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-04T19:52:44.685600Z",
+ "last_full_run": "2026-12-04T20:44:41.526812Z",
  "last_search": "2026-12-04T19:52:44.685600Z",
  "live": [
   "adesanya-bets-experience-beats-magomedov-after-four-straight-i7gin6",
@@ -1616,6 +1653,7 @@
   "benavidez-bigger-fight",
   "benavidez-calls-cieslak-a-champion-but-warns-of-the-monster--hoxfe",
   "benavidez-comes-in-heavier-to-add-more-thump-to-his-power-ffz4vx",
+  "benavidez-floats-bivol-showdown-at-190-over-unfinished-busin-yzpppv",
   "benavidez-picks-opetaia-over-usyk-says-he-keeps-his-word-4opude",
   "benavidez-picks-tim-tszyu-to-beat-lara-next-week-3ujb5l",
   "benavidez-refuses-to-put-a-round-number-on-cieslak-fight-lclqxz",
@@ -1623,6 +1661,8 @@
   "benavidez-says-cieslak-is-last-fight-with-longtime-promoter-3vyjxh",
   "benavidez-says-he-ll-train-scared-for-dream-usyk-fight-n1kmcs",
   "benavidez-says-he-s-earned-freedom-to-become-his-own-promote-ktyani",
+  "benavidez-says-he-s-earned-his-freedom-wants-to-promote-hims-cfksnv",
+  "benavidez-says-opetaia-usyk-and-beterbiev-have-all-agreed-to-w78ist",
   "benavidez-says-usyk-can-wait-he-s-honoring-word-to-opetaia-fyqhwg",
   "benavidez-says-usyk-s-team-has-reached-out-over-cruiserweigh-mmtrqh",
   "benavidez-scripts-cieslak-fight-broken-nose-knockdowns-body--ci09at",
@@ -1782,6 +1822,7 @@
   "shalom-slams-zuffa-interference-rules-out-talks-with-dana-wh-qezcrn",
   "shalom-vows-to-enforce-contract-over-bakole-s-wilder-fight-bzr0zr",
   "shane-fury-predicts-tyson-will-stop-joshua-by-knockout-pbzg-k",
+  "smith-calls-walker-vs-catterall-a-perfect-domestic-fight-8vowgm",
   "smith-denies-wife-allegations-eyes-ufc-desk-return-cihney",
   "song-says-cejudo-drinks-more-than-he-trains-before-raf-15-hh7pvb",
   "song-yadong-wants-dvalishvili-next-and-predicts-early-knocko-dw8bf0",
