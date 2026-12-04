@@ -1,5 +1,61 @@
 [
  {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Callout",
+  "h": "Tackett Calls Out ADCC Champion Magomed, Rips Stalling",
+  "sum": "UFC BJJ champ Andrew Tackett wants Magomed next, rules out a Wagner rematch and says stalling is ruining grappling matches.",
+  "tags": [
+   "Andrew Tackett",
+   "Magomed",
+   "Wagner",
+   "Mika Galvão"
+  ],
+  "q": "if he's a real man and he's willing to step up, I'm saying let's get that match going because it's going to be a sick one.",
+  "who": "Andrew Tackett",
+  "ctx": "Post-fight interview after UFC BJJ 14",
+  "ev": "UFC BJJ 14",
+  "body": [
+   "Andrew Tackett used his post-fight interview to call out Magomed, the ADCC champion at 77. Tackett holds the UFC BJJ title at the same weight. He said he wants to be the first to break Magomed and offered to put his belt on the line.",
+   "He ruled out a rematch with Wagner. Tackett said he doesn't want a champion who openly says he uses steroids, adding “I don't think we want the UFC BJJ champion to be using steroids”. He said he beat Wagner by unanimous decision despite hurting a rib.",
+   "Tackett was also critical of his opponent Chris. He said “he was just stalling” even from his best position, and that he was disappointed Chris wasn't trying to finish him. If Magomed doesn't happen, he named Liam Crowley Stein, Joseph Chen and Mika Galvão as other opponents he'd take.",
+   "Why it matters: A UFC BJJ champion calling out the ADCC champion at the same weight could set up a showdown between the two promotions' titleholders. Tackett has also made clear he only wants opponents who go for the finish."
+  ],
+  "id": "tackett-calls-out-adcc-champion-magomed-rips-stalling-wyqzur",
+  "src": "MMA Junkie",
+  "url": "https://www.youtube.com/watch?v=wyqZur-0Km0&t=195s",
+  "clip": "https://www.youtube.com/watch?v=wyqZur-0Km0",
+  "vid": "wyqZur-0Km0",
+  "published": "2026-12-04T07:06:01.942739Z"
+ },
+ {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Callout",
+  "h": "Steele Calls Out Moicano For Grappling Match Or Cage Fight",
+  "sum": "After winning his grappling return at UFC BJJ 14, Kody Steele says he is better than Renato Moicano on the mat and open to settling it in the cage.",
+  "tags": [
+   "Kody Steele",
+   "Renato Moicano"
+  ],
+  "q": "He's got great grappling, but I have better grappling.",
+  "who": "Kody Steele",
+  "ctx": "Post-event media scrum after UFC BJJ 14",
+  "ev": "STEELE CALLS OUT MOICANO",
+  "body": [
+   "Kody Steele won his first grappling match back at UFC BJJ 14 and used the post-event media session to call out Renato Moicano. He said he wants to hunt UFC fighters who take grappling matches and prove he is the best grappler on the UFC roster.",
+   "Steele noted that Moicano has competed in UFC Fight Pass jiu-jitsu before, so he should be open to it. He said that if they meet, “I'll laser beam him.” He added that if Moicano takes the callout personally, the two can fight in the cage too.",
+   "He said the matchup could happen in the bowl or in the cage, and called Moicano someone ranked near the top who is not out of reach. Steele also said a fight is cooking up and “Could be sooner than we think,” though he named no opponent or date.",
+   "Why it matters: Steele is trying to turn a grappling win into a bigger name matchup. A bowl or cage fight with Moicano would give him a ranked opponent, and the UFC BJJ promotion another MMA name."
+  ],
+  "id": "steele-calls-out-moicano-for-grappling-match-or-cage-fight-0xdvu6",
+  "src": "MMA Junkie",
+  "url": "https://www.youtube.com/watch?v=0XDvu6GyOT4&t=156s",
+  "clip": "https://www.youtube.com/watch?v=0XDvu6GyOT4",
+  "vid": "0XDvu6GyOT4",
+  "published": "2026-12-04T07:06:01.942739Z"
+ },
+ {
   "fid": "2026-12-04-aaron-mckenna-jevgenijs-aleksejevs",
   "c": "boxing",
   "mood": "Bold prediction",
