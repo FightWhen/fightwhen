@@ -1245,35 +1245,41 @@
   "IOlu6JRdAN0",
   "9Fwq442mU60",
   "dwYdyj6871I",
-  "GPBHZk_MSsU"
+  "GPBHZk_MSsU",
+  "H9JHKDWO6Zg",
+  "jqyyl8HLrkA",
+  "MqCn_iOapFo",
+  "x3gpegZYtC4",
+  "6q__JaWposA",
+  "gZMVnMImhos"
  ],
  "pending": [
   {
-   "fid": "2026-12-18-chase-demoor-vs-andrei-arlovs",
-   "c": "misfits",
-   "mood": "Respect",
-   "h": "Arlovski Grants DeMoor's Eight-Round, Bigger Ring Demands",
-   "sum": "Arlovski says he agreed to eight rounds and a bigger ring at DeMoor's request, and promises to do everything possible to win the Misfits belt.",
+   "fid": null,
+   "c": "boxing",
+   "mood": "Bad blood",
+   "h": "Haney And Paro Clash Over Sparring Footage And Injury Claims",
+   "sum": "Haney and Paro argue over what happened in their sparring session, why no full footage was released, and what the injury was, with the Dec 19 fight in view.",
    "tags": [
-    "Andrei Arlovski",
-    "Chase DeMoor"
+    "Haney",
+    "Paro"
    ],
-   "q": "I said okay it's going to be eight rounds. He wants bigger ring. It's going to be bigger ring.",
-   "who": "Andrei Arlovski",
-   "ctx": "Interview with MMA Junkie Radio",
-   "ev": "DEMOOR VS ARLOVSKI",
+   "q": "Why didn't you release the so-called shot that hurt me?",
+   "who": "Haney and Paro",
+   "ctx": "Heated exchange in a DAZN Boxing video",
+   "ev": "HANEY VS PARO",
    "body": [
-    "Andrei Arlovski says he has given Chase DeMoor everything he asked for in the lead-up to their Misfits Boxing main event in Nashville. The fight was originally meant to go six rounds, but DeMoor asked for eight, and Arlovski agreed. DeMoor also wanted a bigger ring, and Arlovski agreed to that too.",
-    "Arlovski sounded unbothered by the trash talk. He said DeMoor was “super respectful, super nice” on the Zoom call, and called it “absolutely two different persons” compared with what people have shown him of DeMoor's public persona.",
-    "He still isn't taking the fight lightly. Arlovski called DeMoor a champion who is taller, younger and longer than he is, and said one punch late in a fight can undo everything before it. His plan is to stick to the game plan, stay smart and listen to his corner. He added: “I promise I will do everything possible to get that belt.”",
-    "Why it matters: Arlovski is handing DeMoor the longer distance and bigger space that favor the younger, longer fighter, and betting he can still win on experience. If he's right, he adds a Misfits heavyweight title to the belts he has already won."
+    "The sparring session between Haney and Paro is now a full-blown argument. In the exchange, the two press each other on what the injury was, and an eye injury comes up. One of them accuses the other of dodging the question.",
+    "The footage is the sticking point. One voice says only 30 seconds was released even though the whole session was filmed, and asks why the shot that supposedly hurt him was never shown. He calls the claim a load of nonsense.",
+    "The exchange ends with both men promising to turn up on Dec 19. One says, “No excuses.” The other shrugs off the threats with “You're dreaming.”",
+    "Why it matters: The sparring dispute adds some edge to a fight DAZN is selling live on Dec 19. Fans will want to see who was telling the truth about that session."
    ],
-   "id": "arlovski-grants-demoor-s-eight-round-bigger-ring-demands-mpmm0s",
-   "src": "MMA Junkie",
-   "url": "https://www.youtube.com/watch?v=mpMM0sro86U&t=509s",
-   "clip": "https://www.youtube.com/watch?v=mpMM0sro86U",
-   "vid": "mpMM0sro86U",
-   "published": "2026-12-04T01:23:35.163762Z"
+   "id": "haney-and-paro-clash-over-sparring-footage-and-injury-claims-6q__ja",
+   "src": "DAZN Boxing",
+   "url": "https://www.youtube.com/watch?v=6q__JaWposA&t=29s",
+   "clip": "https://www.youtube.com/watch?v=6q__JaWposA",
+   "vid": "6q__JaWposA",
+   "published": "2026-12-04T04:46:04.825134Z"
   }
  ],
  "channel_ids": {
@@ -1310,7 +1316,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-04T03:16:30.773317Z",
+ "last_full_run": "2026-12-04T04:46:04.825134Z",
  "last_search": "2026-12-04T01:23:35.163762Z",
  "live": [
   "adesanya-bets-experience-beats-magomedov-after-four-straight-i7gin6",
@@ -1319,6 +1325,7 @@
   "aj-trust",
   "alvey-predicts-bkfc-title-by-july-2027-after-hershey-debut-lq3jql",
   "arlovski-accuses-bkfc-of-ignoring-agreement-on-treatment-cos-5rwdft",
+  "arlovski-grants-demoor-s-eight-round-bigger-ring-demands-mpmm0s",
   "atlas-says-cruz-clearly-won-questions-split-decision-in-russ-zym5yx",
   "atlas-says-hysa-won-t-last-the-night-against-kabayel-yvg79u",
   "bakole-confirms-zuffa-deal-rips-ex-promoter-shalom-as-heartl-wrvwjw",
