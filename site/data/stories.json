@@ -1,5 +1,34 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Garcia Blasts DAZN For Letting Zayas Video Embarrass Ortiz",
+  "sum": "Robert Garcia says the network should have protected Vergil Ortiz after a Xander Zayas video about his prospect anniversary surfaced during weigh-in week.",
+  "tags": [
+   "Robert Garcia",
+   "Vergil Ortiz",
+   "Xander Zayas",
+   "Brian Mendoza"
+  ],
+  "q": "Xander has nothing to do with this card. Nothing to do with this card.",
+  "who": "Robert Garcia",
+  "ctx": "Weigh-in interview with FightHype",
+  "ev": "ORTIZ VS MENDOZA",
+  "body": [
+   "Robert Garcia was asked about a video of Xander Zayas congratulating Vergil Ortiz on his 10th anniversary as a prospect. He said Zayas will do whatever it takes to build up a future fight. His anger was aimed at whoever brought the video to the event.",
+   "Garcia said the timing was the problem, since it landed the day before the weigh-in, when fighters are cutting weight and frustrated. He suggested Top Rank may have organized it, but said DAZN allowed it, which he called \"the worst thing.\" He also said DAZN asking questions about it made the whole thing worse. Garcia called that “very unprofessional” and said “It was not the right moment.”",
+   "Garcia said Ortiz took it professionally and isn't one to cry about it. Even so, he said Ortiz was surprised, and he wanted the fighter defended. He added that Ortiz's opponent, Brian Mendoza, is a tough fight, and that he thinks Mendoza will be tougher than Thurman.",
+   "Why it matters: Garcia is taking a public shot at the broadcaster and sending a message about Zayas on the eve of Ortiz's return. Ortiz fights Mendoza after a long layoff, and this puts a possible future Ortiz-Zayas fight in people's minds."
+  ],
+  "id": "garcia-blasts-dazn-for-letting-zayas-video-embarrass-ortiz-zulmkx",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=ZUlmkx1dtdg&t=105s",
+  "clip": "https://www.youtube.com/watch?v=ZUlmkx1dtdg",
+  "vid": "ZUlmkx1dtdg",
+  "published": "2026-12-04T19:52:44.685600Z"
+ },
+ {
   "fid": "2026-12-04-aaron-mckenna-jevgenijs-aleksejevs",
   "c": "boxing",
   "mood": "Callout",
