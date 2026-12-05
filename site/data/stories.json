@@ -1,5 +1,59 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Mind games",
+  "h": "Hearn Reveals Contract Breaches Over Fury-Joshua Ring Walk Order",
+  "sum": "Eddie Hearn says the plan to decide who walks second with a punch machine is caught up in new contract breaches that must be fixed within 48 hours.",
+  "tags": [
+   "Eddie Hearn",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "there's another breach in the contract and there's several other breaches that have to be ironed out in the next 48 hours",
+  "who": "Eddie Hearn",
+  "ctx": "Post-fight interview with DAZN Boxing",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Eddie Hearn says the argument over who walks to the ring second for Fury vs Joshua is not settled. He says the original contracts left everything to be agreed in good faith, and then the fight was announced without that discussion.",
+   "After that, Hearn says, the AJ camp wanted the other details decided. AJ's idea was for both fighters to hit a punch machine in Cardiff for Netflix, and Hearn says the high scorer walks second. He says he talked them into putting it in the contract, and that his side expects to win it.",
+   "Hearn says there is now another breach of the contract, plus several others, to be sorted out in the next 48 hours. He says he will keep AJ out of it, and he expects a solution. He also thinks the walk order probably won't matter in the end. He warned of “Fun and Games incoming on fight week.”",
+   "Why it matters: A fight of this size should not still be fighting over contract terms days out. Fans will watch whether the punch machine contest goes ahead and who walks second."
+  ],
+  "id": "hearn-reveals-contract-breaches-over-fury-joshua-ring-walk-o-gkun8b",
+  "src": "DAZN Boxing",
+  "url": "https://www.youtube.com/watch?v=gKuN8BWrb8Q&t=297s",
+  "clip": "https://www.youtube.com/watch?v=gKuN8BWrb8Q",
+  "vid": "gKuN8BWrb8Q",
+  "published": "2026-12-05T23:27:47.361602Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Priest Floors Opponent With Round-One Liver Shot, Eyes 160",
+  "sum": "Eric Priest explains how a hard early body shot ended his comeback fight in round one, and says he's ready for whatever comes next at 160.",
+  "tags": [
+   "Eric Priest"
+  ],
+  "q": "forget the walk-out song, forget everything. Let's go out there and just fight.",
+  "who": "Eric Priest",
+  "ctx": "Post-fight interview with Golden Boy Boxing",
+  "ev": "PRIEST POST-FIGHT",
+  "body": [
+   "Eric Priest says a time crunch shaped his first-round knockout. He skipped the walk-out song and the introduction and went straight to work.",
+   "Priest says he landed a liver shot early. He admits it grazed his opponent's elbow, but it still found the body and sent the other fighter to the mat. Priest said, “I threw that as hard as I could.”",
+   "He thanked his supporters for sticking with him through a long layoff and said, “we're so back.” He says he's excited for what's next and ready for whatever comes at 160.",
+   "Why it matters: Priest ended a long layoff with a first-round stoppage and has pointed himself at the 160 division. He didn't name a next opponent."
+  ],
+  "id": "priest-floors-opponent-with-round-one-liver-shot-eyes-160-6aqc1r",
+  "src": "Golden Boy Boxing",
+  "url": "https://www.youtube.com/watch?v=6aQC1RMwKtM&t=2s",
+  "clip": "https://www.youtube.com/watch?v=6aQC1RMwKtM",
+  "vid": "6aQC1RMwKtM",
+  "published": "2026-12-05T23:27:47.361602Z"
+ },
+ {
   "fid": "2026-12-05-walker-rocha",
   "c": "boxing",
   "mood": "Hungry",
