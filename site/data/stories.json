@@ -1,5 +1,33 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "McGuigan Says Fury Vs Joshua Is Open, Warns Fury Has Been Hurt",
+  "sum": "Shane McGuigan sees no clear favourite in Fury vs Joshua. He says Joshua has a great chance if he brings his gym form to the ring.",
+  "tags": [
+   "Shane McGuigan",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "Tyson Fury's been hurt by much lesser punches. Um so yeah it's still a very open fight. It could go either way",
+  "who": "Shane McGuigan",
+  "ctx": "Interview with The Ring Magazine after Adam Azim's win over Gabriel Valenzuela",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Shane McGuigan was asked whether his view of Fury vs Joshua had changed with the fight a week away. He called it a very open fight that could go either way.",
+   "McGuigan said he had spoken to Luke, who told him Joshua is looking sharp in camp. He said Joshua is “he's clearly showing up in the gym” and has a great chance if he can carry that into the fight. He also pointed out that Fury has been hurt by much lesser punches.",
+   "He said that if Fury is on point and the fight goes long, a late stoppage or a points decision are both possible, and a points result wouldn't surprise him. McGuigan expects an exciting fight at heavyweight, with plenty of pressure and tension. He said both men are past their peak: “their best years are behind them”.",
+   "Why it matters: A respected trainer is leaving the door open for both heavyweights a week out. He says Joshua's gym form could be enough, and that Fury's durability is a real question."
+  ],
+  "id": "mcguigan-says-fury-vs-joshua-is-open-warns-fury-has-been-hur-cafrgq",
+  "src": "The Ring Magazine",
+  "url": "https://www.youtube.com/watch?v=CaFrGQ9av24&t=232s",
+  "clip": "https://www.youtube.com/watch?v=CaFrGQ9av24",
+  "vid": "CaFrGQ9av24",
+  "published": "2026-12-05T14:50:34.407584Z"
+ },
+ {
   "fid": null,
   "c": "boxing",
   "mood": "Bad intentions",
