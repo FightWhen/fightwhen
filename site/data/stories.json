@@ -1,5 +1,87 @@
 [
  {
+  "fid": "2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Azim Says Valenzuela Fight Should Have Been Stopped",
+  "sum": "Azim went 12 rounds and says the referee should have stepped in. His team is chasing an IBF title shot within 120 to 150 days.",
+  "tags": [
+   "Adam Azim",
+   "Gabriel Valenzuela"
+  ],
+  "q": "The fight should have been stopped in my opinion.",
+  "who": "Adam Azim",
+  "ctx": "Post-fight press conference",
+  "ev": "AZIM VS VALENZUELA",
+  "body": [
+   "Adam Azim won on points over Gabriel Valenzuela and nearly stopped him. Azim says he was surprised Valenzuela lasted. He said his opponent took a lot of shots and felt like he didn't want to be in the ring. He added that the corner had the towel ready.",
+   "Azim still took the positives. He said “you have to go 12 rounds if you want to go on the next step.” He also said he hurt his hand in the 10th round but didn't feel it until the fight was over. His coach, Shane, said Azim turned up the pressure after five or six rounds and called him “a world champion in the waiting.”",
+   "Ben said Azim is in the mandatory spot for an IBF title that was ordered back in May and still hasn't been scheduled. He wants Azim to fight for it in the next 120 to 150 days. He also wants a fight before Ramadan, which Azim won't fight during. Ben added that a Dylan Smith fight, which he believes will happen next year, is one Azim would take next week.",
+   "Why it matters: Azim is waiting on an IBF title that keeps slipping, and his team wants him back in the ring before Ramadan. A hand injury picked up in the 10th round could affect that plan."
+  ],
+  "id": "azim-says-valenzuela-fight-should-have-been-stopped-3eimj4",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=3eImj4G4fL8&t=9s",
+  "clip": "https://www.youtube.com/watch?v=3eImj4G4fL8",
+  "vid": "3eImj4G4fL8",
+  "published": "2026-12-05T02:16:56.222524Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Benavidez Plans To Break Cieslak's Nose With The Jab",
+  "sum": "Benavidez scripts his fight-week plan: jab to the face, left hooks, knockdowns, then a body shot finish. Cieślak says the headlines will read big surprise.",
+  "tags": [
+   "Benavidez",
+   "Cieślak"
+  ],
+  "q": "I bust his face, break his nose with the jab.",
+  "who": "David Benavidez",
+  "ctx": "Fight week \"Final Words\" interview with DAZN Boxing (Cieślak answers in Polish)",
+  "ev": "BENAVIDEZ VS CIEŚLAK",
+  "body": [
+   "Benavidez says his head is fully in the game plan after 16 weeks of camp. He says he is relaxed and prepared, and feels no pressure fighting at home in Arizona, adding “There's no pressure for me at all” after years as a pro.",
+   "Asked to script the night, he starts with the jab to set things up and feel out the other man's punches. He says the jab will bust the face and break the nose, then left hooks and combinations will bring a couple of knockdowns. He ends the night with a left hook to the body.",
+   "On his opponent's flaws, Benavidez was blunt: “his weaknesses is that he's slow”. He also called him big and said he leaves his body open.",
+   "Cieślak answered in Polish. He said he saw gaps in Benavidez's last performance that give him hope. Asked for Sunday's headlines, he predicted a big surprise and something incredible happening in the ring.",
+   "Why it matters: Benavidez is telling fans how he plans to win, a jab-led breakdown that finishes to the body. Cieślak is promising the upset, so the plan will be tested on fight night."
+  ],
+  "id": "benavidez-plans-to-break-cieslak-s-nose-with-the-jab-mmprxl",
+  "src": "DAZN Boxing",
+  "url": "https://www.youtube.com/watch?v=MMpRxLeMMqI&t=116s",
+  "clip": "https://www.youtube.com/watch?v=MMpRxLeMMqI",
+  "vid": "MMpRxLeMMqI",
+  "published": "2026-12-05T02:16:56.222524Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Benavidez Says Cruiserweight Lets Him Keep Speed And Power",
+  "sum": "Benavidez and Cieslak both made weight for the unification fight. Benavidez says he no longer cuts muscle and will match Cieslak's war talk.",
+  "tags": [
+   "Benavidez",
+   "Cieslak"
+  ],
+  "q": "Cuz I don't have to I don't have to cut any muscle. You know, I retain my speed. I retain my power",
+  "who": "David Benavidez",
+  "ctx": "Weigh-in interview on the PBC livestream",
+  "ev": "BENAVIDEZ VS CIESLAK",
+  "body": [
+   "Both champions made weight for Saturday's unification fight at Desert Diamond Arena. Cieslak weighed in at 199.2 pounds and Benavidez at 199.4, with the limit set at 200.",
+   "Asked about his second fight at cruiserweight, Benavidez said he is getting the feel for the division and is coming in heavier than for his first fight there. He listed speed, defense, timing and counter shots as the areas he worked on in camp.",
+   "He said cruiserweight is his best weight because he no longer has to cut muscle. When told his opponent says he is ready to go to war, he replied: “let's fight fire with fire.”",
+   "Why it matters: Benavidez is leaning on his speed against a naturally bigger champion, and both men say they want a brawl. The weights were not an issue, so nothing stands in the way of the unification fight."
+  ],
+  "id": "benavidez-says-cruiserweight-lets-him-keep-speed-and-power-f-6uqw",
+  "src": "Premier Boxing Champions",
+  "url": "https://www.youtube.com/watch?v=F-6UQW4fsZM&t=2476s",
+  "clip": "https://www.youtube.com/watch?v=F-6UQW4fsZM",
+  "vid": "F-6UQW4fsZM",
+  "published": "2026-12-05T02:16:56.222524Z"
+ },
+ {
   "fid": "2026-12-12-dmitry-bivol-vs-callum-smith",
   "c": "boxing",
   "mood": "Calm before the storm",
