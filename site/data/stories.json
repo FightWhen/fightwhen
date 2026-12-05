@@ -1,5 +1,110 @@
 [
  {
+  "fid": "2026-12-12-dmitry-bivol-vs-callum-smith",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Bivol vs Smith",
+  "sum": "Dmitry Bivol and Callum Smith headline Saturday, December 12. Times, card and where to watch.",
+  "tags": [
+   "Dmitry Bivol",
+   "Callum Smith"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "DMITRY BIVOL VS CALLUM SMITH",
+  "body": [
+   "Dmitry Bivol (25-1) and Callum Smith (31-2) meet on Saturday, December 12 at UMMC Arena, Yekaterinburg, Russia.",
+   "The bout: Light heavyweight, WBA, IBF and WBO titles, 12 rounds.",
+   "Watch on DAZN. Open the fight card below for the start time where you are."
+  ],
+  "id": "preview-2026-12-12-dmitry-bivol-vs-callum-smith",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-12-05T00:48:21Z"
+ },
+ {
+  "fid": "ufc335",
+  "c": "ufc",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Oliveira vs Lopes",
+  "sum": "Charles Oliveira and Diego Lopes headline Saturday, December 12. Times, card and where to watch.",
+  "tags": [
+   "Charles Oliveira",
+   "Diego Lopes"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "UFC 335: CHARLES OLIVEIRA VS",
+  "body": [
+   "Charles Oliveira (37-11) and Diego Lopes (28-8) meet on Saturday, December 12 at T-Mobile Arena, Las Vegas.",
+   "The bout: BMF title, lightweight, 5 rounds.",
+   "Watch on Paramount+. Open the fight card below for the start time where you are.",
+   "Also on the card: Alex Pereira vs Sergei Pavlovich (Heavyweight); Bo Nickal vs Joe Pyfer (Middleweight); Brandon Moreno vs Charles Johnson (Flyweight); Kyler Phillips vs Ethyn Ewing (Bantamweight)."
+  ],
+  "id": "preview-ufc335",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-12-05T00:48:21Z"
+ },
+ {
+  "fid": "2026-12-12-soro-liddard",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Soro vs Liddard",
+  "sum": "Soro and Liddard headline Saturday, December 12. Times, card and where to watch.",
+  "tags": [
+   "Soro",
+   "Liddard"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "SORO VS LIDDARD",
+  "body": [
+   "Soro and Liddard meet on Saturday, December 12 at Salle des Étoiles, Monte Carlo, Monaco.",
+   "Open the fight card below for the start time where you are."
+  ],
+  "id": "preview-2026-12-12-soro-liddard",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-12-05T00:48:21Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Bad intentions",
+  "h": "Benavidez Rips Canelo's Stamina, Says $50 Million Demands More",
+  "sum": "Benavidez says a $50 million payday means Canelo should throw everything every round, and blames a lack of stamina for why he doesn't.",
+  "tags": [
+   "Benavidez",
+   "Canelo"
+  ],
+  "q": "He's making what, $50 million? I mean, he should be ready to go in there and throw everything every single round.",
+  "who": "David Benavidez",
+  "ctx": "Interview with Mystic Zach on the Double Coverage podcast",
+  "ev": "BENAVIDEZ ON CANELO",
+  "body": [
+   "David Benavidez went after Canelo on the Double Coverage podcast. The video title names Canelo as the target, though the clip's transcript never says his name.",
+   "Benavidez argued that a fighter earning $50 million should be ready to throw everything in every round. He said the reason that doesn't happen is that the fighter isn't trained enough and doesn't have the stamina to keep going.",
+   "He said a fighter with enough stamina will “hunt the fighter down” until the last possible round. That is why he trains so long, and he pointed to his own last fight as proof of his work rate. He added that he is doing this at 200 lb, while fighters in smaller weight classes aren't.",
+   "Why it matters: Benavidez has now taken a public shot at one of boxing's biggest earners, and he is setting his own relentless style against it."
+  ],
+  "id": "benavidez-rips-canelo-s-stamina-says-50-million-demands-more-ojze_f",
+  "src": "Fight Talk Clips",
+  "url": "https://www.youtube.com/watch?v=Ojze_FR78as&t=21s",
+  "clip": "https://www.youtube.com/watch?v=Ojze_FR78as",
+  "vid": "Ojze_FR78as",
+  "published": "2026-12-05T00:43:09.745452Z"
+ },
+ {
   "fid": null,
   "c": "boxing",
   "mood": "Defiant",
