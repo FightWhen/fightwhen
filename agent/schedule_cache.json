@@ -1,7 +1,7 @@
 {
- "_last_full_run": "2026-12-05T17:12:11.502386+00:00",
+ "_last_full_run": "2026-12-05T19:19:30.770282+00:00",
  "wiki-ufc": {
-  "fp": "19a3a1792cfae8e5",
+  "fp": "b09ca10dfc929b8e",
   "events": [
    {
     "name": "UFC Fight Night 301",
@@ -101,20 +101,9 @@
     "status": "scheduled",
     "bouts": [],
     "c": "ufc"
-   },
-   {
-    "name": "UFC Fight Night: Adesanya vs. Kopylov",
-    "date": "2026-12-05",
-    "start_utc": null,
-    "venue": "anb Arena, Riyadh, Saudi Arabia",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "ufc"
    }
   ],
-  "checked": "2026-12-05T13:30:16.822807+00:00"
+  "checked": "2026-12-05T19:19:30.770282+00:00"
  },
  "wiki-bkfc-year": {
   "fp": "d4f1919d00ba4ea2",
@@ -244,7 +233,7 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "ufc": {
-  "fp": "52194d09c1bd2277",
+  "fp": "3e134ad43c00377c",
   "events": [
    {
     "name": "Adesanya vs Kopylov",
@@ -380,18 +369,11 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "TBD",
-      "b": "TBD",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-03T22:59:44.346177+00:00"
+  "checked": "2026-12-05T19:19:30.770282+00:00"
  },
  "pfl": {
   "fp": "3f8e471857cc37ad",
@@ -527,7 +509,7 @@
   "checked": "2026-12-05T05:25:49.648809+00:00"
  },
  "matchroom": {
-  "fp": "a15f66938ea47ff9",
+  "fp": "de196b32bf7e1cfa",
   "events": [
    {
     "name": "Walker VS Rocha",
@@ -656,7 +638,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-05T17:12:11.502386+00:00"
+  "checked": "2026-12-05T19:19:30.770282+00:00"
  },
  "pbc": {
   "fp": "bccb8620d384c950",
@@ -871,9 +853,9 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "card:UFC 335": {
-  "fp": "f0012bb077f587b6",
+  "fp": "0f7c23ae9e383a0b",
   "bouts": [],
-  "checked": "2026-12-05T13:30:16.822807+00:00"
+  "checked": "2026-12-05T19:19:30.770282+00:00"
  },
  "card:Tim Tszyu vs. Erislandy Lara": {
   "fp": "04da5642fde0e281",
@@ -1198,8 +1180,8 @@
   "checked": "2026-12-03T01:17:10.026972+00:00"
  },
  "card:UFC Fight Night: Adesanya vs. Kopylov": {
-  "fp": "a23547efd351d163",
+  "fp": "dec9014f5bdb7829",
   "bouts": [],
-  "checked": "2026-12-05T17:12:11.502386+00:00"
+  "checked": "2026-12-05T19:19:30.770282+00:00"
  }
 }
