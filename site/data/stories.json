@@ -1,5 +1,62 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "McGuigan Goes Back To Joshua, Predicts Stoppage In Six To Nine",
+  "sum": "After weeks of flip-flopping, Barry McGuigan has made his final call. He picks Joshua to stop Fury between rounds six and nine.",
+  "tags": [
+   "Barry McGuigan",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "I'm going to pick Joshua to win and I wrote in my column today late stoppage.",
+  "who": "Barry McGuigan",
+  "ctx": "Interview with Boxing King Media",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Barry McGuigan says he has settled on Anthony Joshua to beat Tyson Fury. He expects a stoppage somewhere between rounds six and nine. He put the pick in his newspaper column and says he is \"pretty sure about it\" this time.",
+   "McGuigan admits he has never flip-flopped as much as he did for this fight. He says there are things that can go wrong for both men. He called Fury \"tall, rangy, awkward\" and questioned whether he is in the shape he was years ago. He also said there is every chance Fury could hurt Joshua.",
+   "In the end, McGuigan says Joshua's conditioning and physique, along with the time Fury has been out, swung him. Asked what Fury needs to do, he said \"He's got to just keep on his bike.\" That means moving, using the long jab and not standing still. He says it is yet to be seen whether Fury still has the spring in his step.",
+   "Why it matters: McGuigan's pick has changed more than once, so his final call shows how finely balanced this fight looks. It also shows where the doubts lie: Fury's time out and whether Joshua can take a shot."
+  ],
+  "id": "mcguigan-goes-back-to-joshua-predicts-stoppage-in-six-to-nin-jhfzos",
+  "src": "Boxing King Media",
+  "url": "https://www.youtube.com/watch?v=jhFzoSGSu1A&t=436s",
+  "clip": "https://www.youtube.com/watch?v=jhFzoSGSu1A",
+  "vid": "jhFzoSGSu1A",
+  "published": "2026-12-05T10:48:59.843406Z"
+ },
+ {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Callout",
+  "h": "Fazil Tells UFC To Sign Him After Tuff-N-Uff Win",
+  "sum": "Namo Fazil won by second-round TKO despite a broken hand, apologized to John Simón, and asked the UFC for a contract and a Mike Perry fight.",
+  "tags": [
+   "Namo Fazil",
+   "John Simón",
+   "Mike Perry",
+   "Sean Shelby"
+  ],
+  "q": "Hey UFC, Sean Shelby, baby, hit me up and let me show you how we do it in Kurdistan, baby.",
+  "who": "Namo Fazil",
+  "ctx": "Post-fight interview with MMA Junkie after Tuff-N-Uff 159",
+  "ev": "FAZIL VS SIMÓN",
+  "body": [
+   "Namo Fazil beat John Simón by second-round TKO at Tuff-N-Uff 159 in Las Vegas. He says he broke his hand in the first round and finished the fight anyway.",
+   "Fazil used the interview to apologize to Simón for what happened around the fight, which MMA Junkie's headline ties to a weigh-in shove. He thanked Simón for taking the fight on short notice and blamed a hard weight cut, though he said that was no excuse. “I apologize to him and his family,” he said.",
+   "He then turned to the UFC and named Sean Shelby directly. He asked for a call and said he wants to fight the top names, starting with Mike Perry: “let me fight Mike Perry.” He also wants to be back soon, saying “I want to fight January 25th.” and that he returns to the gym Monday.",
+   "Why it matters: Fazil is a regional fighter pushing hard for a UFC contract, and he has now named the matchmaker and a specific opponent. His broken hand is the only obvious obstacle to the quick turnaround he wants."
+  ],
+  "id": "fazil-tells-ufc-to-sign-him-after-tuff-n-uff-win-l6zoz3",
+  "src": "MMA Junkie",
+  "url": "https://www.youtube.com/watch?v=L6zoz3Drck0&t=146s",
+  "clip": "https://www.youtube.com/watch?v=L6zoz3Drck0",
+  "vid": "L6zoz3Drck0",
+  "published": "2026-12-05T10:48:59.843406Z"
+ },
+ {
   "fid": "2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
   "c": "boxing",
   "mood": "Mind games",
