@@ -1,5 +1,61 @@
 [
  {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Benavidez Jr Says Cieslak Won't Last Past Five Rounds",
+  "sum": "David Benavidez's brother and trainer expects a knockout, saying Cieslak's size won't matter against David's speed and punch volume.",
+  "tags": [
+   "Jose Benavidez Jr",
+   "David Benavidez",
+   "Michał Cieślak"
+  ],
+  "q": "I I feel like he's not going to last more than five rounds.",
+  "who": "Jose Benavidez Jr.",
+  "ctx": "Weigh-in interview with Fight Hub TV",
+  "ev": "BENAVIDEZ VS CIESLAK",
+  "body": [
+   "Jose Benavidez Jr. says his brother David will take Michał Cieślak out. Asked if it ends in a KO, he answered \"Easy\" and said he doesn't see the fight going past five rounds.",
+   "He gave Cieslak credit, calling him big, strong and durable. But he said a man doesn't get a world title for no reason, and that size won't decide this one. In his words, “Speed takes over.”",
+   "Jr. said David throws far more punches than his opponents can handle, and that those punches can't be seen coming. He added that he trained his brother for the last fight and this one, and that nobody knows David better than he does.",
+   "Why it matters: Fans have been talking about Cieslak's size at the weigh-in. A prediction from the man in David's corner shows the camp is confident that speed and volume will beat the bigger man."
+  ],
+  "id": "benavidez-jr-says-cieslak-won-t-last-past-five-rounds-vmag6j",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=vmaG6J6wo18&t=35s",
+  "clip": "https://www.youtube.com/watch?v=vmaG6J6wo18",
+  "vid": "vmaG6J6wo18",
+  "published": "2026-12-05T03:34:41.557987Z"
+ },
+ {
+  "fid": "2026-12-13-erislandy-lara-vs-tim-tszyu",
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Nikita Tszyu Wants Tim To Fight Lara With Smart Aggression",
+  "sum": "Nikita Tszyu says brother Tim must press the action and not let Lara control distance, and he praises Lara's left hand and angles.",
+  "tags": [
+   "Nikita Tszyu",
+   "Tim Tszyu",
+   "Erislandy Lara"
+  ],
+  "q": "I think Lara can just pick him off and take pull him like a sniper.",
+  "who": "Nikita Tszyu",
+  "ctx": "Interview with Fight Hub TV",
+  "ev": "LARA VS TSZYU",
+  "body": [
+   "Nikita Tszyu was asked what he expects from his brother Tim against Erislandy Lara next week. His hope is that Tim fights a smart fight and doesn't let it become too technical. By smart, he means intelligent but also aggressive.",
+   "His main worry is distance. He says Tim can't let the fight play out at range, because Lara could pick him apart from there. He also says Tim looks sharp in footage of his training, and sums up the plan as “just smart aggression I reckon from him.”",
+   "Asked which of Lara's attributes could cause problems, Nikita pointed to the technical side and the punches Lara throws from different angles. He singled out Lara's use of his left hand, and added “he's just such a beautiful fighter to watch.”",
+   "Why it matters: Tim's own family sees Lara's range and angles as the danger. They want him to close the gap and force the pace."
+  ],
+  "id": "nikita-tszyu-wants-tim-to-fight-lara-with-smart-aggression-sbk-f6",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=sBK-F6vX-UE&t=19s",
+  "clip": "https://www.youtube.com/watch?v=sBK-F6vX-UE",
+  "vid": "sBK-F6vX-UE",
+  "published": "2026-12-05T03:34:41.557987Z"
+ },
+ {
   "fid": "2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
   "c": "boxing",
   "mood": "Result",
