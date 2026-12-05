@@ -1,5 +1,30 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Teofimo Lopez Answers Ryan Garcia With Trash Truck Video",
+  "sum": "BoxingNews24 reports that Teofimo Lopez has answered Ryan Garcia with a video involving a trash truck.",
+  "tags": [
+   "Teofimo Lopez",
+   "Ryan Garcia"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingNews24 reports that Teofimo Lopez has answered Ryan Garcia with a video that features a trash truck.",
+   "The video comes ahead of a fight scheduled for February 6, according to the report."
+  ],
+  "id": "brief-teofimo-lopez-answers-ryan-garcia-with-trash-truck-video-db80a1",
+  "src": "BoxingNews24",
+  "url": "https://www.boxingnews24.com/2026/12/teofimo-lopez-answers-ryan-garcia-with-trash-truck-video-ahead-of-february-6-fight/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-05T07:58:20Z"
+ },
+ {
   "fid": "fj",
   "c": "boxing",
   "mood": "Bold prediction",
