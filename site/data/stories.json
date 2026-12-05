@@ -1,5 +1,482 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Peter Fury Rips Weak Undercard For Fury vs Joshua",
+  "sum": "Peter Fury says the Fury vs Joshua undercard lacks quality and that organizers don't care. He only rates Wilder vs Coley as decent if Wilder is in shape.",
+  "tags": [
+   "Peter Fury",
+   "Wilder",
+   "Coley"
+  ],
+  "q": "It's not a quality card, is it? Who's on there?",
+  "who": "Peter Fury",
+  "ctx": "Interview with iFL TV",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Asked about criticism that the Fury vs Joshua undercard is weak, Peter Fury didn't argue. He said the card isn't up to the standard of a fight of that magnitude and questioned who is even on it.",
+   "He put it down to business. In his view the headline fight will sell anyway, so the people behind the show have no reason to spend on the supporting bouts. “They don't care about it, trust me.”",
+   "He singled out Wilder vs Coley as the one fight he knows about. He called it a decent fight, but only “only if Wilder's in shape”, and said Coley is easy to hit.",
+   "Why it matters: Fans already complain about the lack of young British talent on the bill. A voice from the Fury camp's world saying the undercard is an afterthought adds fuel to that debate."
+  ],
+  "id": "peter-fury-rips-weak-undercard-for-fury-vs-joshua-tp0oxb",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=Tp0oxBumGQo&t=41s",
+  "clip": "https://www.youtube.com/watch?v=Tp0oxBumGQo",
+  "vid": "Tp0oxBumGQo",
+  "published": "2026-12-05T12:51:24.116750Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Shalom Shoots Down Feb 13 Date For Eubank Jr vs Brook",
+  "sum": "Ben Shalom says no date is set for Eubank Jr vs Brook beyond early Q1, and argues fans should want a 50-50 fight between two veterans.",
+  "tags": [
+   "Ben Shalom",
+   "Chris Eubank Jr",
+   "Kell Brook"
+  ],
+  "q": "This isn't a 35 year old against a 19 year old. This is two guys at the end of their career in a 50-50 fight.",
+  "who": "Ben Shalom, promoter",
+  "ctx": "Post-fight interview with The Ring after Azim vs Valenzuela",
+  "ev": "EUBANK JR VS BROOK",
+  "body": [
+   "Asked about the February 13 working date that had been reported for Chris Eubank Jr's next fight, Shalom said he never gave that date. When the reporter pointed to an Everything Boxing tweet, Shalom said, “It's going to be very early in Q1 next year.” He added that no date has been announced.",
+   "The reporter noted that other big shows could land around the same time. Shalom said the big fights have to be planned around each other for the sake of boxing fans, but he said, “I can't confirm the date.”",
+   "The reporter then raised fan frustration over Kell Brook fighting after five years retired. Shalom said Brook had a lot of issues in his life after the Amir Khan fight and wasn't in the right mental place to box. He said Brook is now in a phenomenal place and asked whether Dominic King would let him fight if he weren't dialled in.",
+   "Shalom also said Eubank Jr is at the end of his career too, so this is a fair fight between two veterans. He added that Fury and AJ are way past it and that people are excited for big names with history to get it on.",
+   "Why it matters: Shalom has publicly cooled talk of a February 13 date, so fans should expect the fight in early Q1 with the date still to come. He is also setting out his case for why the matchup is worth making."
+  ],
+  "id": "shalom-shoots-down-feb-13-date-for-eubank-jr-vs-brook-2kolqo",
+  "src": "The Ring Magazine",
+  "url": "https://www.youtube.com/watch?v=2koLqoqxOIQ&t=624s",
+  "clip": "https://www.youtube.com/watch?v=2koLqoqxOIQ",
+  "vid": "2koLqoqxOIQ",
+  "published": "2026-12-05T12:51:24.116750Z"
+ },
+ {
+  "fid": "2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
+  "c": "boxing",
+  "mood": "Injury",
+  "h": "Azim Out Until April With Hand Injury, Eyes Dalton Smith",
+  "sum": "Adam Azim says stitches in his hand rule out a January fight. He wants a world title in April and a Dalton Smith showdown in 2027.",
+  "tags": [
+   "Adam Azim",
+   "Dalton Smith"
+  ],
+  "q": "You know I can beat him up for 12 rounds.",
+  "who": "Adam Azim",
+  "ctx": "Post-fight interview with DAZN Boxing",
+  "ev": "AZIM VS VALENZUELA",
+  "body": [
+   "Adam Azim says the hand he hurt in his win has needed stitches, so he does not expect to box in January. He now expects to fight in April.",
+   "Azim was reluctant to go into detail, but said “I'm going to be honest, it happened in the 10th round.” He said it happened when he landed a left hook and right hand to his opponent's head.",
+   "Azim says he is mandatory for a world title and wants the April fight to be for one. He also wants Dalton Smith in 2027, says that fight will happen \"very soon\" and says he can beat Smith over 12 rounds.",
+   "Why it matters: Azim's hand injury pushes his return back to spring, and he is already aiming it at a world title or a Dalton Smith fight."
+  ],
+  "id": "azim-out-until-april-with-hand-injury-eyes-dalton-smith-y_f21r",
+  "src": "DAZN Boxing",
+  "url": "https://www.youtube.com/watch?v=y_f21R1Lapw&t=202s",
+  "clip": "https://www.youtube.com/watch?v=y_f21R1Lapw",
+  "vid": "y_f21R1Lapw",
+  "published": "2026-12-05T09:46:51.575189Z"
+ },
+ {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Defiant",
+  "h": "Adesanya Shrugs Off Opponent Change, Says Mission Stays The Same",
+  "sum": "Adesanya rallied his team after a late opponent switch at UFC Saudi Arabia and promised he won't let them down.",
+  "tags": [
+   "Israel Adesanya",
+   "UFC Saudi Arabia"
+  ],
+  "q": "No matter what, we're in a war zone, opponent change, whatever, mission stays the same.",
+  "who": "Israel Adesanya",
+  "ctx": "Team talk ahead of UFC Saudi Arabia",
+  "ev": "ADESANYA AT UFC SAUDI ARABIA",
+  "body": [
+   "Israel Adesanya was not rattled by the late opponent change at UFC Saudi Arabia. He gathered his team and gave a short speech about staying locked in on the job.",
+   "He reminded the group of the work they had put in to get to this point. He then called on them to show the world what they came there to do.",
+   "He thanked the team “from the bottom of my heart” and made a personal pledge. “I promise you tomorrow I will not let you down.”",
+   "Why it matters: A late switch in opponent can throw a fight week off course. Adesanya is telling his corner and the fans that his approach has not changed."
+  ],
+  "id": "adesanya-shrugs-off-opponent-change-says-mission-stays-the-s-tcosk1",
+  "src": "Scrap and Roll MMA",
+  "url": "https://www.youtube.com/watch?v=tCosk1p3kFg&t=9s",
+  "clip": "https://www.youtube.com/watch?v=tCosk1p3kFg",
+  "vid": "tCosk1p3kFg",
+  "published": "2026-12-05T09:46:51.575189Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Vargas Downplays Garcia Beef, Calls Fight One Of The Best To Make",
+  "sum": "On the eve of facing Omar Juarez, Emiliano Vargas says there's no beef with Ryan Garcia but still sees that fight as a big one.",
+  "tags": [
+   "Emiliano Vargas",
+   "Ryan Garcia",
+   "Omar Juarez"
+  ],
+  "q": "one of the best fights to make. So it's going to be a show.",
+  "who": "Emiliano Vargas",
+  "ctx": "Pre-fight interview with FightHype in Phoenix",
+  "ev": "VARGAS VS JUAREZ",
+  "body": [
+   "Emiliano Vargas was asked about the back and forth with Ryan Garcia and what he'd say to Garcia if he's tuned in on fight night. He shrugged off the idea of a feud, saying there's “no beef.”",
+   "Vargas said his focus is on winning. He'll keep winning, Garcia will keep doing his own thing, and they'll see what happens down the line. He still called a Garcia fight one of the best ones to make.",
+   "The comments came the day before Vargas faces Omar Juarez on the same Phoenix card as David Benavidez. Vargas also said he knows everybody is watching.",
+   "Why it matters: Vargas is keeping the Garcia door open without turning it into a feud, while making clear Juarez comes first."
+  ],
+  "id": "vargas-downplays-garcia-beef-calls-fight-one-of-the-best-to--28jkhd",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=28JKhD84dlg&t=147s",
+  "clip": "https://www.youtube.com/watch?v=28JKhD84dlg",
+  "vid": "28JKhD84dlg",
+  "published": "2026-12-05T04:40:48.657335Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Vargas Tells Juarez's Manager To Let His Fighter Shine",
+  "sum": "After the weigh-in, Vargas says Juarez's manager was doing all the talking and vows nobody will stop his world title run. He also looks ahead to Ryan.",
+  "tags": [
+   "Emiliano Vargas",
+   "Omar Juarez",
+   "Ryan"
+  ],
+  "q": "Not Omar Juarez, not his team, not his manager.",
+  "who": "Emiliano Vargas",
+  "ctx": "Post weigh-in interview with Fight Hub TV",
+  "ev": "VARGAS VS JUAREZ",
+  "body": [
+   "Emiliano Vargas came off the scale at 138.6 lbs, with Omar Juarez at 139.2 and a 140 lb limit. He said he feels amazing and that nothing Juarez does will surprise his camp. He also pointed out that Juarez's manager was doing the talking instead of the fighter.",
+   "Vargas, who is not known for getting heated, admitted there was some back and forth with Juarez's team. He said the manager kept telling them they would see something tomorrow. His reply to the manager was “this has nothing to do with you, bro. Let your fighter shine.”",
+   "He agreed that Juarez has nothing to lose and a lot to gain, because a win would make Juarez a title contender. Vargas said he is on the cusp of becoming a world champion and will not let Juarez, his team or his manager get in the way.",
+   "Asked about a future fight with Ryan, Vargas said it is “maybe a year a year and a half” away and that he wants to win a world title first. On Ryan against Teofimo, he said Teofimo can box but Ryan has power that can surprise you.",
+   "Why it matters: Vargas is treating Juarez as the last obstacle before a title shot, and his words show he's taking the fight seriously. A win would also keep alive the Ryan fight he is already looking toward."
+  ],
+  "id": "vargas-tells-juarez-s-manager-to-let-his-fighter-shine-ocrevk",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=oCREvKkBPP8&t=91s",
+  "clip": "https://www.youtube.com/watch?v=oCREvKkBPP8",
+  "vid": "oCREvKkBPP8",
+  "published": "2026-12-05T02:16:56.222524Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Ortiz Expects Chess Match Before Mendoza Fight Turns Into War",
+  "sum": "Ortiz expects a slow start against late replacement Mendoza, then chaos. He says the switch from Thurman changes little, and both men made weight.",
+  "tags": [
+   "Vergil Ortiz Jr.",
+   "Brian Mendoza",
+   "Keith Thurman"
+  ],
+  "q": "I think it's going to be a chess match at first and then all hell's going to break loose.",
+  "who": "Vergil Ortiz Jr.",
+  "ctx": "Weigh-in interview with Fight Hub TV",
+  "ev": "ORTIZ VS MENDOZA",
+  "body": [
+   "Vergil Ortiz Jr. says his co-main event with Brian Mendoza will start cautiously and then explode. He expects a war, with feeling-out rounds first.",
+   "Ortiz had spent weeks preparing for Keith Thurman, per the interviewer, before Mendoza came in as a late replacement. He shrugged off the change. “It's not a big drastic difference.” He described Mendoza as a right-hander who comes forward and can hit.",
+   "Asked whether he could be the first to stop or knock down Mendoza, Ortiz kept it short and said he could be. Mendoza said he was preparing for a prelim fight a couple of weeks ago, and now sits in the co-main as the underdog. “I thrive in these moments.”",
+   "Why it matters: Ortiz is making his first start at 160 pounds against a short-notice opponent who has never been stopped. Both men made weight, so the fight is on."
+  ],
+  "id": "ortiz-expects-chess-match-before-mendoza-fight-turns-into-wa-feyc0l",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=feYc0LoP2VU&t=287s",
+  "clip": "https://www.youtube.com/watch?v=feYc0LoP2VU",
+  "vid": "feYc0LoP2VU",
+  "published": "2026-12-05T02:16:56.222524Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Mendoza Says Return To Team Salas Feels Like Home",
+  "sum": "The former champion says going back to his original training team has him feeling like himself heading into the co-main with Vergil Ortiz.",
+  "tags": [
+   "Brian Mendoza",
+   "Vergil Ortiz",
+   "Team Salas"
+  ],
+  "q": "I feel right now is my time, my weight class, my everything, my home now.",
+  "who": "Brian Mendoza",
+  "ctx": "Weigh-in interview with FightHype in Phoenix",
+  "ev": "ORTIZ VS MENDOZA",
+  "body": [
+   "Brian Mendoza came in at 159.6 lbs for his co-main event against Vergil Ortiz, with Ortiz weighing 159.2 lbs. Mendoza then sat down for a quick interview after the scale.",
+   "Asked about going back to his original training team, Team Salas, Mendoza said it has made him feel like himself. He added that he is learning from everything along the road, and that he says “I thrive in this moment.”",
+   "He acknowledged the odds are against him, with people cheering for others. Asked what it takes to shock the world again, he kept it simple: win, no matter how.",
+   "Why it matters: Mendoza is openly casting himself as the underdog while saying he has found his weight class and his home. That sets up a motivated former champion on the Benavidez vs Cieslak card."
+  ],
+  "id": "mendoza-says-return-to-team-salas-feels-like-home-kbpcsw",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=KBpcSw2yFh8&t=225s",
+  "clip": "https://www.youtube.com/watch?v=KBpcSw2yFh8",
+  "vid": "KBpcSw2yFh8",
+  "published": "2026-12-05T02:16:56.222524Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Benavidez Expects To Hurt Cieslak Between Rounds Two And Five",
+  "sum": "Benavidez is hunting the knockout and sees openings from round two. He also admits Cieslak's jab was a surprise on tape.",
+  "tags": [
+   "Benavidez",
+   "Cieslak"
+  ],
+  "q": "I'm going for the knockout obviously, but I see myself there's opportunities that I'm probably going to hurt him from two round two to five",
+  "who": "David Benavidez",
+  "ctx": "Interview ahead of the December 5 fight, via Punch Lane",
+  "ev": "BENAVIDEZ VS CIESLAK",
+  "body": [
+   "David Benavidez says he is going for the knockout against Michal Cieslak. He expects to start hurting him somewhere between rounds two and five. He says whether the finish comes depends on how well he closes out his combinations.",
+   "He also gave Cieslak credit. Watching tape, Benavidez says the jab was something he didn't expect, and he knows he has to deal with it: “we have to be careful with that jab”. He added that at cruiserweight a single clean shot can change a fight.",
+   "Benavidez said Cieslak wasn't his first choice, but he was the one who accepted the fight. He said it deserves “big respect for him”, and that he won't get overconfident. He says he has worked on speed, defense, distance and head movement.",
+   "Why it matters: Benavidez is chasing a three-belt unification on December 5. By his own account, he is preparing for a dangerous opponent rather than a mismatch, and he is still calling for a stoppage."
+  ],
+  "id": "benavidez-expects-to-hurt-cieslak-between-rounds-two-and-fiv-mb-nxv",
+  "src": "Punch Lane",
+  "url": "https://www.youtube.com/watch?v=mB-nXVaojxg&t=662s",
+  "clip": "https://www.youtube.com/watch?v=mB-nXVaojxg",
+  "vid": "mB-nXVaojxg",
+  "published": "2026-12-05T00:43:09.745452Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hungry",
+  "h": "Venado Lopez Rules Out 126, Eyes Navarrete And Foster Next",
+  "sum": "Lopez says he's done making 126, is open to 135, and wants the champions at 130. He also sketched a game plan for Angel Garcia.",
+  "tags": [
+   "Venado Lopez",
+   "Angel Garcia",
+   "Emmanuel Navarrete",
+   "O'Shaquie Foster"
+  ],
+  "q": "I want to fight the best. I want to see what level of boxing I'm at.",
+  "who": "Luis \"Venado\" Lopez",
+  "ctx": "ProBox TV interview with Chris Algieri and Robert Garcia, with Garcia relaying some answers",
+  "ev": "LOPEZ VS A. GARCIA",
+  "body": [
+   "Luis \"Venado\" Lopez says he feels much better at 130 and is chasing the big fights after bouncing back from his last loss. He said everybody crucifies you after a defeat, but he learned from his mistakes and now feels focused and ready.",
+   "Ahead of Saturday's fight with Angel Garcia, Lopez called his opponent a tough man who keeps coming forward. If Garcia can take his punch, Lopez said he will adjust by using his legs more and working angles. He also said he'll bring the show to his first fight in Florida: “I'm going to go put up a show”.",
+   "Lopez said a fight with Emmanuel Navarrete interests him, calling it two crazy fighters swinging at each other. He also named champions like Foster as targets, saying he wants to test himself against the best and would consider retiring if he isn't ready for them. On weight, relayed by Robert Garcia, he ruled out a return to 126 but said 135 is a real possibility: “126 never again”.",
+   "Why it matters: Lopez is lining up Navarrete and the 130-pound champions while saying a move to 135 is possible, so a win over Garcia could shape his next move."
+  ],
+  "id": "venado-lopez-rules-out-126-eyes-navarrete-and-foster-next-zet9nt",
+  "src": "Pro Box TV",
+  "url": "https://www.youtube.com/watch?v=ZET9Ntt03Pk&t=430s",
+  "clip": "https://www.youtube.com/watch?v=ZET9Ntt03Pk",
+  "vid": "ZET9Ntt03Pk",
+  "published": "2026-12-04T20:44:41.526812Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Tiger Johnson Calls Haney A Hypocrite Over Snitch Jabs",
+  "sum": "Johnson says Haney's snitch tweets don't add up given the Ryan Garcia lawsuit, and says he's ready for a Haney contract or a Norman fight.",
+  "tags": [
+   "Tiger Johnson",
+   "Devin Haney",
+   "Brian Norman",
+   "Julio Luna"
+  ],
+  "q": "he sued Ryan Garcia for something that happened to him inside the ring. So I mean if you ask me like he a hypocrite.",
+  "who": "Tiger Johnson",
+  "ctx": "Interview with The Ring's Louis Hart ahead of his Dec 19 fight",
+  "ev": "JOHNSON VS LUNA",
+  "body": [
+   "Tiger Johnson was asked about Devin Haney's tweets calling him a snitch over the case between them. He said he didn't care. In his view, snitching doesn't apply between professional fighters, and he says his team acted over something that happened outside the ring, where he says he got jumped.",
+   "He then turned it on Haney, pointing to the lawsuit against Ryan Garcia over something that happened inside the ring. Pressed on whether he found that hypocritical, Johnson doubled down: “a blind man can see that.”",
+   "Johnson says he has wanted to fight Haney in the ring and that fans should be asking Haney whether he wants it. He also named Brian Norman, Camacho and Rohan Polanco as targets, and said of Norman that “maybe we will get a chance to see each other next year.” First he has to get past Julio Luna on the Haney vs Paro undercard on Dec 19.",
+   "Why it matters: Johnson is on Haney's own card and has put the feud and a contract offer on record, while pushing for a Norman fight in 2027. He is playing down any fight-week trouble and says he is focused on Luna."
+  ],
+  "id": "tiger-johnson-calls-haney-a-hypocrite-over-snitch-jabs-heryrc",
+  "src": "The Ring Magazine",
+  "url": "https://www.youtube.com/watch?v=HerYrCRsH_4&t=479s",
+  "clip": "https://www.youtube.com/watch?v=HerYrCRsH_4",
+  "vid": "HerYrCRsH_4",
+  "published": "2026-12-04T17:42:48.127471Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Catterall Camp Expects Lopez To Vacate As Purse Bids Stall",
+  "sum": "Sam Jones says the purse bids are off for now, he expects the belt to go vacant, and Catterall won't fight this year.",
+  "tags": [
+   "Catterall",
+   "Lopez",
+   "Conor Walker",
+   "Sam Jones"
+  ],
+  "q": "all I know is Lopez does not want to fight Jack.",
+  "who": "Sam Jones, manager",
+  "ctx": "Interview with iFL TV in Wolverhampton, ahead of Walker vs Rocha",
+  "ev": "CATTERALL MANDATORY",
+  "body": [
+   "Sam Jones says the purse bids for Jack Catterall's mandatory shot have been cancelled or delayed. He says there is no point holding one while a special appeal permit is being looked at. He expects that appeal to be declined, which would leave Lopez to either fight Catterall or vacate the belt.",
+   "Jones says Catterall has been out of the ring since May, after a big win over Giyasov. He argues there was already a resolution that the winner of Lopez's title fight must face Catterall. He says Lopez wants a bigger fight instead. He says he understands why, but his side isn't moving. In his words, “we're not budging.”",
+   "He says he has moved past being angry and has accepted that “Jack's prepared to take this to the wire.” Jones also says Catterall won't fight in 2026 and hopes for a resolution early next year. He says Matchroom was ready to back a purse bid.",
+   "Why it matters: If Lopez vacates, Catterall would be elevated to champion. If Conor Walker beats Alexis Rocha on Saturday, the host's suggested all-British fight against Catterall, whom Jones also manages, becomes a real possibility. Jones says he would let it happen."
+  ],
+  "id": "catterall-camp-expects-lopez-to-vacate-as-purse-bids-stall-akpivl",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=AKpiVlvpmGs&t=452s",
+  "clip": "https://www.youtube.com/watch?v=AKpiVlvpmGs",
+  "vid": "AKpiVlvpmGs",
+  "published": "2026-12-04T16:41:49.211834Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hungry",
+  "h": "Ortiz Says Waiting On Ennis Pushed Him Up To 160",
+  "sum": "Vergil Ortiz Jr. says Ennis's schedule left him with two fights of waiting at 154, so he is moving to 160 to chase belts instead.",
+  "tags": [
+   "Vergil Ortiz Jr.",
+   "Jaron Ennis",
+   "Brian Mendoza"
+  ],
+  "q": "the best decision was just to get busy at 160, move up, get some belts, and I can welcome them, you know, to the division.",
+  "who": "Vergil Ortiz Jr.",
+  "ctx": "Interview shown on The Ring's Inside The Ring, after the press conference ahead of his fight with Brian Mendoza",
+  "ev": "ORTIZ VS MENDOZA",
+  "body": [
+   "Vergil Ortiz Jr. says a fight with Jaron Ennis isn't next because Ennis's calendar is already full. He says Ennis is going to fight Josh Kelly, who has a belt. Ortiz also says Ennis has already agreed to fight Fundora, and that he expects Ennis to beat Kelly.",
+   "Ortiz says that leaves him with two fights of “just sitting around, waiting around.” He asks who else at 154 he would even fight, and answers that there is really no one. Moving to 160 was his way of getting busy.",
+   "He also pushed back on the idea that the Ennis fight is dead because of him. Ortiz says he has given the green light to make fights, and when they don't happen, it's not his fault. He says he doesn't know what goes on on the other side. He says respect from fighters in the ring means more to him than talk on social media.",
+   "Why it matters: Ortiz is saying he won't put his career on hold for Ennis, and the 160-pound division is where he plans to chase belts. The Ennis fight is not off the table, but it is not next."
+  ],
+  "id": "ortiz-says-waiting-on-ennis-pushed-him-up-to-160-r11s2r",
+  "src": "The Ring Magazine",
+  "url": "https://www.youtube.com/watch?v=R11s2rDya64&t=93s",
+  "clip": "https://www.youtube.com/watch?v=R11s2rDya64",
+  "vid": "R11s2rDya64",
+  "published": "2026-12-04T16:41:49.211834Z"
+ },
+ {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Calm before the storm",
+  "h": "Adesanya Says New Camp Has Him Free, Happy And Confident",
+  "sum": "Adesanya says a new training camp built around him has him happier and more confident heading into UFC Saudi Arabia.",
+  "tags": [
+   "Israel Adesanya",
+   "UFC Saudi Arabia"
+  ],
+  "q": "I am a lot more at peace, sure of myself, free. The shackles are off. I just feel like me again.",
+  "who": "Israel Adesanya",
+  "ctx": "Interview shared by MMA Fighting ahead of UFC Saudi Arabia",
+  "ev": "ADESANYA, UFC SAUDI ARABIA",
+  "body": [
+   "Israel Adesanya says he is in a much better place for UFC Saudi Arabia. He thanked the interviewer for noticing and said he feels more at peace and more like himself again.",
+   "He said he reached a point in his career where his old training environment stopped working for him, though he didn't go into detail. He has since built a camp around himself, and said “I've never missed a single day of training this camp.” He says he shows up because he wants to be there, to learn and to work.",
+   "Adesanya said the new setup leaves nowhere to hide, because everyone in the gym is there for him, and that this is what he needed now. He said he can't know whether it would have worked in his mid-twenties, but he knows it is working today. He wants to go into a fight confident, relaxed and with less tension, and he finished with a fast-food analogy about going back to small, organic operations.",
+   "Why it matters: Adesanya is heading into UFC Saudi Arabia after a big change in how he prepares, and he says it has him calm and confident. Fans will be watching to see whether that carries into the cage."
+  ],
+  "id": "adesanya-says-new-camp-has-him-free-happy-and-confident-xy_gg7",
+  "src": "MMA Fighting",
+  "url": "https://www.youtube.com/watch?v=XY_gG7mJjXs&t=8s",
+  "clip": "https://www.youtube.com/watch?v=XY_gG7mJjXs",
+  "vid": "XY_gG7mJjXs",
+  "published": "2026-12-04T16:41:49.211834Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Shalom Slams Dana White's Sky Boxing, Says It Won't Last",
+  "sum": "Ben Shalom says Dana White's Zuffa Boxing on Sky doesn't understand British boxing and only exists because of its backing. He also says he doesn't think it will last.",
+  "tags": [
+   "Ben Shalom",
+   "Dana White",
+   "Zuffa Boxing"
+  ],
+  "q": "They're not promoters. They don't care about British boxing. They don't even understand it. They can hardly pronounce the fighters.",
+  "who": "Ben Shalom",
+  "ctx": "Interview with Seconds Out",
+  "ev": "SHALOM VS ZUFFA BOXING",
+  "body": [
+   "Ben Shalom was asked how the Zuffa Boxing shows on Sky Sports compare with what he put on in his own first year there. He said it was hard for him to comment, then went on to do exactly that. In his view the operation only exists because it is being bankrolled, and when the bankroll stops, so does the project.",
+   "He said he doesn't think it will last, and called the product itself obviously awful because it doesn't understand British boxing. He also admitted he is not a neutral voice, saying he has a big legal case going on with Sky. At one point he said “The product itself is disastrous.”",
+   "Pressed on Dana White personally, Shalom said he doesn't think White has the capability to do anything in boxing without Saudi backing. He said White shouldn't be near British boxing at all. He later added it isn't personal, and that his issue is how the whole thing was set up and what he called an abuse of power. On the promoter question he said, “They're not a real promoter, are they?”",
+   "Why it matters: One of British boxing's biggest promoters is publicly questioning whether the Sky and Zuffa partnership can survive, which makes the rivalry between the two camps hard to ignore."
+  ],
+  "id": "shalom-slams-dana-white-s-sky-boxing-says-it-won-t-last-xfcsth",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=XFCsTHQ0dYM&t=434s",
+  "clip": "https://www.youtube.com/watch?v=XFCsTHQ0dYM",
+  "vid": "XFCsTHQ0dYM",
+  "published": "2026-12-04T13:14:17.374309Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hungry",
+  "h": "Hennessy Calls Wonyou Fight Her Breakout, Wants Title Clarity",
+  "sum": "Fran Hennessy says her Dec 4 fight will show how good she is, and she wants the belt situation settled before the bell. Both fighters also picked a Fury-Joshua winner.",
+  "tags": [
+   "Fran Hennessy",
+   "Johanna Wonyou",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "this isn't false confidence. This is knowing what I can do and I do feel like this fight's going to bring that out in me.",
+  "who": "Fran Hennessy",
+  "ctx": "Fight week interview with Boxing King Media",
+  "ev": "HENNESSY VS WONYOU",
+  "body": [
+   "Fran Hennessy says her Dec 4 fight with Johanna Wonyou is her breakout moment. She said a lot of people didn't expect her to take it, and that she said yes the moment it was offered. She called it a fight that will show everyone how good she is.",
+   "The interviewer raised rumours that a fighter is moving up and that a decision on the belt is still awaited. Hennessy said her focus is on Wonyou, but she wants the situation sorted before the fight so both women get their moment on the night. “I hope that they do right by us if they are vacating,” she said.",
+   "Wonyou was just as bullish, saying it's not if she wins but when. She said she sees the fight as all about her. Asked whether it ends early, she would only say, \"you're going to watch it on the fourth.\" She also picked Fury on points in Fury vs Joshua, saying “this fight is a bit late.” Hennessy wants Joshua to win. She thinks it could go the distance, and that any knockout would come late.",
+   "Why it matters: Both women are treating this as a career-defining night, and the belt situation could decide what is on the line. Hennessy is asking for that to be settled before the fight, not after."
+  ],
+  "id": "hennessy-calls-wonyou-fight-her-breakout-wants-title-clarity-w4akv-",
+  "src": "Boxing King Media",
+  "url": "https://www.youtube.com/watch?v=w4aKV-uEjRg&t=316s",
+  "clip": "https://www.youtube.com/watch?v=w4aKV-uEjRg",
+  "vid": "w4aKV-uEjRg",
+  "published": "2026-12-04T10:53:15.658057Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Haney And Paro Clash Over Sparring Footage And Injury Claims",
+  "sum": "Haney and Paro argue over what happened in their sparring session, why no full footage was released, and what the injury was, with the Dec 19 fight in view.",
+  "tags": [
+   "Haney",
+   "Paro"
+  ],
+  "q": "Why didn't you release the so-called shot that hurt me?",
+  "who": "Haney and Paro",
+  "ctx": "Heated exchange in a DAZN Boxing video",
+  "ev": "HANEY VS PARO",
+  "body": [
+   "The sparring session between Haney and Paro is now a full-blown argument. In the exchange, the two press each other on what the injury was, and an eye injury comes up. One of them accuses the other of dodging the question.",
+   "The footage is the sticking point. One voice says only 30 seconds was released even though the whole session was filmed, and asks why the shot that supposedly hurt him was never shown. He calls the claim a load of nonsense.",
+   "The exchange ends with both men promising to turn up on Dec 19. One says, “No excuses.” The other shrugs off the threats with “You're dreaming.”",
+   "Why it matters: The sparring dispute adds some edge to a fight DAZN is selling live on Dec 19. Fans will want to see who was telling the truth about that session."
+  ],
+  "id": "haney-and-paro-clash-over-sparring-footage-and-injury-claims-6q__ja",
+  "src": "DAZN Boxing",
+  "url": "https://www.youtube.com/watch?v=6q__JaWposA&t=29s",
+  "clip": "https://www.youtube.com/watch?v=6q__JaWposA",
+  "vid": "6q__JaWposA",
+  "published": "2026-12-04T04:46:04.825134Z"
+ },
+ {
   "fid": "2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
   "c": "boxing",
   "mood": "Defiant",
