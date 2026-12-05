@@ -1,5 +1,33 @@
 [
  {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Benavidez Jr Says Speed And Volume Will Beat Cieslak's Size",
+  "sum": "Benavidez Jr respects Cieslak as a strong, durable champion but says his brother's speed and nonstop punching will matter more than size.",
+  "tags": [
+   "David Benavidez",
+   "Michał Cieślak",
+   "Benavidez Jr"
+  ],
+  "q": "it don't matter if the guy's bigger than me. It's that speed, you know. Speed takes over.",
+  "who": "Benavidez Jr",
+  "ctx": "Interview with Fight Hub TV",
+  "ev": "BENAVIDEZ VS CIESLAK",
+  "body": [
+   "Asked about fans noticing that Cieslak is bigger than they expected, Benavidez Jr agreed the size is real. He called Cieslak a big, strong and durable fighter and said nobody gets a world title without being good.",
+   "He still doesn't see size deciding the fight. In his view, speed is what takes over, whatever the weight or height of the man across the ring.",
+   "Asked how his brother handles bigger opponents, he said he just goes out and kills everyone in front of him, and that the key is volume. When a fighter throws that many punches, he said, “you can't see those punches coming.” He added that opponents simply can't keep up.",
+   "Why it matters: Cieslak's size has been the talking point going into this fight. The Benavidez camp is saying plainly that it expects speed and punch output to beat that size."
+  ],
+  "id": "benavidez-jr-says-speed-and-volume-will-beat-cieslak-s-size-jxpnff",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=JXpNffAq1Vg&t=15s",
+  "clip": "https://www.youtube.com/watch?v=JXpNffAq1Vg",
+  "vid": "JXpNffAq1Vg",
+  "published": "2026-12-05T16:29:49.143082Z"
+ },
+ {
   "fid": "2026-12-05-ufc-fight-night-adesanya-vs-m",
   "c": "ufc",
   "mood": "Bad blood",
