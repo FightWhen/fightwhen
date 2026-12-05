@@ -1252,5 +1252,31 @@
   "values": {},
   "conflicts": [],
   "sources": []
+ },
+ "roman-kopylov": {
+  "v": 2,
+  "checked": "2026-12-05",
+  "values": {
+   "height_in": 72.0,
+   "reach_in": 75.0,
+   "stance": "Southpaw",
+   "country": "RUS",
+   "record": "16-5"
+  },
+  "conflicts": [
+   "dob: 1992-05-04 (Wikidata), 1991-05-04 (Wikipedia: Roman Kopylov)"
+  ],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Roman Kopylov",
+   "https://www.ufc.com/athlete/roman-kopylov"
+  ]
+ },
+ "kopylov": {
+  "v": 2,
+  "checked": "2026-12-05",
+  "values": {},
+  "conflicts": [],
+  "sources": []
  }
 }
