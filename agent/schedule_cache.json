@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-05T09:15:31.323111+00:00",
+ "_last_full_run": "2026-12-05T10:16:57.697382+00:00",
  "wiki-ufc": {
   "fp": "2fa47addd90d5edc",
   "events": [
@@ -516,7 +516,7 @@
   "checked": "2026-12-05T05:25:49.648809+00:00"
  },
  "matchroom": {
-  "fp": "dbd8bb376ee96ede",
+  "fp": "4d1f94f2d6faacbd",
   "events": [
    {
     "name": "Walker VS Rocha",
@@ -645,7 +645,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-05T09:15:31.323111+00:00"
+  "checked": "2026-12-05T10:16:57.697382+00:00"
  },
  "pbc": {
   "fp": "bccb8620d384c950",
@@ -1177,28 +1177,9 @@
   "checked": "2026-12-03T18:20:08.533664+00:00"
  },
  "boxxer": {
-  "fp": "51ac8d9f22731993",
-  "events": [
-   {
-    "name": "AZIM VS Valenzuela",
-    "date": "2026-12-04",
-    "start_utc": null,
-    "venue": "Copper Box Arena, London",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Adam Azim",
-      "b": "Gabriel Gollaz Valenzuela",
-      "weight": null,
-      "title": false
-     }
-    ],
-    "c": "boxing"
-   }
-  ],
-  "checked": "2026-12-04T11:21:23.634345+00:00"
+  "fp": "54957d26944a9ae5",
+  "events": [],
+  "checked": "2026-12-05T10:16:57.697382+00:00"
  },
  "card:UFC Fight Night 295": {
   "fp": "94b2d63d8a4dbf34",
