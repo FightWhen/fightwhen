@@ -1,5 +1,89 @@
 [
  {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Jose Benavidez Says Usyk Is Older And David Is In His Prime",
+  "sum": "Jose Benavidez Jr. doesn't see Usyk as a real test for his brother David. He also explains why he paused his own career and says he's coming back.",
+  "tags": [
+   "Jose Benavidez Jr.",
+   "David Benavidez",
+   "Usyk"
+  ],
+  "q": "He's fought a lot of good fights and I feel like David is just in his prime right now.",
+  "who": "Jose Benavidez Jr.",
+  "ctx": "Interview with Fight Hub TV in Phoenix ahead of David Benavidez's homecoming fight",
+  "ev": "BENAVIDEZ VS CIESLAK",
+  "body": [
+   "Asked about the big names linked to his brother, Jose Benavidez Jr. said he doesn't see any of them as a real challenge for David. That includes Usyk. Jose called Usyk \"badass\" but said he's older and has been in a lot of good fights, while David is peaking. He said he would say so if he saw a threat, and that he doesn't.",
+   "Jose also explained why he stepped back from boxing. He was training for his own fight when their dad kept asking him to join David's camp in Miami. Jose lives in Seattle and found it hard to leave his family, but he went because the team is better together. He said, “I'll do anything for my brother.”",
+   "He insists he isn't retired and says he feels more mature and focused. His plan is to win world titles again, and he named the winner of the Lara fight at 160 as the man he's watching. He said, “I'm coming for whoever they put in front of me”.",
+   "Why it matters: Jose says David is peaking and no one in the big-name heavyweight and cruiserweight talk scares him. It's also a clear sign Jose wants back in the ring at 160."
+  ],
+  "id": "jose-benavidez-says-usyk-is-older-and-david-is-in-his-prime-4vn_do",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=4Vn_Do40Zkk&t=543s",
+  "clip": "https://www.youtube.com/watch?v=4Vn_Do40Zkk",
+  "vid": "4Vn_Do40Zkk",
+  "published": "2026-12-05T20:11:30.502128Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Sanchez Calls Usyk Move Down To Face Benavidez Foolish",
+  "sum": "Trainer Abel Sanchez says Usyk has nothing to gain from dropping back to cruiserweight for Benavidez, and that David is the one who benefits.",
+  "tags": [
+   "Abel Sanchez",
+   "Oleksandr Usyk",
+   "David Benavidez"
+  ],
+  "q": "I don't think he gains anything by going back down to cruiserweight.",
+  "who": "Abel Sanchez, trainer",
+  "ctx": "Interview with Seconds Out at the IBA Global Forum in Istanbul",
+  "ev": "USYK VS BENAVIDEZ",
+  "body": [
+   "Abel Sanchez doesn't like the idea of Oleksandr Usyk going back to cruiserweight to face David Benavidez. The interviewer said Usyk wants to make that move at some point and asked what he made of it. Sanchez answered with one word: “Foolish.”",
+   "He argued that Usyk has little to gain from the move. In his view the one who benefits is Benavidez, who would gain a lot from beating Usyk or looking great against a great fighter.",
+   "Sanchez said Usyk wouldn't get much out of a win by comparison, because the upside is far bigger for David.",
+   "Why it matters: A respected trainer is telling Usyk the risk outweighs the reward, which adds fuel to the debate over whether this cruiserweight fight should happen at all."
+  ],
+  "id": "sanchez-calls-usyk-move-down-to-face-benavidez-foolish-mkt7bd",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=Mkt7BDSsQlU&t=502s",
+  "clip": "https://www.youtube.com/watch?v=Mkt7BDSsQlU",
+  "vid": "Mkt7BDSsQlU",
+  "published": "2026-12-05T20:11:30.502128Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Hearn Predicts Joshua Knocks Out Fury After Camp Visit",
+  "sum": "After a few days in Joshua's camp, Eddie Hearn says he's relaxed and fully invested, and he's certain Joshua wins by knockout next week.",
+  "tags": [
+   "Eddie Hearn",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "He deserves it more than anyone, and I know he is winning this fight by knockout.",
+  "who": "Eddie Hearn",
+  "ctx": "Arriving in Wolverhampton for Walker vs Rocha, speaking to Matchroom Boxing",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Eddie Hearn spent a few days in Anthony Joshua's training camp and came away glowing. He called it an amazing, spiritual camp with an amazing team around Joshua, and said the mood is relaxed and excited.",
+   "Hearn says Joshua has put heart and soul into the preparation. He believes the fighter has poured everything he has achieved, and everything he desires, into this fight. His verdict: “He's rolled back the years.”",
+   "Hearn called it the biggest fight of Joshua's career, with the world championship and pride on the line. He said all the fights he has ever been involved in added together don't match how badly he wants to see Joshua win on Friday night in Wales. He then made his call: a knockout.",
+   "Why it matters: Hearn promotes Joshua and has watched camp up close, so this is a confident read from inside the building. It sets a clear marker for the finish he expects in a fight he describes as “the biggest fight in the history of British boxing”."
+  ],
+  "id": "hearn-predicts-joshua-knocks-out-fury-after-camp-visit-jcthhn",
+  "src": "Matchroom Boxing",
+  "url": "https://www.youtube.com/watch?v=JCthhNrPZKw&t=45s",
+  "clip": "https://www.youtube.com/watch?v=JCthhNrPZKw",
+  "vid": "JCthhNrPZKw",
+  "published": "2026-12-05T20:11:30.502128Z"
+ },
+ {
   "fid": "2026-12-12-dmitry-bivol-vs-callum-smith",
   "c": "boxing",
   "mood": "Bold prediction",
