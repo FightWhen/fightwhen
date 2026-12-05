@@ -1,5 +1,89 @@
 [
  {
+  "fid": "2026-12-05-ufc-fight-night-adesanya-vs-m",
+  "c": "ufc",
+  "mood": "Bad blood",
+  "h": "Cormier Says Bareman Had No Right to Tell Adesanya to Retire",
+  "sum": "Daniel Cormier backs Israel Adesanya's decision to keep fighting and criticizes his former coach, Eugene Bareman, over a suggested retirement.",
+  "tags": [
+   "Daniel Cormier",
+   "Israel Adesanya",
+   "Eugene Bareman",
+   "Roman Kopylov",
+   "Joe Pyfer",
+   "City Kickboxing"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "MMA Fighting reports that Daniel Cormier supports Israel Adesanya continuing his career and disapproves of his now-former coach, Eugene Bareman, for urging him to retire.",
+   "Adesanya said he left City Kickboxing after Bareman suggested retirement following his loss to Joe Pyfer at UFC Seattle in March. He has formed his own team with coaches he worked with at CKB and faces Roman Kopylov in the UFC Saudi Arabia main event on Saturday, looking to end a four-fight losing streak.",
+   "In a YouTube video, Cormier sided fully with Adesanya and questioned Bareman's judgement, saying a coach should not decide when an athlete's time has come and calling the split a lesson for coaches in how they handle fighters."
+  ],
+  "id": "brief-cormier-says-bareman-had-no-right-to-tell-adesanya-to-retire-2c025f",
+  "src": "MMA Fighting",
+  "url": "https://www.mmafighting.com/ufc/524507/daniel-cormier-thinks-coach-had-no-right-to-tell-israel-adesanya-to-retire-youve-got-to-ride-with-him-until-the-wheels-fall-off",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-05T15:46:21Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Unfinished business",
+  "h": "Benavidez Says Bivol Fight Is Unfinished, Floats Meeting At 190",
+  "sum": "Benavidez says he heard Bivol wants to move up and thinks the two have business to settle, pointing to their sparring sessions.",
+  "tags": [
+   "Benavidez",
+   "Bivol"
+  ],
+  "q": "I think me and Bivol have a lot of unfinished business.",
+  "who": "David Benavidez",
+  "ctx": "Interview posted by Fight Hub TV",
+  "ev": "BENAVIDEZ VS BIVOL",
+  "body": [
+   "David Benavidez says he has heard Dmitry Bivol wants to move up in weight. He said he saw an interview Bivol gave \"the other day\" and is open to the idea.",
+   "Benavidez suggested a middle ground. “Maybe we can meet at 190,” he said. He pointed to their history together and said they had some great sparring sessions that he would like to give to the world.",
+   "He did not make it a demand. If the fight doesn't happen, he said, “I got my own path here.” He still called it a great fight, and said he needs to clear up his schedule before thinking about it later.",
+   "Why it matters: Benavidez is putting a Bivol fight on the table, and Bivol is already lined up against Callum Smith on December 12. Any talk of a meeting at 190 would depend on what Bivol does next."
+  ],
+  "id": "benavidez-says-bivol-fight-is-unfinished-floats-meeting-at-1-zwufso",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=ZWufsodVNQc&t=3s",
+  "clip": "https://www.youtube.com/watch?v=ZWufsodVNQc",
+  "vid": "ZWufsodVNQc",
+  "published": "2026-12-05T15:40:16.428285Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Hassan Azim Explains First Round Knockout Of Unbeaten Foe",
+  "sum": "Azim says a tough opponent soaked up his body work until one right hand to the chin ended it. He also explains the Doctor Doom ring walk.",
+  "tags": [
+   "Hassan Azim",
+   "Adam Azim"
+  ],
+  "q": "And then I just see the arm move up and I had to swing and hit the right hand on chin. And then, and then he dropped.",
+  "who": "Hassan Azim",
+  "ctx": "Post-fight interview with Boxing King Media",
+  "ev": "HASSAN AZIM KO WIN",
+  "body": [
+   "Hassan Azim stopped an unbeaten opponent in round one of an eight-round fight. Speaking to Boxing King Media straight after, he said the other fighter was strong and came forward “like a pitbull coming at me.”",
+   "Azim planned to get inside and work, but said his shots were being soaked up and he couldn't find a gap. He waited for the opponent to open up, then threw the right hand that dropped him. He said the shot was so clean that the opponent probably never saw it.",
+   "He also revealed the personal cost of camp. Azim said “I had a baby three weeks ago” and saw the child only about four times in that stretch, which he called difficult. His ring walk was a Doctor Doom outfit, built around the character and a movie coming out in two weeks. Four people dressed as servants walked behind him.",
+   "Why it matters: Azim said “2027 big year for me” without naming any targets, and said he and his brother Adam could return after Ramadan, so more Azim fights are on the way."
+  ],
+  "id": "hassan-azim-explains-first-round-knockout-of-unbeaten-foe-qodcrx",
+  "src": "Boxing King Media",
+  "url": "https://www.youtube.com/watch?v=QODCRXY2a2w&t=60s",
+  "clip": "https://www.youtube.com/watch?v=QODCRXY2a2w",
+  "vid": "QODCRXY2a2w",
+  "published": "2026-12-05T15:40:16.428285Z"
+ },
+ {
   "fid": "fj",
   "c": "boxing",
   "mood": "Bold prediction",
