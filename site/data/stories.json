@@ -2,6 +2,33 @@
  {
   "fid": "2026-12-05-walker-rocha",
   "c": "boxing",
+  "mood": "Hungry",
+  "h": "Walker Fights On After Mum's Death, Eddie Promises Title Shot",
+  "sum": "Walker beat Alexis Rocha days after his mum died. Eddie then promised a world title fight in Wolverhampton next summer.",
+  "tags": [
+   "Conor Walker",
+   "Alexis Rocha"
+  ],
+  "q": "I want to be world champion. Eddie wants me to be world champion.",
+  "who": "Conor Walker",
+  "ctx": "Post-fight in-ring interview with DAZN Boxing",
+  "ev": "WALKER VS ROCHA",
+  "body": [
+   "Conor Walker said a lot went on in camp and that he nearly wasn't fighting two weeks before the bout. He said he used it as strength, and that his night was not going to be taken from him.",
+   "Eddie then told the crowd that a week ago Walker's mum had passed away. Eddie said Walker told Sam Jones there was no way he wasn't fighting, and that he was doing it for her. Eddie admitted he had doubted the fight and said Walker \"absolutely destroyed Alexis Rocha\" in the world title eliminator.",
+   "Eddie said he would do everything he could to make a world title fight happen next summer. He promised a Wolverhampton night built around it: “Wolverhampton will be full for boxing and full for Conor Walker fighting for the world championship.” Walker called it a dream.",
+   "Why it matters: Walker is now pitched as number one in line, and the plan is a hometown world title fight next summer. Nothing is signed, and Walker himself admitted politics can get in the way."
+  ],
+  "id": "walker-fights-on-after-mum-s-death-eddie-promises-title-shot-xng7mu",
+  "src": "DAZN Boxing",
+  "url": "https://www.youtube.com/watch?v=XNg7MUv7xJU&t=123s",
+  "clip": "https://www.youtube.com/watch?v=XNg7MUv7xJU",
+  "vid": "XNg7MUv7xJU",
+  "published": "2026-12-05T22:44:22.195926Z"
+ },
+ {
+  "fid": "2026-12-05-walker-rocha",
+  "c": "boxing",
   "mood": "Result",
   "h": "Walker Stops Rocha In Round Two In WBA Eliminator",
   "sum": "Walker knocked out Rocha 48 seconds into round two in Wolverhampton and was promised a world title fight next summer.",
