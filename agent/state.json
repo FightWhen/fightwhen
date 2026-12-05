@@ -1577,9 +1577,68 @@
   "RpG9FpiKfe0",
   "4GD1oJgJTJ4",
   "URTU8MTyq4U",
-  "PI7Blpmg2_s"
+  "PI7Blpmg2_s",
+  "Tp0oxBumGQo",
+  "2koLqoqxOIQ"
  ],
  "pending": [
+  {
+   "fid": "fj",
+   "c": "boxing",
+   "mood": "Defiant",
+   "h": "Peter Fury Rips Weak Undercard For Fury vs Joshua",
+   "sum": "Peter Fury says the Fury vs Joshua undercard lacks quality and that organizers don't care. He only rates Wilder vs Coley as decent if Wilder is in shape.",
+   "tags": [
+    "Peter Fury",
+    "Wilder",
+    "Coley"
+   ],
+   "q": "It's not a quality card, is it? Who's on there?",
+   "who": "Peter Fury",
+   "ctx": "Interview with iFL TV",
+   "ev": "FURY VS JOSHUA",
+   "body": [
+    "Asked about criticism that the Fury vs Joshua undercard is weak, Peter Fury didn't argue. He said the card isn't up to the standard of a fight of that magnitude and questioned who is even on it.",
+    "He put it down to business. In his view the headline fight will sell anyway, so the people behind the show have no reason to spend on the supporting bouts. “They don't care about it, trust me.”",
+    "He singled out Wilder vs Coley as the one fight he knows about. He called it a decent fight, but only “only if Wilder's in shape”, and said Coley is easy to hit.",
+    "Why it matters: Fans already complain about the lack of young British talent on the bill. A voice from the Fury camp's world saying the undercard is an afterthought adds fuel to that debate."
+   ],
+   "id": "peter-fury-rips-weak-undercard-for-fury-vs-joshua-tp0oxb",
+   "src": "iFL TV",
+   "url": "https://www.youtube.com/watch?v=Tp0oxBumGQo&t=41s",
+   "clip": "https://www.youtube.com/watch?v=Tp0oxBumGQo",
+   "vid": "Tp0oxBumGQo",
+   "published": "2026-12-05T12:51:24.116750Z"
+  },
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Defiant",
+   "h": "Shalom Shoots Down Feb 13 Date For Eubank Jr vs Brook",
+   "sum": "Ben Shalom says no date is set for Eubank Jr vs Brook beyond early Q1, and argues fans should want a 50-50 fight between two veterans.",
+   "tags": [
+    "Ben Shalom",
+    "Chris Eubank Jr",
+    "Kell Brook"
+   ],
+   "q": "This isn't a 35 year old against a 19 year old. This is two guys at the end of their career in a 50-50 fight.",
+   "who": "Ben Shalom, promoter",
+   "ctx": "Post-fight interview with The Ring after Azim vs Valenzuela",
+   "ev": "EUBANK JR VS BROOK",
+   "body": [
+    "Asked about the February 13 working date that had been reported for Chris Eubank Jr's next fight, Shalom said he never gave that date. When the reporter pointed to an Everything Boxing tweet, Shalom said, “It's going to be very early in Q1 next year.” He added that no date has been announced.",
+    "The reporter noted that other big shows could land around the same time. Shalom said the big fights have to be planned around each other for the sake of boxing fans, but he said, “I can't confirm the date.”",
+    "The reporter then raised fan frustration over Kell Brook fighting after five years retired. Shalom said Brook had a lot of issues in his life after the Amir Khan fight and wasn't in the right mental place to box. He said Brook is now in a phenomenal place and asked whether Dominic King would let him fight if he weren't dialled in.",
+    "Shalom also said Eubank Jr is at the end of his career too, so this is a fair fight between two veterans. He added that Fury and AJ are way past it and that people are excited for big names with history to get it on.",
+    "Why it matters: Shalom has publicly cooled talk of a February 13 date, so fans should expect the fight in early Q1 with the date still to come. He is also setting out his case for why the matchup is worth making."
+   ],
+   "id": "shalom-shoots-down-feb-13-date-for-eubank-jr-vs-brook-2kolqo",
+   "src": "The Ring Magazine",
+   "url": "https://www.youtube.com/watch?v=2koLqoqxOIQ&t=624s",
+   "clip": "https://www.youtube.com/watch?v=2koLqoqxOIQ",
+   "vid": "2koLqoqxOIQ",
+   "published": "2026-12-05T12:51:24.116750Z"
+  },
   {
    "fid": "2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
    "c": "boxing",
@@ -2035,7 +2094,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-05T11:46:08.736509Z",
+ "last_full_run": "2026-12-05T12:51:24.116750Z",
  "last_search": "2026-12-05T09:46:51.575189Z",
  "live": [
   "adesanya-bets-experience-beats-magomedov-after-four-straight-i7gin6",
