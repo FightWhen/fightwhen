@@ -1473,9 +1473,49 @@
   "5C2bYK3Sa2Y",
   "qP82kBtNT-Y",
   "eCs58ApiAL8",
-  "Qt0jBE3tWPY"
+  "Qt0jBE3tWPY",
+  "o-t9hUtm9-4",
+  "BBjWjkXZaGQ",
+  "nErvxaVtWAY",
+  "eJ2Ok4ZC2HY",
+  "8OAOxC7cfBI",
+  "orzcvt_-yKI",
+  "GljYIvZ4dYg",
+  "0Kq4y_mz5es",
+  "GHEpO67rpyU",
+  "28JKhD84dlg",
+  "HRcarc0EFcs",
+  "WSh13e7trQc"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Respect",
+   "h": "Vargas Downplays Garcia Beef, Calls Fight One Of The Best To Make",
+   "sum": "On the eve of facing Omar Juarez, Emiliano Vargas says there's no beef with Ryan Garcia but still sees that fight as a big one.",
+   "tags": [
+    "Emiliano Vargas",
+    "Ryan Garcia",
+    "Omar Juarez"
+   ],
+   "q": "one of the best fights to make. So it's going to be a show.",
+   "who": "Emiliano Vargas",
+   "ctx": "Pre-fight interview with FightHype in Phoenix",
+   "ev": "VARGAS VS JUAREZ",
+   "body": [
+    "Emiliano Vargas was asked about the back and forth with Ryan Garcia and what he'd say to Garcia if he's tuned in on fight night. He shrugged off the idea of a feud, saying there's “no beef.”",
+    "Vargas said his focus is on winning. He'll keep winning, Garcia will keep doing his own thing, and they'll see what happens down the line. He still called a Garcia fight one of the best ones to make.",
+    "The comments came the day before Vargas faces Omar Juarez on the same Phoenix card as David Benavidez. Vargas also said he knows everybody is watching.",
+    "Why it matters: Vargas is keeping the Garcia door open without turning it into a feud, while making clear Juarez comes first."
+   ],
+   "id": "vargas-downplays-garcia-beef-calls-fight-one-of-the-best-to--28jkhd",
+   "src": "FightHype",
+   "url": "https://www.youtube.com/watch?v=28JKhD84dlg&t=147s",
+   "clip": "https://www.youtube.com/watch?v=28JKhD84dlg",
+   "vid": "28JKhD84dlg",
+   "published": "2026-12-05T04:40:48.657335Z"
+  },
   {
    "fid": "ben",
    "c": "boxing",
@@ -1849,7 +1889,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-05T03:34:41.557987Z",
+ "last_full_run": "2026-12-05T04:40:48.657335Z",
  "last_search": "2026-12-05T00:43:09.745452Z",
  "live": [
   "adesanya-bets-experience-beats-magomedov-after-four-straight-i7gin6",
