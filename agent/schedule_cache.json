@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-06T22:09:41.487903+00:00",
+ "_last_full_run": "2026-12-06T23:06:41.818964+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -214,17 +214,24 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "ufc": {
-  "fp": "2f267f4430cebc0c",
+  "fp": "40c9b5e74d54e151",
   "events": [
    {
     "name": "Oliveira vs Lopes",
     "date": "2026-12-12",
-    "start_utc": "2026-12-13T01:00:00Z",
+    "start_utc": "2026-12-13T02:00:00Z",
     "venue": "T-Mobile Arena, Las Vegas, NV",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Oliveira",
+      "b": "Lopes",
+      "weight": null,
+      "title": true
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -235,29 +242,50 @@
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Rodriguez",
+      "b": "Garcia",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
     "name": "Brady vs Bonfim",
     "date": "2027-01-23",
-    "start_utc": "2027-01-24T02:00:00Z",
+    "start_utc": "2027-01-24T01:00:00Z",
     "venue": "Meta APEX, Las Vegas, NV",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Brady",
+      "b": "Bonfim",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
     "name": "Van vs Kape",
     "date": "2027-01-30",
-    "start_utc": "2027-01-31T01:00:00Z",
+    "start_utc": "2027-01-31T02:00:00Z",
     "venue": "Scotiabank Arena, Toronto ON, Canada",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Van",
+      "b": "Kape",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -268,18 +296,32 @@
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Salkilld",
+      "b": "Saint Denis",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
     "name": "Pyfer vs Nickal",
     "date": "2027-02-13",
-    "start_utc": "2027-02-13T22:00:00Z",
+    "start_utc": "2027-02-14T01:00:00Z",
     "venue": "Rocket Arena, Cleveland, OH",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Pyfer",
+      "b": "Nickal",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -287,14 +329,39 @@
     "date": "2027-02-20",
     "start_utc": "2027-02-20T22:00:00Z",
     "venue": "Kia Center, Orlando, FL",
-    "broadcaster": null,
+    "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "TBD",
+      "b": "TBD",
+      "weight": null,
+      "title": false
+     }
+    ],
+    "c": "ufc"
+   },
+   {
+    "name": "TBD vs TBD",
+    "date": "2027-02-27",
+    "start_utc": "2027-02-28T01:00:00Z",
+    "venue": "Meta APEX, Las Vegas, NV",
+    "broadcaster": "Paramount+",
+    "price": null,
+    "status": "scheduled",
+    "bouts": [
+     {
+      "a": "TBD",
+      "b": "TBD",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-06T06:16:20.506906+00:00"
+  "checked": "2026-12-06T23:06:41.818964+00:00"
  },
  "pfl": {
   "fp": "3f8e471857cc37ad",
