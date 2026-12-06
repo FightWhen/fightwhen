@@ -1,5 +1,88 @@
 [
  {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Benavidez Stops Cieslak In Round 3, Targets Opetaia For May",
+  "sum": "Benavidez dropped Cieslak twice in round three for the stoppage, then called out Jai Opetaia from the ring and pointed to a May fight.",
+  "tags": [
+   "Benavidez",
+   "Cieslak",
+   "Opetaia"
+  ],
+  "q": "I thought you were going to be here. Where are you? I know you're watching. We're coming after you this May.",
+  "who": "David Benavidez, as relayed by FightHype's Luke Backman",
+  "ctx": "Post-fight in-ring interview, relayed in a FightHype instant reaction",
+  "ev": "BENAVIDEZ VS CIESLAK",
+  "body": [
+   "David Benavidez stopped Michal Cieslak in round three. The FightHype crew said he dropped Cieslak twice before the referee stepped in to end it.",
+   "The commentators said the finish was set up at the end of round two. Benavidez got Cieslak on the ropes and landed a two-to-three punch combination, and they said he looked at Cieslak as if to say he had him. They also said round one was Benavidez taking time to download data. They called him “too quick, too compact, too strong” for Cieslak.",
+   "In the ring afterward, Benavidez sent a message to Opetaia, per FightHype's live relay of his words. The hosts said he hinted at a May date. They listed Opetaia, Usyk and Beterbiev as the names in play, and said Benavidez made clear he wants Opetaia.",
+   "Why it matters: Benavidez has the win and has named his next target, so the cruiserweight title picture now points toward Opetaia in May. Nothing is official yet."
+  ],
+  "id": "benavidez-stops-cieslak-in-round-3-targets-opetaia-for-may-nestij",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=nEStIJd6X3o&t=477s",
+  "clip": "https://www.youtube.com/watch?v=nEStIJd6X3o",
+  "vid": "nEStIJd6X3o",
+  "published": "2026-12-06T21:02:28.244652Z"
+ },
+ {
+  "fid": "ufc335",
+  "c": "ufc",
+  "mood": "Callout",
+  "h": "Lopes Tells Yair Rodriguez To Stop Canceling Fights",
+  "sum": "Days before UFC 335, Lopes answers Yair Rodriguez's call for a fight and says he hasn't heard from the UFC about Oliveira's health.",
+  "tags": [
+   "Diego Lopes",
+   "Yair Rodriguez",
+   "Charles Oliveira"
+  ],
+  "q": "I ask for his name a couple of times for UFC. UFC try book the fight a couple of times, but never happened.",
+  "who": "Diego Lopes",
+  "ctx": "Interview with MMA Junkie's Mike Bohn ahead of UFC 335",
+  "ev": "OLIVEIRA VS LOPES",
+  "body": [
+   "Diego Lopes had a blunt reply when asked about Yair Rodriguez. In an interview with Helwani, Rodriguez said a fight between the two has to happen one day. Lopes said Rodriguez first needs to stop canceling fights and focus on actually fighting.",
+   "Lopes said the solution is simple. Rodriguez can call the UFC and ask for his name: “He can ask for my name.” Lopes says he has asked for Rodriguez several times, that the UFC tried to book it, and that it never came together. He added that it wasn't on his side.",
+   "Asked about Charles Oliveira's cut above the eye, the bandage and talk of dental surgery, Lopes said he doesn't know what happened. The UFC hasn't contacted him with any concerns, so he believes everything is fine. He said, “I hope he healthy.”",
+   "Why it matters: Lopes is trying to turn a BMF title shot against Oliveira into a path up the lightweight ranks. The Rodriguez exchange shows who he wants next, while the health reports are the one thing that could still disrupt the main event."
+  ],
+  "id": "lopes-tells-yair-rodriguez-to-stop-canceling-fights-kxl3kj",
+  "src": "MMA Junkie",
+  "url": "https://www.youtube.com/watch?v=kXl3kjRlOhM&t=576s",
+  "clip": "https://www.youtube.com/watch?v=kXl3kjRlOhM",
+  "vid": "kXl3kjRlOhM",
+  "published": "2026-12-06T21:02:28.244652Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Fury Offers Joshua A Post-Fight Pint, AJ Isn't Sold",
+  "sum": "Fury invites Joshua to share a Guinness after their fight, win, lose or draw. Joshua says he isn't sure he can trust him.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "I hope after this fight we can have a pint of Guinness together.",
+  "who": "Tyson Fury",
+  "ctx": "Face-to-face exchange with Anthony Joshua, shared by Belltobell",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Tyson Fury turned to Anthony Joshua and proposed settling things in the ring first and having a drink afterwards. He said he didn't know whether AJ was a drinker, but hoped they could share a pint of Guinness once the fight was over.",
+   "Fury said the offer stands whatever the result. Win, lose or draw, he wants them to put the aches behind them and have a beer like men.",
+   "Joshua didn't jump at it. His reply was “I don't know if I can trust you.” Fury pushed back, telling him “you can trust me with your life” and saying he has never robbed a man for a pound or taken a liberty on anyone.",
+   "Why it matters: The two heavyweights are due to fight on December 11, and the clip shows a friendly offer from Fury met with some doubt from Joshua."
+  ],
+  "id": "fury-offers-joshua-a-post-fight-pint-aj-isn-t-sold-wk65la",
+  "src": "Belltobell",
+  "url": "https://www.youtube.com/watch?v=Wk65LAntGks&t=7s",
+  "clip": "https://www.youtube.com/watch?v=Wk65LAntGks",
+  "vid": "Wk65LAntGks",
+  "published": "2026-12-06T21:02:28.244652Z"
+ },
+ {
   "fid": "2026-12-05-walker-rocha",
   "c": "boxing",
   "mood": "Result",
