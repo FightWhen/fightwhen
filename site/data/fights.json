@@ -840,26 +840,10 @@
      [
       "Damian Pinas",
       "11-1",
-      "TBA",
+      "Christopher Ewert",
       "",
       "Middleweight",
-      {
-       "cb": "RUS",
-       "tape": {
-        "a": [
-         "24",
-         "6′1″",
-         "79″",
-         ""
-        ],
-        "b": [
-         "",
-         "",
-         "",
-         ""
-        ]
-       }
-      }
+      {}
      ],
      [
       "Kyler Phillips",
@@ -989,6 +973,20 @@
        },
        "cb": "PER"
       }
+     ],
+     [
+      "Chase Hooper",
+      "",
+      "Chris Padilla",
+      "",
+      "Lightweight"
+     ],
+     [
+      "Chris Gutiérrez",
+      "",
+      "Cody Haddon",
+      "",
+      "Bantamweight"
      ]
     ],
     "w": "Paramount+"
@@ -1721,7 +1719,7 @@
   "f": "Ennis vs Kelly",
   "t": "",
   "v": "State Farm Arena, Atlanta, Georgia, USA",
-  "w": "TBA",
+  "w": "Fight Pass",
   "auto": 1,
   "card": [
    {
