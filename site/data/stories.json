@@ -1,5 +1,60 @@
 [
  {
+  "fid": "2026-12-04-aaron-mckenna-jevgenijs-aleksejevs",
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Hearn Calls Zuffa Boxing 14 Promotion Lazy Over Unknown Undercard",
+  "sum": "Eddie Hearn says the Zuffa 14 show was poorly promoted, with no storytelling and an undercard nobody knows. He then adds it's great for his side.",
+  "tags": [
+   "Eddie Hearn",
+   "Dana White"
+  ],
+  "q": "No one's telling us anything because they're just lazy and they don't want to go out and graft the media, tell the story, go out promoting in the city.",
+  "who": "Eddie Hearn",
+  "ctx": "Interview clip from iFL TV, speaking about the Zuffa Boxing 14 show",
+  "ev": "ZUFFA BOXING 14",
+  "body": [
+   "Eddie Hearn has taken aim at the promotion of Zuffa Boxing 14, according to the video title, which also names Dana White. He opened by calling it “It's such lazy promotion.”",
+   "His main complaint is a lack of storytelling and content. He said some of the undercard fights are quite compelling for a hardcore fan, but no one knows who the fighters are or why they are fighting.",
+   "Hearn said the people behind the show don't go out and sell the fights to the media or in the city. In his view they haven't got the time and can't be bothered, saying “They got too much money.” He called the result really, really poor, but great for us.",
+   "Why it matters: Hearn is openly criticising a rival promotion's marketing of a fight card. His comments add to the argument over how big-money boxing shows should be sold to fans."
+  ],
+  "id": "hearn-calls-zuffa-boxing-14-promotion-lazy-over-unknown-unde-m-85ok",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=M-85OkopVtE&t=17s",
+  "clip": "https://www.youtube.com/watch?v=M-85OkopVtE",
+  "vid": "M-85OkopVtE",
+  "published": "2026-12-06T15:18:05.628831Z"
+ },
+ {
+  "fid": "2026-12-05-walker-rocha",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Walker Says He Knew First Jab Had Rocha Beaten",
+  "sum": "Conah Walker says the opening jab told him the Rocha fight was won, and that he has now proved himself. He leaves the next step to fate and Eddie Hearn.",
+  "tags": [
+   "Conah Walker",
+   "Alexis Rocha",
+   "Eddie Hearn"
+  ],
+  "q": "I didn't even know what shot I knocked him out with. I was just enjoying myself, do you know what I mean?",
+  "who": "Conah Walker",
+  "ctx": "Post-fight interview after beating Alexis Rocha",
+  "ev": "WALKER VS ROCHA",
+  "body": [
+   "Conah Walker stopped Alexis Rocha inside two rounds and said he knew early it was his night. He told interviewers the first jab did it, and from there he got into his flow. He called it possibly the best finish of his career.",
+   "He said he couldn't say which punch ended it, even though the interviewer pointed to two uppercuts. Walker also said the crowd played a big part and that he soaked it up.",
+   "Walker also spoke about a difficult week away from the ring. He said he stayed away from interviews beforehand and never considered pulling out of the fight. Now that it's over, he said, “I can mourn now.” Asked about a world title next, he said “I think I've proved myself now,” and added that fate will take its course. He said Hearn is the best at his job. There was also a lighter moment: Hearn was hit in the face by a pint during the celebrations, and Walker said that moment helped make it his number one night.",
+   "Why it matters: Walker is pushing for a bigger fight after a statement win, but he has named no opponent. His next move rests with Hearn."
+  ],
+  "id": "walker-says-he-knew-first-jab-had-rocha-beaten-ew5j_l",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=Ew5J_L11RcY&t=37s",
+  "clip": "https://www.youtube.com/watch?v=Ew5J_L11RcY",
+  "vid": "Ew5J_L11RcY",
+  "published": "2026-12-06T15:18:05.628831Z"
+ },
+ {
   "fid": "2026-12-05-walker-rocha",
   "c": "boxing",
   "mood": "Respect",
