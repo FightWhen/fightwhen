@@ -1,5 +1,88 @@
 [
  {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Garcia Ranks Benavidez Top Two Pound-For-Pound After Cieslak Win",
+  "sum": "Mikey Garcia says Benavidez gets more impressive every fight and belongs at or near the top of the pound-for-pound list after beating Cieslak.",
+  "tags": [
+   "Mikey Garcia",
+   "David Benavidez",
+   "Cieslak"
+  ],
+  "q": "He's been impressing every single time. So I got to put him up there top two or number one depending on on who you're comparing to.",
+  "who": "Mikey Garcia",
+  "ctx": "Post-fight reaction on Fight Hub TV",
+  "ev": "BENAVIDEZ VS CIESLAK",
+  "body": [
+   "Mikey Garcia reacted to David Benavidez's TKO win over Cieslak and was full of praise. Asked what he thinks of Benavidez, Garcia said he gets more impressed every time the fighter steps into the ring.",
+   "Pressed on where Benavidez belongs in the pound-for-pound rankings, Garcia said he is at the top. He pointed out that no one else is skipping weight classes and dominating the way Benavidez is. Garcia added that fighters can move up in weight, but not many impress when they do.",
+   "Garcia stopped short of naming one spot, saying it is top two or number one depending on who Benavidez is compared to. He kept coming back to the same point: “every time he fights it's impressive,” and Benavidez always dominates.",
+   "Why it matters: A respected former champion putting Benavidez at or near the top of the pound-for-pound list adds weight to the case for him as the best fighter in the sport right now."
+  ],
+  "id": "garcia-ranks-benavidez-top-two-pound-for-pound-after-cieslak-wolb0j",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=WoLb0jmhV5Q&t=29s",
+  "clip": "https://www.youtube.com/watch?v=WoLb0jmhV5Q",
+  "vid": "WoLb0jmhV5Q",
+  "published": "2026-12-06T18:13:50.324440Z"
+ },
+ {
+  "fid": "2026-12-05-walker-rocha",
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Jones Reveals Walker Fought Through His Mother's Death",
+  "sum": "Sam Jones says Conor Walker told him his mother had died before the fight and refused to be pulled out. Jones also floated a Jack Catchpole showdown.",
+  "tags": [
+   "Conor Walker",
+   "Sam Jones",
+   "Jack Catchpole"
+  ],
+  "q": "I'm going to tell you something, but you're not pulling me out.",
+  "who": "Sam Jones",
+  "ctx": "Post-fight interview with iFL TV",
+  "ev": "WALKER VS ROCHA",
+  "body": [
+   "Sam Jones, speaking after Conor Walker's second-round win, said Walker had been dealing with the death of his mother going into the fight. According to Jones, Walker called him with the news and made clear he was not to be pulled from the card.",
+   "Jones said Walker had told people in the dressing room he would do his opponent early, and that he delivered. He described the performance as a demolition and said he knew Walker was getting to the opponent after round one. Jones said he told Eddie that nobody was beating Walker that night, even though Eddie was worried about him. Of Walker's resolve, Jones said: “The guy's made of metal.”",
+   "On what comes next, Jones said he will speak to Jamie and Eddie before deciding, adding that “the world is his oyster now.” He pointed to Jack Catchpole, who he said could be elevated to full world champion, and said that if the fight makes sense for everyone, they will do it.",
+   "Why it matters: Walker's win now carries far more weight, and with Jones openly talking up a Catchpole fight, a big domestic showdown looks to be on the table."
+  ],
+  "id": "jones-reveals-walker-fought-through-his-mother-s-death-4o-rws",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=4O-RWsU5w1M&t=141s",
+  "clip": "https://www.youtube.com/watch?v=4O-RWsU5w1M",
+  "vid": "4O-RWsU5w1M",
+  "published": "2026-12-06T18:13:50.324440Z"
+ },
+ {
+  "fid": "2026-12-20-jarrell-miller-vs-tony-yoka",
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Miller Promises Yoka A Free Nose Job In Heated Face Off",
+  "sum": "Miller and Yoka traded insults in a virtual face off, with Miller vowing to fix Yoka's nose and Yoka calling him all mouth.",
+  "tags": [
+   "Jarrell Miller",
+   "Tony Yoka"
+  ],
+  "q": "I'm going to fix his nose straight for him. Don't worry.",
+  "who": "Jarrell Miller",
+  "ctx": "Virtual face off with Matchroom's Jamie Ward",
+  "ev": "MILLER VS YOKA",
+  "body": [
+   "Jarrell Miller and Tony Yoka went back and forth in a virtual face off ahead of their December 20 fight in Accra, Ghana. Miller said he is in great shape physically but mentally angry, and that he always fights better that way. He also said he picked Yoka from two names he was offered because of Yoka's height.",
+   "Miller predicted Yoka will run until he tires, and said he will be slowed down and beaten. He said he is going for the finish, saying “I'm looking to knock him out.” When Yoka said Miller can't knock people out, Miller shot back that he has more knockouts than Yoka has wins, then told Yoka he would fix his twisted nose and give him a free nose job.",
+   "Yoka brushed it off as typical American talk, saying “he's a big baby, he's a big mouth” and that the ring will settle it. He said Miller is not a good boxer but has a good heart and a good chin, and that stamina is the only worry for his own side. Yoka plans to win with the jab and said 2027 will be a big year for him after he beats Miller.",
+   "Why it matters: Both men see this fight as a gateway to bigger heavyweight bouts in 2027, and the personal edge between them promises a tense fight week in Ghana."
+  ],
+  "id": "miller-promises-yoka-a-free-nose-job-in-heated-face-off-uadto7",
+  "src": "Matchroom Boxing",
+  "url": "https://www.youtube.com/watch?v=uaDto7_TYug&t=605s",
+  "clip": "https://www.youtube.com/watch?v=uaDto7_TYug",
+  "vid": "uaDto7_TYug",
+  "published": "2026-12-06T18:13:50.324440Z"
+ },
+ {
   "fid": "fj",
   "c": "boxing",
   "mood": "Bad blood",

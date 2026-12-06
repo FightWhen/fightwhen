@@ -2184,9 +2184,48 @@
   "m6mn9sk1Hdo",
   "J7AUJRKKFu0",
   "pHvN9gFPFqw",
-  "j4CP9R_wbAw"
+  "j4CP9R_wbAw",
+  "WoLb0jmhV5Q",
+  "2_PlFQd2lJY",
+  "GonVmObcx9U",
+  "Tqd2vBk8X8k",
+  "4O-RWsU5w1M",
+  "zLBU2mbr_bE",
+  "gI-_An21rdQ",
+  "uaDto7_TYug",
+  "yoDYHVOqOCI",
+  "eH8Q0R7b7q0",
+  "K4NyLv4UaJk",
+  "xOsI9uG88zI"
  ],
  "pending": [
+  {
+   "fid": "2026-12-05-adesanya-kopylov",
+   "c": "ufc",
+   "mood": "Injury",
+   "h": "Adesanya Says He Broke His Foot Early Against Kopylov",
+   "sum": "Adesanya says he cracked his foot in the first or second round against Kopylov and kept fighting. He credits his corner for not letting him quit.",
+   "tags": [
+    "Israel Adesanya",
+    "Kopylov"
+   ],
+   "q": "in the first or second round I cracked it or something, but I kept on throwing it.",
+   "who": "Israel Adesanya",
+   "ctx": "Post-fight update to fans, shared by The MMA Hour",
+   "ev": "ADESANYA VS KOPYLOV",
+   "body": [
+    "Israel Adesanya has given an update after his fight with Kopylov. He says he is fine apart from some Botox, and he even likes how that looks.",
+    "Adesanya says he thinks he broke his foot early, in the first or second round. He kept throwing anyway.",
+    "He gives his corner credit for keeping him in the fight. He says they wouldn't let him give up on himself once they saw the pain from the foot had hardened him a little. “I had the right people in my corner.”",
+    "Why it matters: The foot injury adds context to how Adesanya fought against Kopylov. It also raises the question of how long he may need before he can fight again."
+   ],
+   "id": "adesanya-says-he-broke-his-foot-early-against-kopylov-eh8q0r",
+   "src": "The MMA Hour",
+   "url": "https://www.youtube.com/watch?v=eH8Q0R7b7q0&t=11s",
+   "clip": "https://www.youtube.com/watch?v=eH8Q0R7b7q0",
+   "vid": "eH8Q0R7b7q0",
+   "published": "2026-12-06T18:13:50.324440Z"
+  },
   {
    "fid": "ben",
    "c": "boxing",
@@ -2687,119 +2726,6 @@
    "clip": "https://www.youtube.com/watch?v=ZET9Ntt03Pk",
    "vid": "ZET9Ntt03Pk",
    "published": "2026-12-04T20:44:41.526812Z"
-  },
-  {
-   "fid": null,
-   "c": "boxing",
-   "mood": "Bad blood",
-   "h": "Tiger Johnson Calls Haney A Hypocrite Over Snitch Jabs",
-   "sum": "Johnson says Haney's snitch tweets don't add up given the Ryan Garcia lawsuit, and says he's ready for a Haney contract or a Norman fight.",
-   "tags": [
-    "Tiger Johnson",
-    "Devin Haney",
-    "Brian Norman",
-    "Julio Luna"
-   ],
-   "q": "he sued Ryan Garcia for something that happened to him inside the ring. So I mean if you ask me like he a hypocrite.",
-   "who": "Tiger Johnson",
-   "ctx": "Interview with The Ring's Louis Hart ahead of his Dec 19 fight",
-   "ev": "JOHNSON VS LUNA",
-   "body": [
-    "Tiger Johnson was asked about Devin Haney's tweets calling him a snitch over the case between them. He said he didn't care. In his view, snitching doesn't apply between professional fighters, and he says his team acted over something that happened outside the ring, where he says he got jumped.",
-    "He then turned it on Haney, pointing to the lawsuit against Ryan Garcia over something that happened inside the ring. Pressed on whether he found that hypocritical, Johnson doubled down: “a blind man can see that.”",
-    "Johnson says he has wanted to fight Haney in the ring and that fans should be asking Haney whether he wants it. He also named Brian Norman, Camacho and Rohan Polanco as targets, and said of Norman that “maybe we will get a chance to see each other next year.” First he has to get past Julio Luna on the Haney vs Paro undercard on Dec 19.",
-    "Why it matters: Johnson is on Haney's own card and has put the feud and a contract offer on record, while pushing for a Norman fight in 2027. He is playing down any fight-week trouble and says he is focused on Luna."
-   ],
-   "id": "tiger-johnson-calls-haney-a-hypocrite-over-snitch-jabs-heryrc",
-   "src": "The Ring Magazine",
-   "url": "https://www.youtube.com/watch?v=HerYrCRsH_4&t=479s",
-   "clip": "https://www.youtube.com/watch?v=HerYrCRsH_4",
-   "vid": "HerYrCRsH_4",
-   "published": "2026-12-04T17:42:48.127471Z"
-  },
-  {
-   "fid": null,
-   "c": "boxing",
-   "mood": "Defiant",
-   "h": "Catterall Camp Expects Lopez To Vacate As Purse Bids Stall",
-   "sum": "Sam Jones says the purse bids are off for now, he expects the belt to go vacant, and Catterall won't fight this year.",
-   "tags": [
-    "Catterall",
-    "Lopez",
-    "Conor Walker",
-    "Sam Jones"
-   ],
-   "q": "all I know is Lopez does not want to fight Jack.",
-   "who": "Sam Jones, manager",
-   "ctx": "Interview with iFL TV in Wolverhampton, ahead of Walker vs Rocha",
-   "ev": "CATTERALL MANDATORY",
-   "body": [
-    "Sam Jones says the purse bids for Jack Catterall's mandatory shot have been cancelled or delayed. He says there is no point holding one while a special appeal permit is being looked at. He expects that appeal to be declined, which would leave Lopez to either fight Catterall or vacate the belt.",
-    "Jones says Catterall has been out of the ring since May, after a big win over Giyasov. He argues there was already a resolution that the winner of Lopez's title fight must face Catterall. He says Lopez wants a bigger fight instead. He says he understands why, but his side isn't moving. In his words, “we're not budging.”",
-    "He says he has moved past being angry and has accepted that “Jack's prepared to take this to the wire.” Jones also says Catterall won't fight in 2026 and hopes for a resolution early next year. He says Matchroom was ready to back a purse bid.",
-    "Why it matters: If Lopez vacates, Catterall would be elevated to champion. If Conor Walker beats Alexis Rocha on Saturday, the host's suggested all-British fight against Catterall, whom Jones also manages, becomes a real possibility. Jones says he would let it happen."
-   ],
-   "id": "catterall-camp-expects-lopez-to-vacate-as-purse-bids-stall-akpivl",
-   "src": "iFL TV",
-   "url": "https://www.youtube.com/watch?v=AKpiVlvpmGs&t=452s",
-   "clip": "https://www.youtube.com/watch?v=AKpiVlvpmGs",
-   "vid": "AKpiVlvpmGs",
-   "published": "2026-12-04T16:41:49.211834Z"
-  },
-  {
-   "fid": null,
-   "c": "boxing",
-   "mood": "Hungry",
-   "h": "Ortiz Says Waiting On Ennis Pushed Him Up To 160",
-   "sum": "Vergil Ortiz Jr. says Ennis's schedule left him with two fights of waiting at 154, so he is moving to 160 to chase belts instead.",
-   "tags": [
-    "Vergil Ortiz Jr.",
-    "Jaron Ennis",
-    "Brian Mendoza"
-   ],
-   "q": "the best decision was just to get busy at 160, move up, get some belts, and I can welcome them, you know, to the division.",
-   "who": "Vergil Ortiz Jr.",
-   "ctx": "Interview shown on The Ring's Inside The Ring, after the press conference ahead of his fight with Brian Mendoza",
-   "ev": "ORTIZ VS MENDOZA",
-   "body": [
-    "Vergil Ortiz Jr. says a fight with Jaron Ennis isn't next because Ennis's calendar is already full. He says Ennis is going to fight Josh Kelly, who has a belt. Ortiz also says Ennis has already agreed to fight Fundora, and that he expects Ennis to beat Kelly.",
-    "Ortiz says that leaves him with two fights of “just sitting around, waiting around.” He asks who else at 154 he would even fight, and answers that there is really no one. Moving to 160 was his way of getting busy.",
-    "He also pushed back on the idea that the Ennis fight is dead because of him. Ortiz says he has given the green light to make fights, and when they don't happen, it's not his fault. He says he doesn't know what goes on on the other side. He says respect from fighters in the ring means more to him than talk on social media.",
-    "Why it matters: Ortiz is saying he won't put his career on hold for Ennis, and the 160-pound division is where he plans to chase belts. The Ennis fight is not off the table, but it is not next."
-   ],
-   "id": "ortiz-says-waiting-on-ennis-pushed-him-up-to-160-r11s2r",
-   "src": "The Ring Magazine",
-   "url": "https://www.youtube.com/watch?v=R11s2rDya64&t=93s",
-   "clip": "https://www.youtube.com/watch?v=R11s2rDya64",
-   "vid": "R11s2rDya64",
-   "published": "2026-12-04T16:41:49.211834Z"
-  },
-  {
-   "fid": null,
-   "c": "ufc",
-   "mood": "Calm before the storm",
-   "h": "Adesanya Says New Camp Has Him Free, Happy And Confident",
-   "sum": "Adesanya says a new training camp built around him has him happier and more confident heading into UFC Saudi Arabia.",
-   "tags": [
-    "Israel Adesanya",
-    "UFC Saudi Arabia"
-   ],
-   "q": "I am a lot more at peace, sure of myself, free. The shackles are off. I just feel like me again.",
-   "who": "Israel Adesanya",
-   "ctx": "Interview shared by MMA Fighting ahead of UFC Saudi Arabia",
-   "ev": "ADESANYA, UFC SAUDI ARABIA",
-   "body": [
-    "Israel Adesanya says he is in a much better place for UFC Saudi Arabia. He thanked the interviewer for noticing and said he feels more at peace and more like himself again.",
-    "He said he reached a point in his career where his old training environment stopped working for him, though he didn't go into detail. He has since built a camp around himself, and said “I've never missed a single day of training this camp.” He says he shows up because he wants to be there, to learn and to work.",
-    "Adesanya said the new setup leaves nowhere to hide, because everyone in the gym is there for him, and that this is what he needed now. He said he can't know whether it would have worked in his mid-twenties, but he knows it is working today. He wants to go into a fight confident, relaxed and with less tension, and he finished with a fast-food analogy about going back to small, organic operations.",
-    "Why it matters: Adesanya is heading into UFC Saudi Arabia after a big change in how he prepares, and he says it has him calm and confident. Fans will be watching to see whether that carries into the cage."
-   ],
-   "id": "adesanya-says-new-camp-has-him-free-happy-and-confident-xy_gg7",
-   "src": "MMA Fighting",
-   "url": "https://www.youtube.com/watch?v=XY_gG7mJjXs&t=8s",
-   "clip": "https://www.youtube.com/watch?v=XY_gG7mJjXs",
-   "vid": "XY_gG7mJjXs",
-   "published": "2026-12-04T16:41:49.211834Z"
   }
  ],
  "channel_ids": {
@@ -2836,7 +2762,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-06T16:18:10.787721Z",
+ "last_full_run": "2026-12-06T18:13:50.324440Z",
  "last_search": "2026-12-06T16:18:10.787721Z",
  "live": [
   "adesanya-bets-experience-beats-magomedov-after-four-straight-i7gin6",
@@ -2946,6 +2872,7 @@
   "gallagher-expects-fury-joshua-to-end-in-a-stoppage-ejnbmi",
   "garbrandt-says-he-s-moving-on-from-ufc-after-12-years-97s8wg",
   "garcia-blasts-dazn-for-letting-zayas-video-embarrass-ortiz-zulmkx",
+  "garcia-ranks-benavidez-top-two-pound-for-pound-after-cieslak-wolb0j",
   "garcia-says-he-can-exploit-ennis-and-haney-s-defense-3dadix",
   "garcia-says-inoue-offer-isn-t-double-asks-who-s-ducking-vam5ik",
   "garcia-slams-inoue-s-90-10-offer-for-bam-as-ridiculous-y1w7kn",
@@ -2982,6 +2909,7 @@
   "hysa-weighs-in-15-pounds-heavier-than-kabayel-for-wbc-showdo-cexewz",
   "hysa-won-t-say-knockout-but-hints-at-one-against-kabayel-gjcb0x",
   "ingle-says-wilder-is-not-the-fighter-he-was-warns-of-bakole--rv2d2o",
+  "jones-reveals-walker-fought-through-his-mother-s-death-4o-rws",
   "jose-benavidez-says-canelo-fight-at-175-is-still-possible-oy6h0t",
   "jose-benavidez-says-usyk-is-older-and-david-is-in-his-prime-4vn_do",
   "jose-benavidez-says-wilder-would-have-beaten-opetaia--iu7la",
@@ -3023,6 +2951,7 @@
   "mendoza-vows-to-steal-the-show-against-ortiz-nhtd-o",
   "mesquita-vows-to-finish-perez-but-wants-pena-first-3mb2hg",
   "mikey-garcia-says-ortiz-needed-rounds-after-year-away-xozmyn",
+  "miller-promises-yoka-a-free-nose-job-in-heated-face-off-uadto7",
   "moore-admits-walker-vs-catterall-would-put-him-in-awkward-sp-_rtoj_",
   "moore-calls-walker-vs-catterall-awkward-doesn-t-want-the-fig-oz4vu7",
   "napper-says-eubank-jr-vs-brook-decision-due-in-days-iocwy-",
