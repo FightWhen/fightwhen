@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-06T01:40:32.394903+00:00",
+ "_last_full_run": "2026-12-06T03:14:21.011690+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -233,17 +233,24 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "ufc": {
-  "fp": "2241bf1021cad23f",
+  "fp": "6dc8a92aec60c647",
   "events": [
    {
     "name": "Oliveira vs Lopes",
     "date": "2026-12-12",
     "start_utc": "2026-12-13T02:00:00Z",
     "venue": "T-Mobile Arena, Las Vegas, NV",
-    "broadcaster": "Sportsnet, UFC Fight Pass",
+    "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Oliveira",
+      "b": "Lopes",
+      "weight": null,
+      "title": true
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -251,10 +258,17 @@
     "date": "2027-01-16",
     "start_utc": "2027-01-17T01:00:00Z",
     "venue": "American Airlines Center, Dallas, TX",
-    "broadcaster": "Sportsnet, UFC Fight Pass",
+    "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Rodriguez",
+      "b": "Garcia",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -262,10 +276,17 @@
     "date": "2027-01-23",
     "start_utc": "2027-01-24T01:00:00Z",
     "venue": "Meta APEX, Las Vegas, NV",
-    "broadcaster": "UFC Fight Pass, Sportsnet+, TVA Sports",
+    "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Brady",
+      "b": "Bonfim",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -273,10 +294,17 @@
     "date": "2027-01-30",
     "start_utc": "2027-01-31T02:00:00Z",
     "venue": "Scotiabank Arena, Toronto ON, Canada",
-    "broadcaster": "Sportsnet, UFC Fight Pass",
+    "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Van",
+      "b": "Kape",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -284,10 +312,17 @@
     "date": "2027-02-06",
     "start_utc": "2027-02-07T01:00:00Z",
     "venue": "Afterpay Arena, Sydney Olympic Park NSW, Australia",
-    "broadcaster": "Sportsnet, UFC Fight Pass",
+    "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Salkilld",
+      "b": "Saint Denis",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -295,10 +330,17 @@
     "date": "2027-02-13",
     "start_utc": "2027-02-14T01:00:00Z",
     "venue": "Rocket Arena, Cleveland, OH",
-    "broadcaster": "Sportsnet+, TVA Sports",
+    "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Pyfer",
+      "b": "Nickal",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -313,7 +355,7 @@
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-06T01:40:32.394903+00:00"
+  "checked": "2026-12-06T03:14:21.011690+00:00"
  },
  "pfl": {
   "fp": "3f8e471857cc37ad",
@@ -449,7 +491,7 @@
   "checked": "2026-12-05T05:25:49.648809+00:00"
  },
  "matchroom": {
-  "fp": "1247c69cdfb23810",
+  "fp": "770dc2364ceed27c",
   "events": [
    {
     "name": "Diaz VS Chaves",
@@ -546,7 +588,7 @@
     "date": "2027-02-27",
     "start_utc": null,
     "venue": "State Farm Arena, Atlanta, Georgia, USA",
-    "broadcaster": null,
+    "broadcaster": "fight pass",
     "price": null,
     "status": "scheduled",
     "bouts": [
@@ -560,7 +602,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-06T01:40:32.394903+00:00"
+  "checked": "2026-12-06T03:14:21.011690+00:00"
  },
  "pbc": {
   "fp": "bccb8620d384c950",
