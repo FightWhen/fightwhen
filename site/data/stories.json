@@ -2,6 +2,61 @@
  {
   "fid": null,
   "c": "boxing",
+  "mood": "Result",
+  "h": "Mikey Garcia Says Ortiz Needed Rounds After Year Away",
+  "sum": "Garcia saw Ortiz winning a good fight with Mendoza and blames ring rust, not the new weight, for any slow spots. He thinks one judge was off.",
+  "tags": [
+   "Mikey Garcia",
+   "Vergil Ortiz",
+   "Brian Mendoza"
+  ],
+  "q": "it was a really good fight being that he was been out for over a year now, you know, and first fight at 160 um he needed some rounds.",
+  "who": "Mikey Garcia",
+  "ctx": "Post-fight interview with Fight Hub TV",
+  "ev": "ORTIZ VS MENDOZA",
+  "body": [
+   "Mikey Garcia gave his verdict on Vergil Ortiz's win over Brian Mendoza. He had Ortiz winning, but he credited Mendoza for a strong showing and said he didn't know what one judge saw when that judge had it a draw.",
+   "Garcia said Ortiz was coming off more than a year out and fighting at 160 for the first time, so he needed some rounds to get going. In his words, “Mendoza put up a good fight.”",
+   "Asked what Ortiz needs to improve, Garcia pointed to the layoff rather than the move up in weight. He said the time off may have made a difference, and that “now he's back, got the rhythm going.”",
+   "Why it matters: Garcia sees the tight fight as ring rust from a long layoff and a new weight class, not a sign of a problem. He thinks Ortiz can build from here."
+  ],
+  "id": "mikey-garcia-says-ortiz-needed-rounds-after-year-away-xozmyn",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=XozmynVGMBA&t=49s",
+  "clip": "https://www.youtube.com/watch?v=XozmynVGMBA",
+  "vid": "XozmynVGMBA",
+  "published": "2026-12-06T04:56:32.484189Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Benavidez Finishes Cieslak In Three, Unifies Cruiserweight Division",
+  "sum": "Benavidez ended Cieslak's night in three rounds to become unified cruiserweight champion, and the broadcast team praised a surgical performance.",
+  "tags": [
+   "Benavidez",
+   "Cieslak"
+  ],
+  "q": "Kind of downloaded all that data in the first round. I know people hate that phrase, but that's what fighters do.",
+  "who": "Broadcast commentator (unnamed)",
+  "ctx": "Broadcast commentary after the fight, via Premier Boxing Champions",
+  "ev": "BENAVIDEZ VS CIESLAK",
+  "body": [
+   "David Benavidez finished Michał Cieślak in three rounds. That makes him the unified cruiserweight champion, according to Premier Boxing Champions.",
+   "The broadcast called him a three-division world champion who unified the cruiserweight division in only two fights at the weight. The commentators called his work a surgical performance.",
+   "One commentator said Benavidez gathered his information early, then added that he knows people hate the phrase, but it's what fighters do. The transcript doesn't describe how the finish came or what Benavidez said afterward.",
+   "Why it matters: Benavidez now holds a unified cruiserweight crown after just two fights in the division. That puts him at the center of the next round of cruiserweight matchmaking."
+  ],
+  "id": "benavidez-finishes-cieslak-in-three-unifies-cruiserweight-di-_gq9qq",
+  "src": "Premier Boxing Champions",
+  "url": "https://www.youtube.com/watch?v=_gq9QQFOyb4&t=18s",
+  "clip": "https://www.youtube.com/watch?v=_gq9QQFOyb4",
+  "vid": "_gq9QQFOyb4",
+  "published": "2026-12-06T04:56:32.484189Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
   "mood": "Calm before the storm",
   "h": "Tszyu Camp Says No Rush For World Title After Valenzuela",
   "sum": "After a bruising US debut, Nikita Tszyu's team says he's number two in the world but will keep building. They want more fights in England first.",
