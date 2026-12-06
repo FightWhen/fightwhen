@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-06T03:14:21.011690+00:00",
+ "_last_full_run": "2026-12-06T04:23:49.810200+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -134,7 +134,7 @@
   "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "wiki-rizin-year": {
-  "fp": "ab5ca3e9fdfd08b1",
+  "fp": "a2a69c7494391a13",
   "events": [
    {
     "name": "Super Rizin 6: Shiwasu No Owari Nagoya Gekokujo Matsuri",
@@ -144,30 +144,11 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Razhabali Shaydullaev",
-      "b": "Kyoma Akimoto",
-      "weight": "Featherweight",
-      "title": true
-     },
-     {
-      "a": "Luis Gustavo",
-      "b": "Mikuru Asakura",
-      "weight": "Lightweight",
-      "title": false
-     },
-     {
-      "a": "Saori Oshima",
-      "b": "Natalia Kuziutina",
-      "weight": "Women's Super Atomweight",
-      "title": true
-     }
-    ],
+    "bouts": [],
     "c": "rizin"
    }
   ],
-  "checked": "2026-12-01T00:09:59.904889+00:00"
+  "checked": "2026-12-06T04:23:49.810200+00:00"
  },
  "wiki-pfl": {
   "fp": "f2fc2380b6112d40",
@@ -491,7 +472,7 @@
   "checked": "2026-12-05T05:25:49.648809+00:00"
  },
  "matchroom": {
-  "fp": "770dc2364ceed27c",
+  "fp": "9d510e3f98cbf534",
   "events": [
    {
     "name": "Diaz VS Chaves",
@@ -588,7 +569,7 @@
     "date": "2027-02-27",
     "start_utc": null,
     "venue": "State Farm Arena, Atlanta, Georgia, USA",
-    "broadcaster": "fight pass",
+    "broadcaster": null,
     "price": null,
     "status": "scheduled",
     "bouts": [
@@ -602,7 +583,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-06T03:14:21.011690+00:00"
+  "checked": "2026-12-06T04:23:49.810200+00:00"
  },
  "pbc": {
   "fp": "bccb8620d384c950",
@@ -1134,9 +1115,9 @@
   "checked": "2026-12-03T18:20:08.533664+00:00"
  },
  "boxxer": {
-  "fp": "54957d26944a9ae5",
+  "fp": "0aace703097cc1fa",
   "events": [],
-  "checked": "2026-12-05T10:16:57.697382+00:00"
+  "checked": "2026-12-06T04:23:49.810200+00:00"
  },
  "card:UFC Fight Night 295": {
   "fp": "94b2d63d8a4dbf34",
