@@ -2252,9 +2252,42 @@
   "wETW6I5QHTI",
   "8O3UvOKOytM",
   "3-o03nin_HM",
-  "75czxYqiFaw"
+  "75czxYqiFaw",
+  "yqjJmtnpuys",
+  "OfoJvjCQCEs",
+  "wkJ3NkhbXMQ",
+  "gmOnJ4e63EM"
  ],
  "pending": [
+  {
+   "fid": "fj",
+   "c": "boxing",
+   "mood": "Card change",
+   "h": "McGuigan Backs Howard Foster As Referee For Fury vs Joshua",
+   "sum": "Seconds Out's sources say Howard Foster will referee Fury vs Joshua. Shane McGuigan calls it a good choice and says Foster gives fighters the benefit of the doubt.",
+   "tags": [
+    "Shane McGuigan",
+    "Howard Foster",
+    "Tyson Fury",
+    "Anthony Joshua"
+   ],
+   "q": "He's always been a great referee. He'll give people a benefit of the doubt.",
+   "who": "Shane McGuigan, trainer",
+   "ctx": "Interview with Seconds Out's Ayman Khan",
+   "ev": "FURY VS JOSHUA",
+   "body": [
+    "Seconds Out's Ayman Khan told Shane McGuigan his sources say Howard Foster will referee Fury vs Joshua. Khan asked him to keep it quiet until Seconds Out published it. This is the interviewer's report, not an official announcement.",
+    "McGuigan called Foster a great referee who has been around a long time. He said Foster has been on the wrong end of criticism, pointing to Groves versus Froch one. He argued that the early stoppage created a rivalry that made both fighters a lot of money.",
+    "He said Foster “99% of the time he gets it right” and called the appointment a good choice. McGuigan also said Luke Campbell's presence in Joshua's camp will bring “Comfort, reassurance” because Campbell wants nothing from Joshua except for him to do well.",
+    "Why it matters: The referee can shape how a heavyweight fight is policed and when it is stopped. A trainer who has seen Foster's work up close expects a patient official who lets fighters work."
+   ],
+   "id": "mcguigan-backs-howard-foster-as-referee-for-fury-vs-joshua-yqjjmt",
+   "src": "Seconds Out",
+   "url": "https://www.youtube.com/watch?v=yqjJmtnpuys&t=184s",
+   "clip": "https://www.youtube.com/watch?v=yqjJmtnpuys",
+   "vid": "yqjJmtnpuys",
+   "published": "2026-12-06T22:46:01.182680Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -2346,7 +2379,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-06T21:02:28.244652Z",
+ "last_full_run": "2026-12-06T22:46:01.182680Z",
  "last_search": "2026-12-06T21:02:28.244652Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
