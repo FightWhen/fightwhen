@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-05T23:04:07.905903+00:00",
+ "_last_full_run": "2026-12-06T00:02:36.121957+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -516,26 +516,8 @@
   "checked": "2026-12-05T05:25:49.648809+00:00"
  },
  "matchroom": {
-  "fp": "2baddc812ae43473",
+  "fp": "5d09a5d780d458d5",
   "events": [
-   {
-    "name": "Walker VS Rocha",
-    "date": "2026-12-05",
-    "start_utc": null,
-    "venue": "Civic Hall, Wolverhampton, UK",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Walker",
-      "b": "Rocha",
-      "weight": null,
-      "title": false
-     }
-    ],
-    "c": "boxing"
-   },
    {
     "name": "Diaz VS Chaves",
     "date": "2026-12-10",
@@ -645,7 +627,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-05T23:04:07.905903+00:00"
+  "checked": "2026-12-06T00:02:36.121957+00:00"
  },
  "pbc": {
   "fp": "bccb8620d384c950",
