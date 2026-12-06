@@ -2,6 +2,232 @@
  {
   "fid": null,
   "c": "boxing",
+  "mood": "Callout",
+  "h": "Jai Opetaia Says He'll See Benavidez Soon After Cieslak Win",
+  "sum": "Bad Left Hook reports that Jai Opetaia responded to David Benavidez's win over Michal Cieslak with a message about their planned fight.",
+  "tags": [
+   "David Benavidez",
+   "Jai Opetaia",
+   "Michal Cieslak",
+   "Deontay Wilder",
+   "Fury vs Joshua"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bad Left Hook reports that David Benavidez wondered if Jai Opetaia was watching when he stopped Michal Cieslak to unify three cruiserweight world titles. Opetaia confirmed he was and posted a reply on social media, saying Benavidez is a man of his word and that he had expected him to avoid the fight like others had.",
+   "The two had already agreed to a bout in May 2027, and it appears that fight is still on after Benavidez's win, which added the WBC title to the WBA and WBO belts he already held.",
+   "Opetaia had been scheduled to face Deontay Wilder in a heavyweight bout on the Fury vs Joshua card but withdrew from it. He no longer holds any of the four major cruiserweight world titles, though TBRB, The Ring and BoxRec recognize him as lineal champion."
+  ],
+  "id": "brief-jai-opetaia-says-hell-see-benavidez-soon-after-cieslak-win-868286",
+  "src": "Bad Left Hook",
+  "url": "https://www.badlefthook.com/boxing-news/120823/ill-see-you-soon-jai-opetaia-sends-benavidez-message-after-cieslak-boxing-news-2026",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-06T06:14:15Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Benavidez Camp Calls Out Opetaia, Dreams Of Usyk Fight",
+  "sum": "Fresh off the Cieslak knockout, Benavidez Sr. points straight at Opetaia as the fight they want and says facing Usyk would be an honor.",
+  "tags": [
+   "David Benavidez",
+   "Opetaia",
+   "Usyk",
+   "Cieslak"
+  ],
+  "q": "You got to look at spectacular in order to prove yourself and keep getting those big fights.",
+  "who": "Benavidez Sr.",
+  "ctx": "Post-fight interview with Fight Hub TV",
+  "ev": "BENAVIDEZ VS CIESLAK",
+  "body": [
+   "Benavidez Sr. praised his son's work in camp and the sacrifices he made for the Cieslak fight. He said a win isn't enough, and David has to look spectacular to keep landing the big fights.",
+   "He then turned to the next target. He said Dana White was at the fight, and the interviewer noted that someone else wasn't there. He then said, “Opetaya, we're coming for you.” He called that the fight they want.",
+   "He also reached higher, saying “it will be an honor, you know, if we have an opportunity to fight with Usyk”.",
+   "Why it matters: Benavidez's camp is already naming the opponent it wants after Cieslak. That puts Opetaia at the top of its list, with Usyk as the dream fight beyond him."
+  ],
+  "id": "benavidez-camp-calls-out-opetaia-dreams-of-usyk-fight-jq4mdv",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=Jq4MdvR2TQ0&t=18s",
+  "clip": "https://www.youtube.com/watch?v=Jq4MdvR2TQ0",
+  "vid": "Jq4MdvR2TQ0",
+  "published": "2026-12-06T05:54:30.887788Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Benavidez Says Opening Body Hook Told Him It Was Over",
+  "sum": "Benavidez explains the moment he knew his opponent was done and jokes about Dana White leaving ringside early.",
+  "tags": [
+   "Benavidez",
+   "Dana White"
+  ],
+  "q": "when I landed the first right hook to the body. I I felt him, I heard him.",
+  "who": "David Benavidez",
+  "ctx": "Post-fight scrum, via Fight Hub TV",
+  "ev": "BENAVIDEZ VS CIEŚLAK",
+  "body": [
+   "Asked at what point he felt the fight was already over for his opponent, Benavidez pointed to the very first right hook to the body. He said he felt the shot land and heard his opponent react to it.",
+   "He said the jab took over in round two, and he believes he could have stopped his opponent with the jab alone. In his view, the real damage came from a flurry. He said “what really messed him up is I think I threw like a four punch combo” and that once he saw his opponent react to that speed, it was done.",
+   "Asked about Dana White being ringside, Benavidez said he never saw him. He joked that White probably left to tell someone that this was not the fight to take. He also talked about what comes next, but the question was not audible in the video, so it is unclear what he was answering.",
+   "Why it matters: Benavidez is telling fans the body work and the speed did the job. White's visit to the fight and the title's mention of Opetaia keep the question of his next opponent open."
+  ],
+  "id": "benavidez-says-opening-body-hook-told-him-it-was-over-ggedze",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=gGEdZe417qg&t=14s",
+  "clip": "https://www.youtube.com/watch?v=gGEdZe417qg",
+  "vid": "gGEdZe417qg",
+  "published": "2026-12-06T05:54:30.887788Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Mendoza Says Ortiz Hit Hard But Never Put Him In Danger",
+  "sum": "Mendoza admits Ortiz landed some mean shots but insists he was never hurt. He disputes the scoring and wants a full camp next time.",
+  "tags": [
+   "Brian Mendoza",
+   "Vergil Ortiz"
+  ],
+  "q": "I never felt like I was in danger",
+  "who": "Brian Mendoza",
+  "ctx": "Post-fight interview with Fight Hub TV",
+  "ev": "ORTIZ VS MENDOZA",
+  "body": [
+   "Brian Mendoza lost to Vergil Ortiz and took it with no excuses. He said the game plan worked, credited his corner, and said he is not satisfied and is moving on to the next one.",
+   "Asked about Ortiz's power, Mendoza said Ortiz “landed some mean shots” and that he still respected him. He said the power was nothing different from what he had felt before, and he never felt in danger.",
+   "Mendoza said he felt he was in the fight a lot more than the result suggested. He called a 90-92 card insane. The interviewer noted that one judge had it 95-95. Asked how Ortiz would fare against the best at 160, he said he showed some flaws in Ortiz's game, but not that he exposed him.",
+   "Why it matters: Mendoza says he took the fight on short notice and wants a full camp next time, saying “I'm still coming for these wins.” His account is that he was never hurt and the fight was close, which makes him a live name for a rematch or another top opponent."
+  ],
+  "id": "mendoza-says-ortiz-hit-hard-but-never-put-him-in-danger-p4mh3v",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=P4mH3vB5ha4&t=128s",
+  "clip": "https://www.youtube.com/watch?v=P4mH3vB5ha4",
+  "vid": "P4mH3vB5ha4",
+  "published": "2026-12-06T05:54:30.887788Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Vargas Tips Hat To Juarez After Emiliano's Close Win",
+  "sum": "Fernando Vargas Jr. admits his brother Emiliano's win over Omar Juarez was close, and says Emiliano hurt his hand again.",
+  "tags": [
+   "Fernando Vargas Jr.",
+   "Emiliano Vargas",
+   "Omar Juarez"
+  ],
+  "q": "we take our hat off to Omar Juarez. You know, it was a very close fight.",
+  "who": "Fernando Vargas Jr.",
+  "ctx": "Post-fight interview with Fight Hub TV",
+  "ev": "VARGAS VS JUAREZ",
+  "body": [
+   "Fernando Vargas Jr. gave credit to Omar Juarez after his brother Emiliano took a tight decision. He called it a very close fight, but said the team found a way to win.",
+   "The interviewer said Emiliano hurt his hand during the bout and told them so afterward. Fernando said it is nothing new, noting that his brother has had “several hand problems in previous fights.”",
+   "Asked whether there was tension between the Vargas camp and Bob Santos, Fernando played it down as pre-fight antics. He said, “there was nothing wrong,” and that he is the animated brother who will say it how it is.",
+   "Why it matters: A close win and another hand problem raise questions about how soon Emiliano can fight again and how much the injury is holding him back."
+  ],
+  "id": "vargas-tips-hat-to-juarez-after-emiliano-s-close-win-2riqmy",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=2rIqMyc1b4E&t=55s",
+  "clip": "https://www.youtube.com/watch?v=2rIqMyc1b4E",
+  "vid": "2rIqMyc1b4E",
+  "published": "2026-12-06T05:54:30.887788Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Ortiz Gives Himself A C For Mendoza Win, Cites Ring Rust",
+  "sum": "Ortiz admits he ignored his corner and was rusty in his middleweight debut, then says he'd fight anyone for the belts, including Tszyu.",
+  "tags": [
+   "Vergil Ortiz Jr.",
+   "Brian Mendoza",
+   "Tim Tszyu"
+  ],
+  "q": "I think I did like a C, you know.",
+  "who": "Vergil Ortiz Jr.",
+  "ctx": "Post-fight interview after the Benavidez vs Cieslak card",
+  "ev": "ORTIZ VS MENDOZA",
+  "body": [
+   "Vergil Ortiz Jr. was honest about his middleweight debut after beating Brian Mendoza by majority decision. He called it a close fight and said he did not listen to his corner much. He put part of that down to ring rust after about a year out.",
+   "Asked if the late opponent switch hurt him, he said no. He said he was “not going to make an excuse” and that the style change was not big. He said Mendoza showed more boxing ability than he expected. Robert Garcia's between-round advice was to go to the body more and stay defensively disciplined.",
+   "Looking ahead, Ortiz said he wants anybody and just wants the belts. Asked about Tim Tszyu, who fights Lara next, he said “I would love that fight”. If Zayas wants the next fight, he said, they can do it. He also said he was locked out of 154 while Ennis and Kelly talk about undisputed, and picked Ennis to win.",
+   "Why it matters: Ortiz is coming off a long layoff and a close win, and he is now openly chasing big fights and belts at 160. Tszyu and Zayas are the names he gave as possible next opponents."
+  ],
+  "id": "ortiz-gives-himself-a-c-for-mendoza-win-cites-ring-rust-3uyl6b",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=3UYl6Blp9xU&t=22s",
+  "clip": "https://www.youtube.com/watch?v=3UYl6Blp9xU",
+  "vid": "3UYl6Blp9xU",
+  "published": "2026-12-06T05:54:30.887788Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Benavidez Camp Puts Tapia On Notice After Cieslak Win",
+  "sum": "Jose Benavidez Sr. says the family wants Tapia next after David's win over Cieslak, and that a fight with Usyk would be an honor.",
+  "tags": [
+   "David Benavidez",
+   "Jose Benavidez Sr.",
+   "Tapia",
+   "Cieslak"
+  ],
+  "q": "Tapia, we're coming for you. Tapia, we're coming for you. So hey, that's the fight.",
+  "who": "Jose Benavidez Sr.",
+  "ctx": "Post-fight scrum after David Benavidez vs Cieslak",
+  "ev": "BENAVIDEZ VS CIESLAK",
+  "body": [
+   "Jose Benavidez Sr. was stopped for questions after his son David's win over Cieslak. He said David worked hard for the fight and made a lot of sacrifices. He said a fighter has to look spectacular to keep landing big fights.",
+   "A reporter said David had asked where J Tapia was, and that Dana White was there instead. Jose Sr. answered by pointing at Tapia as the target, repeating “Tapia, we're coming for you.” He called it the fight the family wants.",
+   "He also said it would be “an honor” to get the chance to fight Usyk. Security then pulled him away from the questions and moved the family toward the press conference.",
+   "Why it matters: Right after a win, the Benavidez camp named Tapia as the opponent they want next. It also gave Dana White's ringside presence a talking point."
+  ],
+  "id": "benavidez-camp-puts-tapia-on-notice-after-cieslak-win-l6fd1u",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=l6fD1uV9VM0&t=81s",
+  "clip": "https://www.youtube.com/watch?v=l6fD1uV9VM0",
+  "vid": "l6fD1uV9VM0",
+  "published": "2026-12-06T05:54:30.887788Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hungry",
+  "h": "Ortiz Says He Was Locked Out At 154, Eyes Belts At 160",
+  "sum": "After the Mendoza fight, Ortiz says he was shut out of the big fights at 154. He says he's now chasing belts at 160 and would love Tszyu.",
+  "tags": [
+   "Vergil Ortiz",
+   "Tim Tszyu",
+   "Brian Mendoza",
+   "Jaron Ennis"
+  ],
+  "q": "So I am not going to wait around. So we're just going to get the the belts at 160 and we're going to welcome them with open arms.",
+  "who": "Vergil Ortiz",
+  "ctx": "Post-fight interview after the Mendoza fight",
+  "ev": "ORTIZ VS MENDOZA",
+  "body": [
+   "Vergil Ortiz says he had nowhere to go at 154. He points to Ennis fighting Kelly and talk of an undisputed fight, and asks where that leaves him. In his words, “I was locked out.”",
+   "He says he won't wait around and plans to chase the belts at 160. Asked about WBC champion Carlos Adames, he said he'd like to fight him, but that any name will do as long as he gets the belts. He also said he's tired of naming fighters who then don't take the fights.",
+   "Ortiz said he'd be happy to fight Tim Tszyu, who meets Lara next week. “I would love that fight,” he said, adding that he believes Tszyu feels the same. He added that Tszyu's name was in his contract talks, but Tszyu already has a fight lined up. He also picked Ennis to beat Kelly.",
+   "Why it matters: Ortiz is openly saying he is moving up to 160 and looking for a big name. Tszyu is the one he said he would love to fight, and the result of Tszyu vs Lara next week could shape that."
+  ],
+  "id": "ortiz-says-he-was-locked-out-at-154-eyes-belts-at-160-abpytt",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=ABPytToDK_Q&t=350s",
+  "clip": "https://www.youtube.com/watch?v=ABPytToDK_Q",
+  "vid": "ABPytToDK_Q",
+  "published": "2026-12-06T05:54:30.887788Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
   "mood": "Result",
   "h": "Mikey Garcia Says Ortiz Needed Rounds After Year Away",
   "sum": "Garcia saw Ortiz winning a good fight with Mendoza and blames ring rust, not the new weight, for any slow spots. He thinks one judge was off.",
