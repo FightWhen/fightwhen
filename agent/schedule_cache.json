@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-06T13:26:43.626754+00:00",
+ "_last_full_run": "2026-12-06T15:08:01.224963+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -430,7 +430,7 @@
   "checked": "2026-12-05T05:25:49.648809+00:00"
  },
  "matchroom": {
-  "fp": "e8f6143b17addfd4",
+  "fp": "b2c266826121b76d",
   "events": [
    {
     "name": "Diaz VS Chaves",
@@ -541,7 +541,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-06T13:26:43.626754+00:00"
+  "checked": "2026-12-06T15:08:01.224963+00:00"
  },
  "pbc": {
   "fp": "bccb8620d384c950",
@@ -756,9 +756,80 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "card:UFC 335": {
-  "fp": "e6155f777faa2b3e",
-  "bouts": [],
-  "checked": "2026-12-06T06:16:20.506906+00:00"
+  "fp": "0f7c23ae9e383a0b",
+  "bouts": [
+   {
+    "a": "Charles Oliveira",
+    "b": "Diego Lopes",
+    "weight": "Lightweight",
+    "title": true,
+    "sec": "Main card"
+   },
+   {
+    "a": "Alex Pereira",
+    "b": "Sergei Pavlovich",
+    "weight": "Heavyweight",
+    "title": false,
+    "sec": "Main card"
+   },
+   {
+    "a": "Brandon Moreno",
+    "b": "Charles Johnson",
+    "weight": "Flyweight",
+    "title": false,
+    "sec": "Main card"
+   },
+   {
+    "a": "Damian Pinas",
+    "b": "Christopher Ewert",
+    "weight": "Light Heavyweight",
+    "title": false,
+    "sec": "Main card"
+   },
+   {
+    "a": "Kyler Phillips",
+    "b": "Ethyn Ewing",
+    "weight": "Bantamweight",
+    "title": false,
+    "sec": "Main card"
+   },
+   {
+    "a": "Chase Hooper",
+    "b": "Chris Padilla",
+    "weight": "Lightweight",
+    "title": false,
+    "sec": "Prelims"
+   },
+   {
+    "a": "Chris Gutiérrez",
+    "b": "Cody Haddon",
+    "weight": "Bantamweight",
+    "title": false,
+    "sec": "Prelims"
+   },
+   {
+    "a": "Jacqueline Cavalcanti",
+    "b": "Michelle Montague",
+    "weight": "Women's Bantamweight",
+    "title": false,
+    "sec": "Early prelims"
+   },
+   {
+    "a": "Quentin Pasley",
+    "b": "Junior Tafa",
+    "weight": "Light Heavyweight",
+    "title": false,
+    "sec": "Early prelims"
+   },
+   {
+    "a": "Roque Conceição Jr.",
+    "b": "Nilson Rojas",
+    "weight": "Flyweight",
+    "title": false,
+    "sec": "Early prelims"
+   }
+  ],
+  "checked": "2026-12-06T15:08:01.224963+00:00"
  },
  "card:Tim Tszyu vs. Erislandy Lara": {
   "fp": "04da5642fde0e281",
