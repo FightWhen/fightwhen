@@ -1,5 +1,29 @@
 [
  {
+  "fid": "2026-12-05-walker-rocha",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Walker Stops Rocha in Round 2",
+  "sum": "Walker beat Rocha by KO in round 2.",
+  "tags": [
+   "Walker",
+   "Rocha"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "WALKER VS ROCHA",
+  "body": [
+   "Walker beat Rocha by KO in round 2 on Saturday, December 5 at Civic Hall, Wolverhampton, UK."
+  ],
+  "id": "result-2026-12-05-walker-rocha-walker-rocha",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "result",
+  "published": "2026-12-06T20:11:44Z"
+ },
+ {
   "fid": "2026-12-05-adesanya-kopylov",
   "c": "ufc",
   "mood": "Injury",
