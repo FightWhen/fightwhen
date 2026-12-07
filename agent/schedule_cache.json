@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-07T03:23:53.722772+00:00",
+ "_last_full_run": "2026-12-07T05:40:10.185939+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -497,7 +497,7 @@
   "checked": "2026-12-05T05:25:49.648809+00:00"
  },
  "matchroom": {
-  "fp": "f0aaf5ea094e90c1",
+  "fp": "35c6a2cdbb345fd2",
   "events": [
    {
     "name": "Diaz VS Chaves",
@@ -608,7 +608,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-07T03:23:53.722772+00:00"
+  "checked": "2026-12-07T05:40:10.185939+00:00"
  },
  "pbc": {
   "fp": "ad4cea20be33bfb1",
