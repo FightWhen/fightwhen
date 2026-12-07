@@ -2,6 +2,61 @@
  {
   "fid": "fj",
   "c": "boxing",
+  "mood": "Mind games",
+  "h": "Joshua Previews Diss Track Aimed At Fury Days Before Fight",
+  "sum": "Asked for lyrics while meeting fans, Joshua rapped a few Cardiff-themed bars that Seconds Out frames as a diss track on Tyson Fury.",
+  "tags": [
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "We're in Cardiff. I'm coming to collect the rent like a bailiff.",
+  "who": "Anthony Joshua",
+  "ctx": "Fan meet-and-greet interview with Seconds Out",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Anthony Joshua took time out with fans in the days before Friday's fight with Tyson Fury. Seconds Out's Ayman Khan asked if he would drop anything live, and Joshua said he has a single coming out.",
+   "Asked to share some lyrics, he delivered a few lines built around Cardiff. He talked about coming to collect the rent like a bailiff and said opponents talking about him were wasting their breath. The captions are rough, so the rest of the verse is hard to make out.",
+   "The lines in the transcript don't name Fury. Seconds Out's title and description present the track as a diss aimed at him ahead of their fight. Joshua gave no release date for the song.",
+   "Why it matters: Fight week is turning into a war of words as well as a prediction contest, and Joshua is playing his own mind game before the first bell."
+  ],
+  "id": "joshua-previews-diss-track-aimed-at-fury-days-before-fight-6cxwsi",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=6CxWSIkonnA&t=267s",
+  "clip": "https://www.youtube.com/watch?v=6CxWSIkonnA",
+  "vid": "6CxWSIkonnA",
+  "published": "2026-12-07T19:56:49.525548Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Parker Predicts Fury Knockout Of Joshua In Round Seven Or Eight",
+  "sum": "Joseph Parker picks Tyson Fury to stop Anthony Joshua in a two-round window, and says he'll pause camp to be at the fight.",
+  "tags": [
+   "Joseph Parker",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "Tyson is going to win by knockout round seven or round eight.",
+  "who": "Joseph Parker",
+  "ctx": "Interview with DAZN Boxing",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Joseph Parker has picked Tyson Fury to beat Anthony Joshua by knockout, and he has put a round range on it: seven or eight.",
+   "Parker called the fight a great one between two world class fighters and two legends in their own right. He said everyone knows it will deliver.",
+   "Asked if he would take a break from camp to attend, Parker said yes. He said his side will be there, and backed it with “We're going to be there to support Tyson”. He added that both men have followings well beyond boxing, so he expects the general public to be watching.",
+   "Why it matters: Parker is another fighter picking Fury, and he is more specific than most about how and when it ends. The schedule lists Parker's own fight against Daniel Dubois on January 30, so he is doing this in the middle of his own build-up."
+  ],
+  "id": "parker-predicts-fury-knockout-of-joshua-in-round-seven-or-ei-f6j7jf",
+  "src": "DAZN Boxing",
+  "url": "https://www.youtube.com/watch?v=f6j7jfkB4x8&t=11s",
+  "clip": "https://www.youtube.com/watch?v=f6j7jfkB4x8",
+  "vid": "f6j7jfkB4x8",
+  "published": "2026-12-07T19:56:49.525548Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
   "mood": "Respect",
   "h": "Sanchez Says Joshua Still Has Power To Hurt Fury",
   "sum": "Trainer Abel Sanchez, who had Fury in his gym for three weeks, says the big man moves well but questions what's left.",
