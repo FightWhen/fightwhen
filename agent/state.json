@@ -2415,9 +2415,41 @@
   "ng0H-c3Mm2Q",
   "qUnUCbOswE8",
   "hVKzGEssbSo",
-  "uG0vLFggUeg"
+  "uG0vLFggUeg",
+  "WxZVDB8HMDA",
+  "po8fVT-fKJQ",
+  "LNSw5ol4ykk",
+  "Yc0RxIJQ_hU"
  ],
  "pending": [
+  {
+   "fid": "fj",
+   "c": "boxing",
+   "mood": "Bold prediction",
+   "h": "Atlas Picks Fury Over Joshua, Citing Mental Edge And Options",
+   "sum": "Teddy Atlas backs Fury but warns against going crazy. He says both heavyweights are past their prime and share the same technical flaw.",
+   "tags": [
+    "Tyson Fury",
+    "Anthony Joshua",
+    "Teddy Atlas"
+   ],
+   "q": "Fury was always stronger than Joshua mentally. I don't care what the British fans that love him.",
+   "who": "Teddy Atlas, Boxing Hall of Famer and analyst",
+   "ctx": "Fight preview on The Fight with Teddy Atlas podcast",
+   "ev": "FURY VS JOSHUA",
+   "body": [
+    "Atlas picked Tyson Fury to beat Anthony Joshua but said he wouldn't go crazy on it. He compared the fight to Pacquiao-Mayweather, saying it is “happening too late” and that both men are past their prime. He thinks that could still produce a slugfest, because their hearts and characters remain even though their reflexes are fading.",
+    "His case for Fury is options. Atlas says Fury can box a little, can fight in the trenches, and can still move, though not consistently at his age. He also says Fury has never been knocked out, but that a lot was taken out of him in the Wilder fights and the Usyk fights.",
+    "Joshua's problem, Atlas says, is more mental than physical, given that he has been knocked out. His route to victory is the right hand. He needs to back Fury up behind the jab and set the table or a trap, while staying in control himself. Atlas adds that both men go straight back and get hit by right hands, so the question is who capitalizes. “I'm going with Fury.”",
+    "Why it matters: Atlas sees two fading heavyweights with the same flaw, so the fight comes down to who has more left. He thinks that is Fury, and he rates Joshua's power as the one thing that could change it."
+   ],
+   "id": "atlas-picks-fury-over-joshua-citing-mental-edge-and-options-lnsw5o",
+   "src": "THE FIGHT with Teddy Atlas",
+   "url": "https://www.youtube.com/watch?v=LNSw5ol4ykk&t=2668s",
+   "clip": "https://www.youtube.com/watch?v=LNSw5ol4ykk",
+   "vid": "LNSw5ol4ykk",
+   "published": "2026-12-07T14:56:57.293123Z"
+  },
   {
    "fid": "fj",
    "c": "boxing",
@@ -2538,7 +2570,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-07T13:52:48.775644Z",
+ "last_full_run": "2026-12-07T14:56:57.293123Z",
  "last_search": "2026-12-07T11:10:26.176733Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
@@ -2618,6 +2650,7 @@
   "brief-damian-pinas-gets-ufc-335-replacement-d1b639",
   "brief-david-benavidez-signs-deal-to-co-promote-his-fights-with-pbc-db5d0f",
   "brief-demetrious-johnson-books-return-against-merab-dvalishvili-53a8e1",
+  "brief-demetrious-johnson-says-israel-adesanya-can-keep-fighting-af-e578f8",
   "brief-filip-hrgovic-wants-20-million-to-beat-anthony-joshua-49e10d",
   "brief-former-heavyweight-champion-calls-out-anthony-joshua-for-rem-97bd06",
   "brief-hitchins-vs-rodriguez-reportedly-headlines-feb-5-zuffa-boxin-60f1c8",
