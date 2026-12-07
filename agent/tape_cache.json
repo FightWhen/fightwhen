@@ -1252,5 +1252,79 @@
   "values": {},
   "conflicts": [],
   "sources": []
+ },
+ "christopher-ewert": {
+  "v": 2,
+  "checked": "2026-12-07",
+  "values": {
+   "dob": "1993-12-06",
+   "height_in": 73.0,
+   "reach_in": 78.0,
+   "country": "CHL",
+   "record": "7-1"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata",
+   "https://www.ufc.com/athlete/christopher-ewert"
+  ]
+ },
+ "chase-hooper": {
+  "v": 2,
+  "checked": "2026-12-07",
+  "values": {
+   "dob": "1999-09-13",
+   "height_in": 73.0,
+   "reach_in": 74.0,
+   "country": "USA"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Chase Hooper",
+   "https://www.ufc.com/athlete/chase-hooper"
+  ]
+ },
+ "chris-padilla": {
+  "v": 2,
+  "checked": "2026-12-07",
+  "values": {
+   "height_in": 69.0,
+   "reach_in": 74.0,
+   "record": "18-6-1"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.ufc.com/athlete/chris-padilla"
+  ]
+ },
+ "chris-gutierrez": {
+  "v": 2,
+  "checked": "2026-12-07",
+  "values": {
+   "dob": "1991-04-22",
+   "height_in": 68.0,
+   "reach_in": 67.0,
+   "country": "USA",
+   "record": "22-7-2"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Chris Gutiérrez"
+  ]
+ },
+ "cody-haddon": {
+  "v": 2,
+  "checked": "2026-12-07",
+  "values": {
+   "height_in": 67.0,
+   "reach_in": 69.0,
+   "country": "AUS"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.ufc.com/athlete/cody-haddon"
+  ]
  }
 }
