@@ -1,5 +1,61 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Harris Picks Joshua And Explains Peter Fury Call He Set Up",
+  "sum": "Matty Harris backs Joshua if he stays confident, says Fury's feet have slowed, and says he set up the Peter Fury and Joshua chat.",
+  "tags": [
+   "Matty Harris",
+   "Anthony Joshua",
+   "Tyson Fury",
+   "Peter Fury"
+  ],
+  "q": "if you had a gun to my head and I had to pick a winner, I'd probably side with Joshua, yeah.",
+  "who": "Matty Harris",
+  "ctx": "Interview with Amir Khan for Seconds Out",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Heavyweight Matty Harris says he would lean towards Joshua, though he stresses he is mostly looking forward to watching as a fan. He says Joshua has all the tools to win, but it depends on how he goes about it. Harris wants to see him confident, on the front foot and letting his hands go.",
+   "Harris says Fury is good at taking away an opponent's confidence, through his showmanship and his talk in the ring. He thinks Fury's feet have slowed and that he has physically deteriorated more than Joshua. Harris also points out that Joshua stayed calm when Fury called him out in the ring after the Povetkin fight.",
+   "Harris also explained the reported contact between Peter Fury and Joshua. He says: “I set them two up to chat to each other.” He says it was about things Joshua wanted to work on, not a plan to beat Tyson, and that Peter was just helping because he is a nice fella. Harris says Peter was never in Joshua's corner before the fight was announced, and refused to say whether they might have worked together.",
+   "Why it matters: Harris lives and trains with Peter Fury, so his read on both men carries some weight. His pick comes with a condition, though: Joshua has to stay confident and keep his hands going."
+  ],
+  "id": "harris-picks-joshua-and-explains-peter-fury-call-he-set-up-wzplzm",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=WZPLZmbLwCU&t=288s",
+  "clip": "https://www.youtube.com/watch?v=WZPLZmbLwCU",
+  "vid": "WZPLZmbLwCU",
+  "published": "2026-12-07T16:01:32.671158Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Fury Predicts Knockout Of Joshua Inside Six Rounds In Cardiff",
+  "sum": "Fury says he'll stop Joshua inside six rounds and claims he has confirmation that a world heavyweight title is on the line.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "you've heard of the rumble in the jungle. This is the rumble in Cardiff.",
+  "who": "Tyson Fury",
+  "ctx": "Interview clip published by Supreme Sports",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Tyson Fury has put a number on it. Asked what round he sees the Anthony Joshua fight ending in, he answered “Inside six, I'd say.” The interviewer filled in \"knockout\", and Fury agreed.",
+   "Fury also says the stakes just went up. He claims “I've just had confirmation that the world heavyweight title is on the line.” In his telling, the winner becomes a three-time heavyweight champion of the world.",
+   "He described Joshua as a huge knockout puncher who is coming for his jaw, and said it's up to him not to let that happen. His plan is to teach Joshua a lesson in the sweet science and take him to school. Fury also rejected the idea that the fight should have happened earlier, saying now is the prime time.",
+   "Why it matters: Fury has now put a round range on his knockout call, and he says a world title is at stake. That raises the pressure on both men heading into Cardiff."
+  ],
+  "id": "fury-predicts-knockout-of-joshua-inside-six-rounds-in-cardif-unsewd",
+  "src": "Supreme Sports",
+  "url": "https://www.youtube.com/watch?v=UNSeWDtAyOg&t=20s",
+  "clip": "https://www.youtube.com/watch?v=UNSeWDtAyOg",
+  "vid": "UNSeWDtAyOg",
+  "published": "2026-12-07T16:01:32.671158Z"
+ },
+ {
   "fid": null,
   "c": "ufc",
   "mood": "Result",
