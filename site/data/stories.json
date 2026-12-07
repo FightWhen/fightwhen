@@ -2,6 +2,34 @@
  {
   "fid": "fj",
   "c": "boxing",
+  "mood": "Bad intentions",
+  "h": "Fury Says He's Going After Joshua From Round One",
+  "sum": "Fury says he won't ease into the Joshua fight and wants it ended fast. He also questions how well Joshua takes a punch.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua",
+   "Sugar Hill Steward"
+  ],
+  "q": "Let's get him out of there nice and quick and let's go straight to the bar.",
+  "who": "Tyson Fury",
+  "ctx": "Interview clip shown in a Fury vs Joshua camp preview video",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Tyson Fury says he will come forward from the opening bell against Anthony Joshua. Asked about his approach, he said he is going after Joshua from round one.",
+   "Fury said the plan came from his trainer, Sugar Hill Steward, who told him not to mess around and to end it early. The narration of the clip describes the message as: stop overcomplicating things and get the job done.",
+   "Fury also took a shot at Joshua's durability. He said all heavyweights carry a puncher's chance, but added that “Joshua's never been slated as the guy with an Oliver McCall chin.” He said Joshua has been “pretty gun shy” since the Andy Ruiz loss.",
+   "Why it matters: Fury is promising pressure and an early finish, not a cautious boxing match. If Joshua's power and chin are the story of the night, Fury is saying he plans to test both from the first round."
+  ],
+  "id": "fury-says-he-s-going-after-joshua-from-round-one-di9ilj",
+  "src": "Punch Fighting Arena",
+  "url": "https://www.youtube.com/watch?v=DI9IljkwbWU&t=475s",
+  "clip": "https://www.youtube.com/watch?v=DI9IljkwbWU",
+  "vid": "DI9IljkwbWU",
+  "published": "2026-12-07T06:49:00.898248Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
   "mood": "Bold prediction",
   "h": "Benavidez Predicts Knockout In Fury vs Joshua, Won't Pick Winner",
   "sum": "Benavidez thinks Fury vs Joshua won't reach the scorecards. He says both men can hurt each other, so someone is getting knocked out.",
