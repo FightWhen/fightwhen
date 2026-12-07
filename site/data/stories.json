@@ -1,5 +1,33 @@
 [
  {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Result",
+  "h": "Demetrious Johnson Says Israel Adesanya Can Keep Fighting After Loss",
+  "sum": "MMA Fighting reports Israel Adesanya lost a unanimous decision to Roman Kopylov at UFC Saudi Arabia, his fifth straight defeat.",
+  "tags": [
+   "Israel Adesanya",
+   "Roman Kopylov",
+   "Demetrious Johnson",
+   "UFC Saudi Arabia"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "MMA Fighting reports that Israel Adesanya lost a unanimous decision to Roman Kopylov in the main event of UFC Saudi Arabia on Saturday. It is Adesanya's fifth consecutive loss, and he was hit repeatedly by Kopylov, who took the fight on short notice.",
+   "The outlet says many fans have called for Adesanya to retire. Demetrious Johnson, a friend of Adesanya, said on his YouTube channel that the loss was hard to watch and that Adesanya can keep competing if he wants to.",
+   "Johnson also praised Kopylov, noting that he took the bout on three days' notice and made weight, and that he was able to score takedowns against Adesanya."
+  ],
+  "id": "brief-demetrious-johnson-says-israel-adesanya-can-keep-fighting-af-e578f8",
+  "src": "MMA Fighting",
+  "url": "https://www.mmafighting.com/ufc/523976/morning-report-demetrious-johnson-admits-it-was-hard-to-watch-israel-adesanya-lose-but-will-support-him-if-he-keeps-fighting",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-07T13:53:26Z"
+ },
+ {
   "fid": "fj",
   "c": "boxing",
   "mood": "Bold prediction",
