@@ -2476,9 +2476,45 @@
   "9DC38WLsCrA",
   "__U_hIE4twU",
   "fYUKmlMu6BY",
-  "6TRD7O1v3jw"
+  "6TRD7O1v3jw",
+  "kfMY1Bkml88",
+  "P05VonPTS4E",
+  "yK5f3n5reio",
+  "VKaOpCE1lLs",
+  "5I0UhJ1Qojk",
+  "KxVegwYiwTM"
  ],
- "pending": [],
+ "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Bold prediction",
+   "h": "Tiger Johnson Warns Haney That Paro Is Being Underrated",
+   "sum": "Tiger Johnson says Liam Paro is a fighter people sleep on and will test Devin Haney. He also says he wants Brian Norman in 2027.",
+   "tags": [
+    "Tiger Johnson",
+    "Liam Paro",
+    "Devin Haney",
+    "Brian Norman"
+   ],
+   "q": "he's going to give Devin a better fight than what people think.",
+   "who": "Tiger Johnson",
+   "ctx": "Interview with FightHype",
+   "ev": "HANEY VS PARO",
+   "body": [
+    "Welterweight contender Tiger Johnson says Liam Paro is being underrated heading into his fight with Devin Haney. Asked about Paro's strengths, Johnson said Paro can fight and called him “a fighter that people sleeps on”.",
+    "Johnson fights on December 19 against Julio Luna, which he called a great way to end the year. He expects Luna to be awkward, tall and lanky, and to try to make it an ugly fight. He said he'd played down the noise around Haney's team, saying “I'm locked in” and that his focus is Luna. He also said a photo of him and Paro in the gym was two or three years old.",
+    "He also looked ahead to Brian Norman. Johnson said both men are ranked in the top 10 and that he doesn't see why the fight couldn't be made in 2027. “I'd love to share the ring with Norman,” he said, adding that fans would love to see it. He hopes a strong showing against Luna leads to bigger fights and a world title shot.",
+    "Why it matters: Johnson has trained alongside Paro in the past, so his read on Haney's opponent carries some weight. His interest in Norman also puts a 2027 welterweight matchup on the table if both win on December 19."
+   ],
+   "id": "tiger-johnson-warns-haney-that-paro-is-being-underrated-kfmy1b",
+   "src": "FightHype",
+   "url": "https://www.youtube.com/watch?v=kfMY1Bkml88&t=403s",
+   "clip": "https://www.youtube.com/watch?v=kfMY1Bkml88",
+   "vid": "kfMY1Bkml88",
+   "published": "2026-12-07T18:23:00.834418Z"
+  }
+ ],
  "channel_ids": {
   "EsNews Boxing (Elie Seckbach)": "UCI-Oq7oFGakzSzHFlTtsUsQ",
   "iFL TV": "UCdl_gZZR6BtKi45eHFGAduw",
@@ -2513,7 +2549,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-07T17:15:20.553633Z",
+ "last_full_run": "2026-12-07T18:23:00.834418Z",
  "last_search": "2026-12-07T16:01:32.671158Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
@@ -2697,6 +2733,7 @@
   "kraus-says-whitaker-isn-t-ready-and-vows-to-knock-him-out-_is5li",
   "lara-stands-by-calling-tszyu-a-basic-fighter-agj4i_",
   "liddard-picks-fury-over-joshua-says-style-suits-older-man-6srri9",
+  "lopes-isn-t-scared-of-oliveira-s-ground-game-at-ufc-335-kxvegw",
   "lopes-tells-yair-rodriguez-to-stop-canceling-fights-kxl3kj",
   "lopes-wants-war",
   "luna-fires-back-at-topuria-over-dislocated-shoulder-claims-6fwu--",
@@ -2778,6 +2815,7 @@
   "result-2026-11-27-andy-cruz-artur-subkhankulov-andy-cruz-artur-subkhankulov",
   "result-2026-11-28-agit-kabayel-nelson-hysa-agit-kabayel-nelson-hysa",
   "result-2026-12-05-walker-rocha-walker-rocha",
+  "result-ben-david-benavidez-michal-cieslak",
   "richman-believes-he-can-put-pague-away-in-hershey-main-event-g36pne",
   "richman-sees-pague-fight-ending-in-stoppage-or-decision-rlhybt",
   "rodriguez-insists-lopes-fight-must-happen-won-t-change-mind-v6zfvi",
@@ -2794,6 +2832,7 @@
   "sanchez-calls-usyk-move-down-to-face-benavidez-foolish-mkt7bd",
   "sanchez-says-de-la-hoya-and-marquez-are-jealous-of-canelo-tz_lxi",
   "sanchez-says-haney-thinks-he-s-bigger-than-boxing-over-vada-zv_rgc",
+  "sanchez-says-joshua-still-has-power-to-hurt-fury-p05von",
   "santos-vows-to-knock-out-abdullaev-and-prove-dana-wrong-t6p0iz",
   "sauerland-offers-hearn-and-white-10-million-each-to-fight-fnz0l_",
   "sauerland-will-call-froch-if-kessler-wants-trilogy-fight-2kaqh3",

@@ -1,5 +1,60 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Sanchez Says Joshua Still Has Power To Hurt Fury",
+  "sum": "Trainer Abel Sanchez, who had Fury in his gym for three weeks, says the big man moves well but questions what's left.",
+  "tags": [
+   "Abel Sanchez",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "Fury's a strange cat, man. I had him in my gym for about 3 weeks.",
+  "who": "Abel Sanchez, trainer",
+  "ctx": "Interview with FightHype's Frankie Martinez",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Trainer Abel Sanchez called Fury vs Joshua a good fight between two men who are not at the peak of their careers. He believes Joshua still has the punching power to hurt Fury.",
+   "Sanchez said he had Fury in his gym for about three weeks and saw a fighter who “moves exceptionally well for a big man”. He still has questions about how much Fury has left and whether he can handle Joshua's power. He added that fans will find out how much Joshua has left too.",
+   "Sanchez also said his own fighter, Philip, would take on the winner. Frank Warren's side would pick the opponent, and Sanchez said “I think that when you're a champion, you can't be choosy.” Philip's next fight is expected in late February or early March against mandatory challenger Frank Sanchez. The venue isn't set, though Croatia has been discussed.",
+   "Why it matters: A trainer who has watched Fury up close thinks his movement is still elite but doubts his durability against Joshua's power. A heavyweight champion's camp is also already lining up for the winner."
+  ],
+  "id": "sanchez-says-joshua-still-has-power-to-hurt-fury-p05von",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=P05VonPTS4E&t=234s",
+  "clip": "https://www.youtube.com/watch?v=P05VonPTS4E",
+  "vid": "P05VonPTS4E",
+  "published": "2026-12-07T18:23:00.834418Z"
+ },
+ {
+  "fid": "ufc335",
+  "c": "ufc",
+  "mood": "Calm before the storm",
+  "h": "Lopes Isn't Scared Of Oliveira's Ground Game At UFC 335",
+  "sum": "Diego Lopes shrugs off reports of an Oliveira cut and dental surgery, says he's confident on the mat, and promises a real BMF fight.",
+  "tags": [
+   "Diego Lopes",
+   "Charles Oliveira"
+  ],
+  "q": "I can make this fight like a real BMF in standing or in the ground.",
+  "who": "Diego Lopes",
+  "ctx": "Pre-fight interview with MMA Junkie",
+  "ev": "OLIVEIRA VS LOPES",
+  "body": [
+   "Asked about reports that Charles Oliveira has a cut above his eye and has had dental surgery, Lopes said it has been a lot of news in two days. He said he doesn't know what happened and that the UFC hasn't told him anything, so he assumes everything is fine.",
+   "Lopes said he hopes Oliveira is healthy and able to make “a great fight for everyone.” He also said his nutrition coach reacted to news of the BMF fight by telling him it's time to make the BMF great again.",
+   "On the ground game, Lopes said he believes his skills let him fight Oliveira there, and that he defends and attacks well on the mat. “I don't scare about that.” He said he can make it a real BMF fight whether it stays standing or goes to the floor.",
+   "Why it matters: Oliveira's cut and dental work are the kind of last-week concerns that can threaten a main event. Lopes is saying he isn't bothered by them and has no fear of Oliveira's grappling."
+  ],
+  "id": "lopes-isn-t-scared-of-oliveira-s-ground-game-at-ufc-335-kxvegw",
+  "src": "MMA Junkie",
+  "url": "https://www.youtube.com/watch?v=KxVegwYiwTM&t=73s",
+  "clip": "https://www.youtube.com/watch?v=KxVegwYiwTM",
+  "vid": "KxVegwYiwTM",
+  "published": "2026-12-07T18:23:00.834418Z"
+ },
+ {
   "fid": "ben",
   "c": "boxing",
   "mood": "Result",
