@@ -1,5 +1,30 @@
 [
  {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Benavidez Stops Cieślak in Round 3",
+  "sum": "David Benavidez beat Michał Cieślak by TKO in round 3.",
+  "tags": [
+   "David Benavidez",
+   "Michał Cieślak"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "DAVID BENAVIDEZ VS MICHAŁ CI",
+  "body": [
+   "David Benavidez beat Michał Cieślak by TKO in round 3 on Saturday, December 5 at Desert Diamond Arena, Glendale, AZ.",
+   "The bout: Cruiserweight, WBA, WBO and WBC titles."
+  ],
+  "id": "result-ben-david-benavidez-michal-cieslak",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "result",
+  "published": "2026-12-07T17:16:21Z"
+ },
+ {
   "fid": "fj",
   "c": "boxing",
   "mood": "Bold prediction",
