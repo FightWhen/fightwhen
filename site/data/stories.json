@@ -2,6 +2,35 @@
  {
   "fid": "fj",
   "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Harvey Picks Joshua Over Fury, Expects Early Finish Or War",
+  "sum": "Joshua's former manager backs his old fighter to win and expects either a spectacular early finish or a brutal war. He also says AJ may not retire.",
+  "tags": [
+   "Anthony Joshua",
+   "Tyson Fury",
+   "Will Harvey"
+  ],
+  "q": "It's either I think going to be over in four rounds spectacularly.",
+  "who": "Will Harvey, former manager of Anthony Joshua",
+  "ctx": "Interview with Amir Khan for Seconds Out",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Will Harvey, who used to manage Anthony Joshua, says he is \"team AJ all the way\" and predicts a Joshua win over Tyson Fury next week. He also expects a fantastic fight, because he thinks both men are no longer quite at their best.",
+   "Harvey sees two ways it can go. He thinks it will either be over inside four rounds, or turn into a war if it goes past that.",
+   "On Joshua's approach, Harvey admits he hasn't been around AJ for a year or two. But he has spoken to Eddie, who he says thinks Joshua has to make it rough early, try to sit on Fury's chest and use some rough-house tactics.",
+   "Asked about retirement, Harvey says this is the fight Joshua has always wanted. If AJ wins, he says, “you retire as world champion, that's for me quite a nice way of of tying a ribbon on on on a fantastic career.” But he adds, “I wouldn't be surprised if we see him fight again to be honest.”",
+   "Why it matters: Harvey is a former insider, so his read on Joshua's mindset and future adds context to a fight that could decide whether AJ walks away or carries on."
+  ],
+  "id": "harvey-picks-joshua-over-fury-expects-early-finish-or-war-bhjepq",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=bHjEpQovYT0&t=220s",
+  "clip": "https://www.youtube.com/watch?v=bHjEpQovYT0",
+  "vid": "bHjEpQovYT0",
+  "published": "2026-12-07T09:57:31.475155Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
   "mood": "Bad intentions",
   "h": "Fury Says He's Going After Joshua From Round One",
   "sum": "Fury says he won't ease into the Joshua fight and wants it ended fast. He also questions how well Joshua takes a punch.",
