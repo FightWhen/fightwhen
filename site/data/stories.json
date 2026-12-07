@@ -1,5 +1,33 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Benavidez Predicts Knockout In Fury vs Joshua, Won't Pick Winner",
+  "sum": "Benavidez thinks Fury vs Joshua won't reach the scorecards. He says both men can hurt each other, so someone is getting knocked out.",
+  "tags": [
+   "Benavidez",
+   "Fury",
+   "Joshua"
+  ],
+  "q": "I think that fight is gonna end in a knockout I don't know from who but I think it's gonna be a knockout",
+  "who": "David Benavidez",
+  "ctx": "Short interview clip posted by Double Coverage Clips",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "David Benavidez was asked for his thoughts on Tyson Fury vs Anthony Joshua. He called it a great fight and the best one to make for both men right now.",
+   "His reasoning is that both fighters have been hurt, have been down and have been in trouble before. In his view that makes the fight more interesting, because either man could be knocked out. He said “they both have the power to do it”.",
+   "He wouldn't pick a winner, only a finish. He said the fight will end in a knockout but he doesn't know who will land it, and that “someone's going to sleep”.",
+   "Why it matters: Benavidez, a fellow boxer, sees no decision coming in a fight many fans expect to be tactical, and he thinks both heavyweights are at risk of being stopped."
+  ],
+  "id": "benavidez-predicts-knockout-in-fury-vs-joshua-won-t-pick-win-tiv22r",
+  "src": "DOUBLE COVERAGE CLIPS",
+  "url": "https://www.youtube.com/watch?v=TIV22rbc6eI&t=17s",
+  "clip": "https://www.youtube.com/watch?v=TIV22rbc6eI",
+  "vid": "TIV22rbc6eI",
+  "published": "2026-12-07T01:55:34.952188Z"
+ },
+ {
   "fid": "ben",
   "c": "boxing",
   "mood": "Result",
