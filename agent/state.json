@@ -2735,9 +2735,49 @@
   "-BDzS60g3mw",
   "tXk4RbMDyKM",
   "_wrUkLBSTrk",
-  "OtnjbmqneiI"
+  "OtnjbmqneiI",
+  "6uq4Z4Ck9MI",
+  "i_T7-V1N0KA",
+  "GYjRZ_Ftl5E",
+  "CwL6flrEISQ",
+  "67MScAsmH9w",
+  "Ghx-mXOHNXM",
+  "FWaa-Mdt0wY",
+  "1GcDeIYaj0Y",
+  "8VBhuXCujpM",
+  "fV6--8fvSlo",
+  "pwSa4pYFZAI",
+  "3GoXoytU5qQ"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Result",
+   "h": "Atlas Backs Ortiz's Win Over Mendoza But Calls Him One Dimensional",
+   "sum": "Teddy Atlas says Vergil Ortiz Jr. deserved the majority decision in his middleweight debut, but he wants to see more variety from him.",
+   "tags": [
+    "Vergil Ortiz Jr.",
+    "Brian Mendoza",
+    "Teddy Atlas"
+   ],
+   "q": "He dominated in the area that matters most in professional boxing, the harder more substantial consequential punches.",
+   "who": "Teddy Atlas",
+   "ctx": "Post-fight breakdown on The Fight with Teddy Atlas",
+   "ev": "ORTIZ VS MENDOZA",
+   "body": [
+    "Vergil Ortiz Jr. won a majority decision over late replacement Brian Mendoza in his middleweight debut. It was his first fight in 13 months and his first since moving up from 154 pounds. Mendoza stepped in for the injured Keith Thurman.",
+    "Atlas had no doubt Ortiz won. He said Ortiz took over from the middle of the fight and landed the heavier shots, though Mendoza stayed competitive, hung in there and showed heart. He also joked about where the judges come from, saying he didn't know how one judge had it for Mendoza.",
+    "Atlas credited Mendoza and his team for picking the right fight plan. He said he loves Ortiz and trainer Robert Garcia's approach, but warned that “he can be one dimensional”. He wants Ortiz to feint and slide to the side more, and said “he needs to use the jab” to get in behind it.",
+    "Why it matters: Ortiz has his first win at middleweight, but Atlas's critique shows what he thinks needs fixing as Ortiz works his way through a new division."
+   ],
+   "id": "atlas-backs-ortiz-s-win-over-mendoza-but-calls-him-one-dimen-i_t7-v",
+   "src": "THE FIGHT with Teddy Atlas",
+   "url": "https://www.youtube.com/watch?v=i_T7-V1N0KA&t=125s",
+   "clip": "https://www.youtube.com/watch?v=i_T7-V1N0KA",
+   "vid": "i_T7-V1N0KA",
+   "published": "2026-12-08T15:36:48.210618Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -2858,7 +2898,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-08T14:28:59.886780Z",
+ "last_full_run": "2026-12-08T15:36:48.210618Z",
  "last_search": "2026-12-08T11:55:29.662727Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
@@ -3064,6 +3104,7 @@
   "luna-fires-back-at-topuria-over-dislocated-shoulder-claims-6fwu--",
   "makhmudov-picks-fury-over-joshua-calls-him-smart-but-crazy-8-kn3u",
   "martin-wants-serrano-to-break-her-ko-record-in-farewell-figh-21xbvz",
+  "matt-brown-says-bareman-was-right-about-adesanya-walking-awa-8vbhux",
   "matty-harris-teases-big-announcement-after-stunning-denmark--5hryme",
   "mcguigan-backs-howard-foster-as-referee-for-fury-vs-joshua-yqjjmt",
   "mcguigan-goes-back-to-joshua-predicts-stoppage-in-six-to-nin-jhfzos",
