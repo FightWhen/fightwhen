@@ -2,6 +2,89 @@
  {
   "fid": "fj",
   "c": "boxing",
+  "mood": "Defiant",
+  "h": "Fury Waves Off Hearn Sparring Claims And Rejects Punch Machine",
+  "sum": "Fury answers Eddie Hearn on the sparring knockdown rumours and the ring-walk punch machine, then says a straight right will finish Joshua.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua",
+   "Eddie Hearn"
+  ],
+  "q": "I'm not in a punch machine. Why would I do that and break my hand before a massive fight and not get paid?",
+  "who": "Tyson Fury",
+  "ctx": "Fight week interview with The Ring Magazine",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Tyson Fury has hit back at Eddie Hearn's recent comments. He was asked about Hearn saying a punch machine should decide the ring walks, and that Joshua was willing while Fury's side was less keen. Fury made clear he wants no part of it.",
+   "On the rumours that he was dropped twice in sparring, Fury said Hearn can say what he wants. He pointed out that Hearn left out one detail from camp: “He forgot I had barbecues over there as well.” He also said he had heard Joshua had been dropped a few times, and that he had heard he was injured, too.",
+   "Fury said outside opinions don't count and the fight is a battle of wills between two men. Asked how it ends, he said he will knock Joshua out. He picked the finish too: “straight right, straight down the pipe.”",
+   "Why it matters: The war of words around Fury's camp and the sparring claims has run all fight week. Fury has now answered it himself and put a specific finish on the table for Friday night in Cardiff, live on Netflix."
+  ],
+  "id": "fury-waves-off-hearn-sparring-claims-and-rejects-punch-machi-6ufqsc",
+  "src": "The Ring Magazine",
+  "url": "https://www.youtube.com/watch?v=6uFQSCH7piw&t=666s",
+  "clip": "https://www.youtube.com/watch?v=6uFQSCH7piw",
+  "vid": "6uFQSCH7piw",
+  "published": "2026-12-08T07:05:45.762122Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Fury Open To Joshua Trilogy And Eyes Kabayel Unification Next",
+  "sum": "Fury says he's happy to fight Joshua again and again. He names Agit Kabayel as his unification target once Joshua is out of the way.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua",
+   "Agit Kabayel"
+  ],
+  "q": "I won't mind a trilogy with old Joshua.",
+  "who": "Tyson Fury",
+  "ctx": "Fight week interview with Queensberry Promotions",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Asked whether this weekend draws a line under the Fury-Joshua rivalry, Fury said \"not necessarily\" and made clear he is happy to run it back. He called them the two biggest draws in boxing history and said people have waited ten years for this fight.",
+   "He pushed the idea well past a third fight, saying “Let's do it three, four, five times” and listing possible venues: Wales, England, Scotland, Ireland, then Europe, America, Australia and Asia. His argument is that two stars this big could get paid for every one of them.",
+   "Looking beyond Joshua, Fury said this is his third fight of the year and that he has another one lined up for the first quarter of 2027 under the agreement with the Saudis. He then wants to unify, and named Agit Kabayel as the target because “everyone doesn't want to fight Agit Kabayel.” He called Kabayel a friend but a dangerous man, and said he'd get past Joshua first.",
+   "Why it matters: Fury is already talking about more Joshua fights and a unification bout with Kabayel, so a win on the night could set up his next year. It also shows he sees Joshua as a long-term business partner, not a one-off opponent."
+  ],
+  "id": "fury-open-to-joshua-trilogy-and-eyes-kabayel-unification-nex-adx7cr",
+  "src": "Queensberry Promotions",
+  "url": "https://www.youtube.com/watch?v=AdX7CrJIOsE&t=572s",
+  "clip": "https://www.youtube.com/watch?v=AdX7CrJIOsE",
+  "vid": "AdX7CrJIOsE",
+  "published": "2026-12-08T07:05:45.762122Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Joshua Says He Must Knock Fury Out, Calls UK Fight Bigger Legacy",
+  "sum": "Asked how he wins, Joshua says he has to knock Fury out. He also shrugs off sparring rumours and puts bringing the fight to Britain above beating Fury.",
+  "tags": [
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "and bringing this fight to the UK for me that's bigger legacy than beating Tyson Fury.",
+  "who": "Anthony Joshua",
+  "ctx": "Fight week interview with talkSPORT Boxing's Spencer Oliver",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Asked to tell the camera how he wins, Joshua kept it simple. “There's only one way to do it. I got to knock the guy out.” That is his plan for the WBA heavyweight title fight in Cardiff.",
+   "Oliver brought up the fight-week rumours, including the sparring stories involving Fury. Joshua wasn't interested. He said his job is to be prepared and that “they will be revealed on fight night.” He called his own camp difficult but good, and said the challenges had brought the best out of him.",
+   "On ring walks, Joshua said he does care about going first, but only because of the weather. He wants to be warm and pumped for the first bell, and says ego and bragging rights don't come into it. Oliver said it was heavily rumoured that the walk order is in the contract. Joshua said “I think it makes sense.”",
+   "Why it matters: Joshua is telling fans plainly that he is chasing a knockout rather than a points win. He also says that taking the fight to Britain means more to him than the win, a sign of how he is framing the occasion."
+  ],
+  "id": "joshua-says-he-must-knock-fury-out-calls-uk-fight-bigger-leg-efyeuy",
+  "src": "talkSPORT Boxing",
+  "url": "https://www.youtube.com/watch?v=eFYeuYBU268&t=587s",
+  "clip": "https://www.youtube.com/watch?v=eFYeuYBU268",
+  "vid": "eFYeuYBU268",
+  "published": "2026-12-08T07:05:45.762122Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
   "mood": "Bold prediction",
   "h": "Bradley Says Joshua Must Knock Out Fury Or Struggle",
   "sum": "Timothy Bradley thinks Joshua has one route to victory against Fury, a knockout, and warns Fury's mental edge will take over if it doesn't come.",
