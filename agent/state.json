@@ -2798,9 +2798,84 @@
   "bPzXFD38oSY",
   "PqE05a5X_Uk",
   "R3jCWfluThg",
-  "KvvCH7gTfzg"
+  "KvvCH7gTfzg",
+  "jboI8eXhzGc",
+  "4kptS0hUeDQ",
+  "YFQ_ywNOpRk",
+  "crcGLItddkA",
+  "lQNR5hkxQJA",
+  "U0RqySfCAKI",
+  "7h1UyVal9x4",
+  "MmKJPrLR2fw",
+  "oZyk66ztZS4",
+  "MmQuImEcmpo",
+  "-9MkJGKxsdw",
+  "262EP0yJ458",
+  "5b6_J7Jsl2g",
+  "tPQkV-1goDE",
+  "vdqL-OeEh5w",
+  "Bxz3Ecr1SEE",
+  "6abbEtjDSTs",
+  "qgTe6u_NVfY"
  ],
  "pending": [
+  {
+   "fid": "fj",
+   "c": "boxing",
+   "mood": "Defiant",
+   "h": "Bakole Won't Say Who Promotes Him As Wilder Fight Nears",
+   "sum": "Bakole says promoter problems left him without fight dates, stays silent on his future and picks Fury over Joshua.",
+   "tags": [
+    "Martin Bakole",
+    "Deontay Wilder",
+    "Tyson Fury"
+   ],
+   "q": "I don't want to talk about Zurdo. I don't want to talk about Ben Shalom with Boxxer.",
+   "who": "Martin Bakole",
+   "ctx": "Fight week interview with iFL TV",
+   "ev": "WILDER VS BAKOLE",
+   "body": [
+    "Bakole says a year of waiting for a fight date left him frustrated. He argues critics like Tony Bellew have promoters and schedules, while he had neither and was left wondering when he would next fight. He says he had to look for other ways to feed his family.",
+    "He says the problems with his promoter are the reason he is not fighting more often in the UK, and that this is his first big UK fight. In his words: “I was having big issues with the promoter.”",
+    "Asked directly whether he is still with Ben Shalom and Boxxer or is now a Zurdo fighter, he said “I don't know” and that fans will find out after the fight. He said he is focused on Wilder and does not want distractions. Asked what version of Wilder he expects, he said “I'm expecting the Bomb Squad” and that he does not want a fighter who runs. For the main event, he picked Fury: “It's Tyson Fury”.",
+    "Why it matters: Bakole's promotional future looks unsettled going into the biggest night of his career. A win over Wilder could change his position fast."
+   ],
+   "id": "bakole-won-t-say-who-promotes-him-as-wilder-fight-nears-4kpts0",
+   "src": "iFL TV",
+   "url": "https://www.youtube.com/watch?v=4kptS0hUeDQ&t=323s",
+   "clip": "https://www.youtube.com/watch?v=4kptS0hUeDQ",
+   "vid": "4kptS0hUeDQ",
+   "published": "2026-12-08T18:36:48.978559Z"
+  },
+  {
+   "fid": "fj",
+   "c": "boxing",
+   "mood": "Defiant",
+   "h": "Wilder Says He Tried To Make Joshua Fight Happen",
+   "sum": "Wilder says he made a real effort to land a Joshua fight, isn't holding his breath, and promises fireworks against Bakole on Friday.",
+   "tags": [
+    "Deontay Wilder",
+    "Martin Bakole",
+    "Anthony Joshua",
+    "Tyson Fury"
+   ],
+   "q": "at the end of the day they know and I know what really happened. I actually tried to make it happen.",
+   "who": "Deontay Wilder",
+   "ctx": "Media interview ahead of his Bakole fight in Cologne",
+   "ev": "WILDER VS BAKOLE",
+   "body": [
+    "Deontay Wilder was asked whether a fight with Anthony Joshua can still happen after he faces Martin Bakole this weekend. He said he doesn't know and isn't holding his breath. He claims he tried to make it happen and even lowballed it.",
+    "Wilder said he has told the story many times and can live with the fight never happening. “I'm not going to cry over spilled milk,” he said. He called it a possible “fans fantasy fights that never happen” type of bout, though he added it could still happen.",
+    "On Friday's fight, Wilder promised a big \"bada boom\" and said fans will be on the edge of their seats because nobody knows when it's coming. He said he is still in the heavyweight division and won't force a fight with the Fury-Joshua winner. Asked about Fury being dropped in sparring, he said sparring is different from a real fight.",
+    "Why it matters: Wilder's Joshua chase has been a long-running storyline, and he is now openly shrugging it off. His focus is on Bakole, and any bigger fight depends on what happens after Friday."
+   ],
+   "id": "wilder-says-he-tried-to-make-joshua-fight-happen-yfq_yw",
+   "src": "Seconds Out",
+   "url": "https://www.youtube.com/watch?v=YFQ_ywNOpRk&t=137s",
+   "clip": "https://www.youtube.com/watch?v=YFQ_ywNOpRk",
+   "vid": "YFQ_ywNOpRk",
+   "published": "2026-12-08T18:36:48.978559Z"
+  },
   {
    "fid": null,
    "c": "boxing",
@@ -2949,7 +3024,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-08T16:45:01.448970Z",
+ "last_full_run": "2026-12-08T18:36:48.978559Z",
  "last_search": "2026-12-08T16:45:01.448970Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
@@ -3132,6 +3207,7 @@
   "joshua-dismisses-fury-sparring-drop-talk-and-promises-war-5e1m6_",
   "joshua-previews-diss-track-aimed-at-fury-days-before-fight-6cxwsi",
   "joshua-rules-out-retirement-even-if-he-knocks-out-fury-2b-spn",
+  "joshua-s-first-coach-says-aj-will-be-first-to-ko-fury-crcgli",
   "joshua-says-fury-left-sparring-session-with-a-black-eye-mkiev3",
   "joshua-says-he-must-knock-fury-out-calls-uk-fight-bigger-leg-efyeuy",
   "juarez-promises-to-embarrass-vargas-in-one-sided-beatdown-b5ru77",
@@ -3291,6 +3367,7 @@
   "tszyu-outpoints-tough-valenzuela-amid-boos-over-wide-scoreca-d7pxat",
   "valenzuela-plans-to-test-azim-s-chin-on-friday-night-nvqt5k",
   "valenzuela-says-azim-has-never-faced-a-boxer-who-moves-4wuak1",
+  "vanhouter-would-have-fought-wilder-picks-bakole-to-win-6abbet",
   "vargas-doubles-down-on-crushing-juarez-s-dreams-2hbwy-",
   "vargas-downplays-garcia-beef-calls-fight-one-of-the-best-to--28jkhd",
   "vargas-jr-predicts-knockout-in-ryan-vs-teofimo-backs-teo-q4usxr",
