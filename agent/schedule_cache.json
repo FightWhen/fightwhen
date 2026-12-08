@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-08T01:44:31.996319+00:00",
+ "_last_full_run": "2026-12-08T03:23:51.739476+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -769,9 +769,101 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "card:UFC 335": {
-  "fp": "413157c92fec1a5c",
-  "bouts": [],
-  "checked": "2026-12-08T00:14:19.722091+00:00"
+  "fp": "68af0c79fbc91215",
+  "bouts": [
+   {
+    "a": "Charles Oliveira",
+    "b": "Diego Lopes",
+    "weight": "Lightweight",
+    "title": true,
+    "sec": "Main card"
+   },
+   {
+    "a": "Alex Pereira",
+    "b": "Sergei Pavlovich",
+    "weight": "Heavyweight",
+    "title": false,
+    "sec": "Main card"
+   },
+   {
+    "a": "Brandon Moreno",
+    "b": "Charles Johnson",
+    "weight": "Flyweight",
+    "title": false,
+    "sec": "Main card"
+   },
+   {
+    "a": "King Green",
+    "b": "Jared Gordon",
+    "weight": "Catchweight (165 lbs)",
+    "title": false,
+    "sec": "Main card"
+   },
+   {
+    "a": "Damian Pinas",
+    "b": "Christopher Ewert",
+    "weight": "Light Heavyweight",
+    "title": false,
+    "sec": "Main card"
+   },
+   {
+    "a": "Kyler Phillips",
+    "b": "Ethyn Ewing",
+    "weight": "Bantamweight",
+    "title": false,
+    "sec": "Prelims"
+   },
+   {
+    "a": "Chase Hooper",
+    "b": "Chris Padilla",
+    "weight": "Lightweight",
+    "title": false,
+    "sec": "Prelims"
+   },
+   {
+    "a": "Chris Gutiérrez",
+    "b": "Cody Haddon",
+    "weight": "Bantamweight",
+    "title": false,
+    "sec": "Prelims"
+   },
+   {
+    "a": "Quentin Pasley",
+    "b": "Junior Tafa",
+    "weight": "Light Heavyweight",
+    "title": false,
+    "sec": "Prelims"
+   },
+   {
+    "a": "Jacqueline Cavalcanti",
+    "b": "Michelle Montague",
+    "weight": "Women's Bantamweight",
+    "title": false,
+    "sec": "Early prelims"
+   },
+   {
+    "a": "Malcolm Wellmaker",
+    "b": "John Yannis",
+    "weight": "Featherweight",
+    "title": false,
+    "sec": "Early prelims"
+   },
+   {
+    "a": "Angela Hill",
+    "b": "Shanelle Dyer",
+    "weight": "Women's Strawweight",
+    "title": false,
+    "sec": "Early prelims"
+   },
+   {
+    "a": "Roque Conceição Jr.",
+    "b": "Nilson Rojas",
+    "weight": "Flyweight",
+    "title": false,
+    "sec": "Early prelims"
+   }
+  ],
+  "checked": "2026-12-08T03:23:51.739476+00:00"
  },
  "card:Tim Tszyu vs. Erislandy Lara": {
   "fp": "04da5642fde0e281",
@@ -1086,9 +1178,9 @@
   "checked": "2026-12-03T18:20:08.533664+00:00"
  },
  "boxxer": {
-  "fp": "54957d26944a9ae5",
+  "fp": "0aace703097cc1fa",
   "events": [],
-  "checked": "2026-12-08T01:44:31.996319+00:00"
+  "checked": "2026-12-08T03:23:51.739476+00:00"
  },
  "card:UFC Fight Night 295": {
   "fp": "94b2d63d8a4dbf34",
