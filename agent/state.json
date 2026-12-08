@@ -2875,9 +2875,43 @@
   "-wL_09w8DwA",
   "CCT8_t2RZcw",
   "9nBkxWRkBWY",
-  "wjCxmi-mYbw"
+  "wjCxmi-mYbw",
+  "vjBzhLEfHdY",
+  "Olp9JsC0H-k",
+  "X_FRwN97oFI",
+  "0A9btsmdGoQ",
+  "XzmnACCpNJs",
+  "zQinhCNbDhI",
+  "LvKY60T0Unk"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Hungry",
+   "h": "Riley Plans To Gate Crash Benavidez's Path To Undisputed",
+   "sum": "Cruiserweight Viddal Riley says he wants the IBF belt first, to derail Benavidez's undisputed plans. He is heading to the sanctioning body convention to push for it.",
+   "tags": [
+    "Viddal Riley",
+    "David Benavidez"
+   ],
+   "q": "I don't have a career to conform to his wants. I have my wants.",
+   "who": "Viddal Riley",
+   "ctx": "Interview on The Ariel Helwani Show",
+   "ev": "RILEY: IBF CRUISERWEIGHT",
+   "body": [
+    "Viddal Riley says his plan is to crash David Benavidez's march to an undisputed title. In his words, “My plan's gate crashing.” Riley attended Benavidez's fight on Saturday and compared it to scouting a team you might meet in the final.",
+    "Riley says he is an IBF mandatory challenger and has already done the work. He says he had his mandatory fight in April and believes the next one should be for the world title. His view on the IBF situation is that the belt is vacant and he should be allowed to fight for it. He named the other mandatory challenger as his preferred opponent for it.",
+    "He is heading to the sanctioning body convention in Orlando to meet the people who control the titles. He says Benavidez is doing the same, so the fight between them “starts outside of the ring”. Riley says he hopes to be a world champion in 2027, and that once he holds the IBF belt he can't be dismissed from the conversation.",
+    "Why it matters: Benavidez has been talking up an undisputed run, and Riley wants to be the obstacle. If he wins the IBF title first, he becomes someone Benavidez has to deal with."
+   ],
+   "id": "riley-plans-to-gate-crash-benavidez-s-path-to-undisputed-zqinhc",
+   "src": "The MMA Hour",
+   "url": "https://www.youtube.com/watch?v=zQinhCNbDhI&t=922s",
+   "clip": "https://www.youtube.com/watch?v=zQinhCNbDhI",
+   "vid": "zQinhCNbDhI",
+   "published": "2026-12-08T22:51:58.982216Z"
+  },
   {
    "fid": "fj",
    "c": "boxing",
@@ -3169,7 +3203,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-08T21:49:53.812561Z",
+ "last_full_run": "2026-12-08T22:51:58.982216Z",
  "last_search": "2026-12-08T21:49:53.812561Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
@@ -3328,6 +3362,7 @@
   "hearn-calls-zuffa-boxing-14-promotion-lazy-over-unknown-unde-m-85ok",
   "hearn-floats-catterall-walker-world-title-fight-if-belt-is-v-pqcruc",
   "hearn-lands-shakur-stevenson-on-multi-fight-matchroom-deal-oeaykr",
+  "hearn-maps-stevenson-s-path-to-undisputed-starting-with-mura-0a9bts",
   "hearn-predicts-joshua-knocks-out-fury-after-camp-visit-jcthhn",
   "hearn-predicts-joshua-stops-fury-inside-six-rounds-aluqy3",
   "hearn-reveals-contract-breaches-over-fury-joshua-ring-walk-o-gkun8b",
@@ -3489,6 +3524,7 @@
   "sauerland-offers-hearn-and-white-10-million-each-to-fight-fnz0l_",
   "sauerland-will-call-froch-if-kessler-wants-trilogy-fight-2kaqh3",
   "schofield-sr-rejects-mason-offer-and-asks-fans-to-pick-fight-6ywmny",
+  "schofield-sr-says-vacating-wba-belt-kills-mason-fight-x_frwn",
   "selmani-calls-out-former-wwe-colleague-lashley-for-bkfc-figh-evqsi7",
   "shalom-demands-thorsland-decide-before-friday-s-interim-titl-_lcrlo",
   "shalom-hits-back-at-bakole-contract-stands-fights-were-offer-51hho_",
@@ -3540,6 +3576,7 @@
   "warren-promises-itauma-a-top-10-opponent-in-february-cunw7z",
   "warren-says-parker-is-in-last-chance-saloon-against-dubois-s6pu14",
   "weekend-2026-12-04",
+  "white-reveals-he-apologized-to-obama-after-hokit-s-remarks-xzmnac",
   "woodley-wants-chimaev-rematch-and-one-more-mma-fight-kmdgj4"
  ],
  "retries": {
