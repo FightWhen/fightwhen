@@ -2,6 +2,34 @@
  {
   "fid": "fj",
   "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Bradley Says Joshua Must Knock Out Fury Or Struggle",
+  "sum": "Timothy Bradley thinks Joshua has one route to victory against Fury, a knockout, and warns Fury's mental edge will take over if it doesn't come.",
+  "tags": [
+   "Timothy Bradley",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "Joshua got one chance. He got to knock Fury out. Period.",
+  "who": "Timothy Bradley",
+  "ctx": "Short interview clip shared by Xavier's Live",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Timothy Bradley is backing Tyson Fury to beat Anthony Joshua. He says Joshua struggles against boxers who know more about the sport than he does.",
+   "Bradley says Fury is vicious both outside and inside the ring. In his view Fury attacks, discourages and talks to his opponent while beating on him. He says Fury “understands the psychological edge that he has over Anthony Joshua”.",
+   "Bradley sees only one path for Joshua, which is to knock Fury out. If that doesn't happen, he expects Joshua to struggle, and he thinks Fury will figure him out and hurt him.",
+   "Why it matters: Bradley's pick adds to the growing list of voices who expect Fury's experience and mind games to decide the fight, unless Joshua lands an early finish."
+  ],
+  "id": "bradley-says-joshua-must-knock-out-fury-or-struggle-ldgo4-",
+  "src": "Xavier's Live",
+  "url": "https://www.youtube.com/watch?v=lDgO4-BLnqQ&t=31s",
+  "clip": "https://www.youtube.com/watch?v=lDgO4-BLnqQ",
+  "vid": "lDgO4-BLnqQ",
+  "published": "2026-12-08T02:22:58.705243Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
   "mood": "Bad blood",
   "h": "Brown Fires Back At Hearn Over Fury Sparring Knockdown Claim",
   "sum": "Spencer Brown rejects Hearn's suggestion that Fury was dropped twice in sparring and challenges him to name who did it, when and how.",
