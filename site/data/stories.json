@@ -1,5 +1,91 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Brown Fires Back At Hearn Over Fury Sparring Knockdown Claim",
+  "sum": "Spencer Brown rejects Hearn's suggestion that Fury was dropped twice in sparring and challenges him to name who did it, when and how.",
+  "tags": [
+   "Spencer Brown",
+   "Eddie Hearn",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "not a bad narrative. Love the way you're selling it, but a complete load of shite.",
+  "who": "Spencer Brown",
+  "ctx": "Fight week interview with iFL TV",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Spencer Brown is not happy with Eddie Hearn's suggestion that Tyson Fury was dropped in sparring. Asked about it in fight week, he said he speaks to Hearn all the time and gets on well with him, but called the claim a load of bollocks.",
+   "Brown asked the obvious question: “Drop twice in sparring. Who by?” He then sent a message for Hearn, asking him to say who dropped Fury, when it happened and how.",
+   "Brown said he has watched years and years of Fury sparring, including against some of the biggest hitters in the game, and named Moses Itauma as one of them. In his words, Fury has never been dropped by anybody. He added that he likes how Hearn is selling the story but doesn't buy it.",
+   "Why it matters: Sparring stories are fuel for the mind games before Fury vs Joshua. Hearn is due to answer Brown in an interview the same night, so expect this exchange to carry on."
+  ],
+  "id": "brown-fires-back-at-hearn-over-fury-sparring-knockdown-claim-2k9pex",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=2K9pExq-twY&t=344s",
+  "clip": "https://www.youtube.com/watch?v=2K9pExq-twY",
+  "vid": "2K9pExq-twY",
+  "published": "2026-12-08T00:57:50.598532Z"
+ },
+ {
+  "fid": "ben",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Benavidez Ranks Himself Third P4P, Eyes Usyk For No. 1",
+  "sum": "Days after his latest knockout, Benavidez says he's third pound-for-pound and maps out the wins over Ennis and Usyk he thinks would take him to the top.",
+  "tags": [
+   "Benavidez",
+   "Usyk",
+   "Ennis",
+   "Opetaia"
+  ],
+  "q": "After I beat Jaron Ennis, I should be number two and after I beat Usyk, then there's no question I should be number one.",
+  "who": "David Benavidez",
+  "ctx": "Interview on The Ariel Helwani Show",
+  "ev": "BENAVIDEZ P4P",
+  "body": [
+   "Benavidez spoke to Ariel Helwani on Monday, two days after his third-round TKO win in Glendale, Arizona. Asked where he sits in the pound-for-pound rankings, he put himself at number three.",
+   "He says he won't name himself higher until he has beaten the fighters he's talked about. In his view, a win over Jaron Ennis would make him number two, and a win over Usyk would settle the question of who is number one.",
+   "He still has cruiserweight business first. He called Jai Opetaia next, then named Usyk and Beterbiev, saying “I want to hit the trifecta.” After that, he thinks he'll probably be done at cruiserweight, though he added that it remains to be seen.",
+   "Why it matters: Benavidez is tying his pound-for-pound claim to specific names, which gives fans a clear checklist of the fights he wants. Whether Usyk and Ennis agree to meet him is another matter."
+  ],
+  "id": "benavidez-ranks-himself-third-p4p-eyes-usyk-for-no-1--l54oe",
+  "src": "The MMA Hour",
+  "url": "https://www.youtube.com/watch?v=-l54oe6gBf4&t=1054s",
+  "clip": "https://www.youtube.com/watch?v=-l54oe6gBf4",
+  "vid": "-l54oe6gBf4",
+  "published": "2026-12-08T00:57:50.598532Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Hearn Says Shakur Stevenson Announcement Could Land This Week",
+  "sum": "Eddie Hearn says Matchroom is drafting terms with Shakur Stevenson and expects news soon, but admits the fighter hasn't decided yet.",
+  "tags": [
+   "Eddie Hearn",
+   "Shakur Stevenson",
+   "Raymond Muratov"
+  ],
+  "q": "I think we're in a great spot to do it.",
+  "who": "Eddie Hearn",
+  "ctx": "Interview on The Ariel Helwani Show",
+  "ev": "STEVENSON TO MATCHROOM",
+  "body": [
+   "Eddie Hearn says Matchroom is closing in on Shakur Stevenson. He described four players trying to sign the fighter, with Matchroom one of them. He also said some people see his company as the front runner.",
+   "Asked whether a deal could come this year, Hearn said he thinks Stevenson will make an announcement this week. He said Matchroom is “deep in that” and is drafting agreements and terms. He stopped short of calling it imminent, because he doesn't think Stevenson has decided.",
+   "Hearn also said Stevenson has a fight ordered with Raymond Muratov and has to lock in a date. He claimed Zuffa and Ring leaked the report that Matchroom would sign Stevenson to dampen any announcement. If it happens, he promised fans “you will hear about it rather loudly and rather proudly”.",
+   "Why it matters: Stevenson is one of the biggest free agents in boxing. Hearn is openly saying a signing could come within days, though nothing is final."
+  ],
+  "id": "hearn-says-shakur-stevenson-announcement-could-land-this-wee-0u9gg0",
+  "src": "The MMA Hour",
+  "url": "https://www.youtube.com/watch?v=0U9gg0nbDqU&t=1614s",
+  "clip": "https://www.youtube.com/watch?v=0U9gg0nbDqU",
+  "vid": "0U9gg0nbDqU",
+  "published": "2026-12-08T00:57:50.598532Z"
+ },
+ {
   "fid": null,
   "c": "ufc",
   "mood": "Hungry",
