@@ -1,5 +1,144 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Hearn Lands Shakur Stevenson On Multi-Fight Matchroom Deal",
+  "sum": "Eddie Hearn says Stevenson has signed a four-fight deal with options, with a March return in view and a WBO order to fight Muratalla.",
+  "tags": [
+   "Shakur Stevenson",
+   "Eddie Hearn",
+   "Raymond Muratalla"
+  ],
+  "q": "this is just yet another pound-for-pound great added to the Matchroom roster",
+  "who": "Eddie Hearn",
+  "ctx": "Interview with iFL TV during Fury vs Joshua fight week",
+  "ev": "STEVENSON SIGNS WITH MATCHRO",
+  "body": [
+   "Eddie Hearn says Shakur Stevenson has signed a multi-fight, multi-year deal with Matchroom. Asked how many fights, he said it is four plus options.",
+   "Hearn says the next fight will be announced very soon, with Stevenson likely back around March. He noted Stevenson has been ordered by the WBO to fight Raymond Muratalla, the 135 pound world champion, and called that the likely option. He also listed Gary Russell, Dalton Smith, the Delgado-Provodnikov winner and Pitbull as names at 140.",
+   "Asked about Stevenson's dealings with Zuffa, Hearn said Stevenson told him it was “a complete disaster”. Hearn also said they “couldn't cash the checks they wrote”. He credited James Prince and Josh Dubin with getting Stevenson out of that deal.",
+   "Why it matters: Stevenson's next move is now in Matchroom's hands, and Hearn is pointing toward a March fight and a run of unification bouts at 140."
+  ],
+  "id": "hearn-lands-shakur-stevenson-on-multi-fight-matchroom-deal-oeaykr",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=oeayKRYLf5c&t=113s",
+  "clip": "https://www.youtube.com/watch?v=oeayKRYLf5c",
+  "vid": "oeayKRYLf5c",
+  "published": "2026-12-08T21:49:53.812561Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Shane Fury Says Boxing Is Done Once Turki Al Sheikh Goes",
+  "sum": "Tyson Fury's brother says boxing was dead before Turki Al Sheikh arrived, and rips critics he says only turned on him when they thought the money was ending.",
+  "tags": [
+   "Shane Fury",
+   "Tyson Fury",
+   "Turki Al Sheikh",
+   "Anthony Joshua"
+  ],
+  "q": "Turki Al Sheikh is a savior of boxing.",
+  "who": "Shane Fury",
+  "ctx": "Fight week interview with iFL TV's Joe Pugh",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Speaking on the Tuesday of fight week, Shane Fury defended Turki Al Sheikh against his critics. The interviewer pointed out that Al Sheikh has made many fights for Tyson. Shane said he isn't praising him for everything and wants nothing from him, but that he can see what he has done for the sport.",
+   "In Shane's view boxing was dead before Al Sheikh came along, and he says he knows because he is close to the inside of the circle. He argued that without him, smaller TV outlets would set the terms and fighters would either take them or not fight. On pay-per-view, he said simply, “Pay-per-view's done.”",
+   "Shane saved his sharpest words for people who he says bowed to Al Sheikh at the start and now attack him because they think the money is coming to an end. He called that spiteful and distasteful. He said he believes Al Sheikh is on his way out, adding “But I might be wrong.” His verdict: “I think once he goes boxing's done.”",
+   "Why it matters: Shane speaks daily with Tyson and says his brother will keep fighting only as long as the money is there. His view shows how much the Fury camp's future depends on the Saudi-backed funding behind this week's Fury-Joshua fight."
+  ],
+  "id": "shane-fury-says-boxing-is-done-once-turki-al-sheikh-goes-pr9ily",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=Pr9ilybf3T0&t=521s",
+  "clip": "https://www.youtube.com/watch?v=Pr9ilybf3T0",
+  "vid": "Pr9ilybf3T0",
+  "published": "2026-12-08T21:49:53.812561Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Fury Says Losing To Joshua Would Only Be A Two Out Of Ten",
+  "sum": "Asked how upset he would be to lose to Joshua, Fury put it at two out of ten and talked about sharing a beer afterwards.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "If you get beat by a better man on the night, you have to shake the man's hand and go for a beer.",
+  "who": "Tyson Fury",
+  "ctx": "Fight week interview clip, played on The Ariel Helwani Show",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Fury was asked how upset he would be if he lost to Anthony Joshua. He asked for a scale of one to ten, then answered with a flat “Two.”",
+   "Pressed on whether that meant not upset at all, he said you can't be upset when a better man beats you on the night. He said he expects to have drinks with the winner afterwards and described it as “I'm hopefully going to have a few Guinnesses with the man afterwards”.",
+   "The answer split the panel on The Ariel Helwani Show. One voice said they hated it because they want to feel it is life or death for him. Another said it made the fight feel like a spar. A third said the real bitterness from earlier in the build-up now seems gone.",
+   "Why it matters: With the fight days away, Fury is casting it as a respectful contest between two fighters. Some fans wanted more bad blood."
+  ],
+  "id": "fury-says-losing-to-joshua-would-only-be-a-two-out-of-ten-xzqyqs",
+  "src": "The MMA Hour",
+  "url": "https://www.youtube.com/watch?v=xZQyQsRZ13o&t=1405s",
+  "clip": "https://www.youtube.com/watch?v=xZQyQsRZ13o",
+  "vid": "xZQyQsRZ13o",
+  "published": "2026-12-08T21:49:53.812561Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Mind games",
+  "h": "Joshua Claims He Was More Competitive Against Usyk Than Fury",
+  "sum": "Asked who had the better night against Usyk, Joshua picked himself. He says Fury was nearly taken out in one of his fights.",
+  "tags": [
+   "Anthony Joshua",
+   "Tyson Fury",
+   "Usyk"
+  ],
+  "q": "I felt like he had two good fights, but in one of them he nearly got taken out. And I didn't show any vulnerability in my fights",
+  "who": "Anthony Joshua",
+  "ctx": "Interview clip shared on Tyrone's channel",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Joshua was asked who had the better fight against Usyk, himself or Tyson Fury. He started out diplomatic, saying “we both put up good fights” and that both went down to the wire.",
+   "Then he picked himself. Joshua said Fury had two good fights, but that in one of them Fury nearly got taken out. He said he never showed that kind of vulnerability in his own fights.",
+   "His conclusion was that his fights with Usyk were the sturdier, more competitive ones. It is a pointed comparison to make about the man he is about to share a ring with.",
+   "Why it matters: Fury and Joshua are set to fight on December 11, and Joshua is already arguing that his record against Usyk is better than his opponent's."
+  ],
+  "id": "joshua-claims-he-was-more-competitive-against-usyk-than-fury-lesoze",
+  "src": "Tyrone",
+  "url": "https://www.youtube.com/watch?v=lesOZeDCkZc&t=7s",
+  "clip": "https://www.youtube.com/watch?v=lesOZeDCkZc",
+  "vid": "lesOZeDCkZc",
+  "published": "2026-12-08T21:49:53.812561Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Hungry",
+  "h": "Joshua Chose Not To Meet Newborn Daughter Before Fury Fight",
+  "sum": "Joshua says he hasn't met his baby girl and doesn't find it hard. He explains why his life isn't set up for it right now.",
+  "tags": [
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "my life just isn't designed like that. If it was, I would definitely be there.",
+  "who": "Anthony Joshua",
+  "ctx": "Interview clip",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Anthony Joshua says he chose not to meet his newborn daughter before the Tyson Fury fight. Asked whether that was hard, he answered “For me, not really.”",
+   "He said the baby is mostly eating and sleeping at the moment. He admitted there is a sentimental side, but said his life isn't built to allow for it. He also said her mother is taking great care of her and that she is in a good environment he helped create.",
+   "Joshua said he knows his role and responsibilities will matter far more to her later. In his words, “But I know what my duty is and when my roles and responsibilities will become paramount and very, very important to her.”",
+   "Why it matters: Fury vs Joshua is set for December 11, and this shows the personal cost Joshua is accepting around the fight, in his own words."
+  ],
+  "id": "joshua-chose-not-to-meet-newborn-daughter-before-fury-fight-aaz1ci",
+  "src": "Delinquent MMA",
+  "url": "https://www.youtube.com/watch?v=aaZ1CI__Jso&t=28s",
+  "clip": "https://www.youtube.com/watch?v=aaZ1CI__Jso",
+  "vid": "aaZ1CI__Jso",
+  "published": "2026-12-08T21:49:53.812561Z"
+ },
+ {
   "fid": "2026-12-24-jake-paul-vs-cedric-doumbe",
   "c": "boxing",
   "mood": "Hype",
