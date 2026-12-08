@@ -2725,9 +2725,44 @@
   "SGBM_0r3GP8",
   "YPRKuyxtX08",
   "m_iY_SYR7q0",
-  "wKWifoErIpo"
+  "wKWifoErIpo",
+  "BmqcsGbxmd4",
+  "Y5xp7GYHXvI",
+  "k7zzcULV1dU",
+  "qwPYK_WewLI",
+  "HaoyNPf30-o",
+  "gBN0pFqiksg"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Hungry",
+   "h": "Wilder Took Bakole Fight Without Hesitation After Opponent Switch",
+   "sum": "Wilder says he accepted the late switch to Bakole without hesitation and that beating Chisora restored his confidence after a tough stretch outside the ring.",
+   "tags": [
+    "Deontay Wilder",
+    "Martin Bakole",
+    "Derek Chisora",
+    "Tyson Fury"
+   ],
+   "q": "I advise any future fighters or fighters that's fighting, if you got a situation outside of the ring, handle that first before getting into the ring",
+   "who": "Deontay Wilder",
+   "ctx": "Fight week interview with The Ring Magazine in Cardiff",
+   "ev": "WILDER VS BAKOLE",
+   "body": [
+    "Deontay Wilder says the late change of opponent to Martin Bakole didn't rattle him. He called it his 51st fight and 51st camp, and said he has dealt with opponent switches since his pro debut. When the call came, he said, “I accepted it without hesitation.”",
+    "Wilder said the win over Derek Chisora boosted his confidence. He described his recent troubles as a personal battle outside the ring, one that followed him into fights and left him confused in his own head. He said he wanted to fight Chisora in Chisora's home country as a test of whether he was back to himself.",
+    "Asked about Tyson Fury vs Anthony Joshua, Wilder made no firm pick. He said “whoever had the cleanest lifestyle, whoever been training the hardest, I feel is going to win,” but added that in the heavyweight division one punch can change everything. He stressed that his focus is on Bakole.",
+    "Why it matters: Wilder says he is mentally back on track after a rough couple of years, and he goes into the Cardiff undercard against a late replacement opponent. He is treating the fight as a real heavyweight test."
+   ],
+   "id": "wilder-took-bakole-fight-without-hesitation-after-opponent-s-k7zzcu",
+   "src": "The Ring Magazine",
+   "url": "https://www.youtube.com/watch?v=k7zzcULV1dU&t=217s",
+   "clip": "https://www.youtube.com/watch?v=k7zzcULV1dU",
+   "vid": "k7zzcULV1dU",
+   "published": "2026-12-08T13:07:44.659704Z"
+  },
   {
    "fid": "2026-12-05-adesanya-kopylov",
    "c": "ufc",
@@ -2819,7 +2854,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-08T11:55:29.662727Z",
+ "last_full_run": "2026-12-08T13:07:44.659704Z",
  "last_search": "2026-12-08T11:55:29.662727Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
