@@ -2,6 +2,34 @@
  {
   "fid": "fj",
   "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Joshua Dismisses Fury Sparring Drop Talk And Promises War",
+  "sum": "Asked about claims Fury was floored in sparring, Joshua shrugs them off. He also says he'll do the punch machine if Fury's side wants it.",
+  "tags": [
+   "Anthony Joshua",
+   "Tyson Fury",
+   "Eddie Hearn"
+  ],
+  "q": "Everyone says that they drop someone in sparring, whether it's true or not is another story, ain't it?",
+  "who": "Anthony Joshua",
+  "ctx": "Fight week interview with The Ring Magazine",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Joshua was asked about the claim that Fury was dropped twice in sparring. He didn't bite. He said fighters always say they've put someone down in sparring, and who knows whether it's true.",
+   "He added that most people still turn up and deliver a big fight. He expects exactly that on Friday and described what's coming as “War, just war”.",
+   "On the punch machine, Joshua said Fury has his reasons for turning it down. Joshua said it was apparently in the contract, and that “whatever they say is what I do”. He added that if Fury would rather play chess, other options are open.",
+   "Why it matters: Fury's camp has said the opposite on both the sparring story and the punch machine. Joshua is playing it calm, while still promising a finish-or-be-finished fight in Cardiff on December 11."
+  ],
+  "id": "joshua-dismisses-fury-sparring-drop-talk-and-promises-war-5e1m6_",
+  "src": "The Ring Magazine",
+  "url": "https://www.youtube.com/watch?v=5E1M6_xcsNQ&t=390s",
+  "clip": "https://www.youtube.com/watch?v=5E1M6_xcsNQ",
+  "vid": "5E1M6_xcsNQ",
+  "published": "2026-12-08T08:38:04.548276Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
   "mood": "Defiant",
   "h": "Fury Waves Off Hearn Sparring Claims And Rejects Punch Machine",
   "sum": "Fury answers Eddie Hearn on the sparring knockdown rumours and the ring-walk punch machine, then says a straight right will finish Joshua.",
