@@ -2,6 +2,61 @@
  {
   "fid": "fj",
   "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "McGuigan Urges Joshua To Let His Hands Go Early Against Fury",
+  "sum": "Shane McGuigan says Joshua must make it a fight early and avoid a technical contest, or Fury will figure him out.",
+  "tags": [
+   "Shane McGuigan",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "Don't try and long arm him and try and make it a technical fight cuz that is going to always favor the Tyson Fury.",
+  "who": "Shane McGuigan",
+  "ctx": "DAZN Boxing analysis",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Shane McGuigan says Anthony Joshua has to turn the fight into a brawl from the start, the way he did against Francis Ngannou. He points to what he sees as confidence issues in Joshua's camp.",
+   "His advice is simple: “Let his hands go, push the fight to him.” McGuigan warns against keeping Fury at the end of a long jab and turning it into a technical fight, which he says will always suit Fury.",
+   "He also says Fury gets better the longer a fight goes on. In his words, “the longer he's in there with anybody, most of the time he's figuring you out.” Joshua has to impose himself physically, though McGuigan isn't sure he has the confidence to do it.",
+   "Why it matters: McGuigan expects Fury to win on points or by a late stoppage if Joshua can't force the pace early, so the opening rounds could decide the fight."
+  ],
+  "id": "mcguigan-urges-joshua-to-let-his-hands-go-early-against-fury-8000zr",
+  "src": "DAZN Boxing",
+  "url": "https://www.youtube.com/watch?v=8000zRFOIJk&t=10s",
+  "clip": "https://www.youtube.com/watch?v=8000zRFOIJk",
+  "vid": "8000zRFOIJk",
+  "published": "2026-12-08T11:55:29.662727Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Joshua Rules Out Retirement Even If He Knocks Out Fury",
+  "sum": "Asked if a knockout of Fury would be the perfect time to walk away, Joshua says he is heading straight back to training camp.",
+  "tags": [
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "Hell no. We're going back to training camp. We got more fighting to do.",
+  "who": "Anthony Joshua",
+  "ctx": "Fight week interview with Sky Sports, shown on Sky News",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Joshua was asked whether a statement knockout of Fury on Friday night would be the perfect moment to walk away. He said no, and that the pull of training camps and the moments where fighters question themselves keep drawing him back.",
+   "He answered the question with a joke about his own look, saying “Does this look like a man that's ready to retire?” He also said “we need to hear Sweet Caroline that one more time.”",
+   "Joshua also spoke about the tunnel vision he uses in camp. He said he lives by duty, strips out any distraction, and accepts that this can make him cold-hearted at times. Sky's reporter noted that he has had a new baby daughter during camp and hasn't yet seen her.",
+   "Why it matters: Joshua is treating the Cardiff fight as a step and not a farewell. By his own account, even a knockout of Fury won't end his career."
+  ],
+  "id": "joshua-rules-out-retirement-even-if-he-knocks-out-fury-2b-spn",
+  "src": "Sky News",
+  "url": "https://www.youtube.com/watch?v=2B-SPnZpkCY&t=468s",
+  "clip": "https://www.youtube.com/watch?v=2B-SPnZpkCY",
+  "vid": "2B-SPnZpkCY",
+  "published": "2026-12-08T11:55:29.662727Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
   "mood": "Calm before the storm",
   "h": "Fury Says Netflix Made Him A-Side And Ring Walk Doesn't Matter",
   "sum": "Four days out, Fury plays down the ring walk and A-side argument with Joshua, and admits part of him doesn't want the fight to happen.",
