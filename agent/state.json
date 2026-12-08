@@ -2816,9 +2816,45 @@
   "vdqL-OeEh5w",
   "Bxz3Ecr1SEE",
   "6abbEtjDSTs",
-  "qgTe6u_NVfY"
+  "qgTe6u_NVfY",
+  "4Hule3eBQuI",
+  "I74MUc8---I",
+  "wUXm_QIqKpg",
+  "6lPr43nSOdE",
+  "SXJ7NJLGr1Y",
+  "yv1F1gp0Fx0",
+  "NY4vZtfWIgc",
+  "xKoS4FPzyls"
  ],
  "pending": [
+  {
+   "fid": null,
+   "c": "boxing",
+   "mood": "Bad intentions",
+   "h": "Wilder Says Bakole Will Be Boogeyman Only In His Own Mind",
+   "sum": "Wilder brushes off Bakole's boogeyman reputation, names Luis Ortiz as the real one, and promises to turn the lights out on fight night.",
+   "tags": [
+    "Deontay Wilder",
+    "Martin Bakole",
+    "Luis Ortiz"
+   ],
+   "q": "so he'll be the boogeyman in his own mind when I put his lights out.",
+   "who": "Deontay Wilder",
+   "ctx": "Fight week interview with IFL TV",
+   "ev": "WILDER VS BAKOLE",
+   "body": [
+    "Asked about Martin Bakole's reputation as the boogeyman of the heavyweight division, Deontay Wilder refused to buy into it. He said nobody has put fear in his heart, and that a fighter taking on the name doesn't excite him.",
+    "Wilder named his own pick for the title. He said, “I consider Luis Ortiz the boogeyman of the division.” He called Ortiz the real boogeyman and said he wants to see what the new one does when the lights go out.",
+    "He also said he has seen little of Bakole beyond looking at him once the fight was announced. Earlier in the interview he said he has no problem with the opponent switch and is ready to go. Near the end he picked Dana White over Eddie Hearn in a one-word-answer question, saying White would win by knockout.",
+    "Why it matters: Wilder is making clear he sees Bakole's fearsome tag as hype rather than a threat. The fight is now in its final days, and the mind games are ramping up."
+   ],
+   "id": "wilder-says-bakole-will-be-boogeyman-only-in-his-own-mind-i74muc",
+   "src": "iFL TV",
+   "url": "https://www.youtube.com/watch?v=I74MUc8---I&t=281s",
+   "clip": "https://www.youtube.com/watch?v=I74MUc8---I",
+   "vid": "I74MUc8---I",
+   "published": "2026-12-08T19:49:14.673862Z"
+  },
   {
    "fid": "fj",
    "c": "boxing",
@@ -3024,7 +3060,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-08T18:36:48.978559Z",
+ "last_full_run": "2026-12-08T19:49:14.673862Z",
  "last_search": "2026-12-08T16:45:01.448970Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
@@ -3132,6 +3168,7 @@
   "chisora-hits-back-at-froch-over-davison-comments-jwafyl",
   "cieslak-belts-to-poland",
   "cieslak-has-a-different-plan-and-is-going-for-the-win-7otoqn",
+  "cordina-says-he-phoned-joshua-to-land-fury-undercard-spot-6lpr43",
   "cruz-beats-subkhankulov-to-win-vacant-ibf-lightweight-title-mlhgup",
   "davies-calls-hearn-s-punch-machine-ludicrous-backs-fury-stop-ykxph8",
   "diaz-accepts-emiliano-vargas-callout-for-boxing-fight-next-_y_78g",
@@ -3144,6 +3181,7 @@
   "edwards-backs-old-team-gb-mate-joshua-to-beat-fury-reux0v",
   "edwards-tells-allotey-he-picked-the-wrong-man-in-ghana-ufpezf",
   "fazil-tells-ufc-to-sign-him-after-tuff-n-uff-win-l6zoz3",
+  "fearon-backs-joshua-to-stun-fury-with-first-round-knockout-wuxm_q",
   "fury-cleared-by-boxing-board-for-joshua-fight-davies-says-qskeaq",
   "fury-curtains",
   "fury-offers-joshua-a-post-fight-pint-aj-isn-t-sold-wk65la",
