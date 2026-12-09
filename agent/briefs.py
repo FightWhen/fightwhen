@@ -19,6 +19,7 @@ import re
 
 from common import (AGENT, NOW, SITE_DATA, TODAY, ask_json, load_json, main_event, norm, save_json,
                     slug, surname)
+import focus
 import wire
 
 STORIES_PATH = SITE_DATA / "stories.json"
@@ -251,11 +252,11 @@ def brief_stories(fights, existing, cache):
         return []
     cache["last_read"] = iso(NOW)
     today_count = sum(1 for s in existing if s.get("kind") == "brief" and s.get("published", "")[:10] == TODAY.isoformat())
-    room = BRIEFS_PER_DAY - today_count
+    room = min(BRIEFS_PER_DAY - today_count, focus.room(existing))   # also inside the site-wide daily cap
     if room <= 0:
         return []
     seen = set(cache.setdefault("seen", []))
-    names = watch_names(fights)
+    fwords = focus.words_for(focus.main_names(fights))
     recent_tags = {norm(t) for s in existing if s.get("published", "") >= iso(NOW - dt.timedelta(hours=36))
                    for t in s.get("tags", [])}
     items = []
@@ -273,11 +274,11 @@ def brief_stories(fights, existing, cache):
         if it.get("when") and NOW - it["when"] > dt.timedelta(hours=BRIEF_MAX_AGE_H):
             continue
         text = f"{it['title']} {it['summary']}"
-        hits = [n for n in names if f" {n} " in f" {norm(text)} "]
-        if not hits:
+        days = focus.match(text, fwords)          # main stories only (see focus.py)
+        if days is None:
             continue
-        fresh.append((len(hits), it))
-    fresh.sort(key=lambda x: -x[0])
+        fresh.append((days, it))
+    fresh.sort(key=lambda x: x[0])                # soonest big fights first
     out, asked = [], 0
     for _, it in fresh:
         if asked >= BRIEF_ASKS_PER_RUN or len(out) >= room:
