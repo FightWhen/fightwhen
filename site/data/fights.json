@@ -896,6 +896,13 @@
        "ca": "USA",
        "cb": "USA"
       }
+     ],
+     [
+      "King Green",
+      "",
+      "Jared Gordon",
+      "",
+      "Catchweight (165 lbs)"
      ]
     ],
     "w": "Paramount+"
@@ -1056,7 +1063,22 @@
    {
     "sec": "Early prelims",
     "t": "2026-12-12T22:00:00Z",
-    "b": [],
+    "b": [
+     [
+      "Malcolm Wellmaker",
+      "",
+      "John Yannis",
+      "",
+      "Featherweight"
+     ],
+     [
+      "Angela Hill",
+      "",
+      "Shanelle Dyer",
+      "",
+      "Women's Strawweight"
+     ]
+    ],
     "w": "Paramount+ · UFC Fight Pass"
    }
   ],
