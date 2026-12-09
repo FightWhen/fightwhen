@@ -2,6 +2,58 @@
  {
   "fid": null,
   "c": "boxing",
+  "mood": "Result",
+  "h": "David Benavidez Stops Michal Cieslak in Three in Homecoming",
+  "sum": "BoxingScene reports that David Benavidez stopped Michal Cieslak in round three in a homecoming fight.",
+  "tags": [
+   "David Benavidez",
+   "Michal Cieslak"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that David Benavidez stopped Michal Cieslak in round three. The headline describes the bout as a homecoming for Benavidez.",
+   "The item gives no further details on the card, venue or method beyond the stoppage in round three, so this brief covers the result only."
+  ],
+  "id": "brief-david-benavidez-stops-michal-cieslak-in-three-in-homecoming-c35ab9",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/david-benavidez-stops-michal-cieslak-in-two-in-homecoming",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-09T11:24:03Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Cordina Says Lara's Only Route Is Catching Him Swinging",
+  "sum": "Joe Cordina says Mauricio Lara can't beat him on skill or speed, and that Lara's only hope is landing one big shot in Cardiff.",
+  "tags": [
+   "Joe Cordina",
+   "Mauricio Lara"
+  ],
+  "q": "He's not going to beat me with speed. So his only hope is to catch me in the middle of swinging and put me to bed",
+  "who": "Joe Cordina",
+  "ctx": "Fight week interview with Matchroom Boxing in Cardiff",
+  "ev": "CORDINA VS LARA",
+  "body": [
+   "Joe Cordina admits Mauricio Lara can punch and says he will be switched on for that power. But he insists a dig alone won't be enough to beat him.",
+   "The Welshman says Lara has far more to worry about than he does. In his words, “He's got to worry about my power, my speed, my accuracy, and my boxing ability and my boxing brain.”",
+   "Cordina says he took the fight because he needed to be on this show, in his hometown. He says he would have said yes to a no-hoper, and “give me King Kong and I'd say yes”. He says Lara won't outbox him, so his best chance is to catch him mid-swing. Cordina says that if he stays switched on and minimises that risk, it's all systems go.",
+   "Why it matters: Lara is a feared puncher, and Cordina is making his case that skill and discipline will beat power in front of his home crowd on a huge undercard."
+  ],
+  "id": "cordina-says-lara-s-only-route-is-catching-him-swinging-nol95f",
+  "src": "Matchroom Boxing",
+  "url": "https://www.youtube.com/watch?v=nOL95FWFW6U&t=348s",
+  "clip": "https://www.youtube.com/watch?v=nOL95FWFW6U",
+  "vid": "nOL95FWFW6U",
+  "published": "2026-12-09T11:13:50.648814Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
   "mood": "Hype",
   "h": "Jake Paul's Return Will Be Streamed by Prime Video and DAZN",
   "sum": "BoxingScene reports that Jake Paul's return will be streamed by Prime Video and DAZN.",
