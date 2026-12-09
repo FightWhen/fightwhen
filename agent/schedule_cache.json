@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-09T16:00:57.750929+00:00",
+ "_last_full_run": "2026-12-09T17:52:12.146611+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -214,7 +214,7 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "ufc": {
-  "fp": "40c9b5e74d54e151",
+  "fp": "6dd08bdd43c2cbbc",
   "events": [
    {
     "name": "Oliveira vs Lopes",
@@ -347,7 +347,7 @@
     "date": "2027-02-27",
     "start_utc": "2027-02-28T01:00:00Z",
     "venue": "Meta APEX, Las Vegas, NV",
-    "broadcaster": "Paramount+",
+    "broadcaster": null,
     "price": null,
     "status": "scheduled",
     "bouts": [
@@ -361,7 +361,7 @@
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-06T23:06:41.818964+00:00"
+  "checked": "2026-12-09T17:52:12.146611+00:00"
  },
  "pfl": {
   "fp": "3f8e471857cc37ad",
@@ -508,7 +508,7 @@
   "checked": "2026-12-08T18:10:43.883497+00:00"
  },
  "matchroom": {
-  "fp": "ceaa962264ec1dc4",
+  "fp": "20b611ea4a0890e8",
   "events": [
    {
     "name": "Diaz VS Chaves",
@@ -619,7 +619,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-09T16:00:57.750929+00:00"
+  "checked": "2026-12-09T17:52:12.146611+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
@@ -938,7 +938,7 @@
   "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "zuffa": {
-  "fp": "4b460fb4d1cf0239",
+  "fp": "f20933b6d2ee91c8",
   "events": [
    {
     "name": "Fury vs Joshua",
@@ -952,26 +952,20 @@
      {
       "a": "Fury",
       "b": "Joshua",
-      "weight": null,
+      "weight": "Heavyweight",
       "title": false
      },
      {
-      "a": "Martin Bakole",
-      "b": "Deontay Wilder",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Vic Pasillas",
+      "a": "Victor Pasillas",
       "b": "Hayato Tsutsumi",
-      "weight": null,
+      "weight": "130 pounds",
       "title": false
      }
     ],
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-09T16:00:57.750929+00:00"
+  "checked": "2026-12-09T17:52:12.146611+00:00"
  },
  "iba": {
   "fp": "49f5ec76525584cc",
