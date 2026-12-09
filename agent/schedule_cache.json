@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-09T11:58:24.249853+00:00",
+ "_last_full_run": "2026-12-09T14:10:39.263610+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -508,7 +508,7 @@
   "checked": "2026-12-08T18:10:43.883497+00:00"
  },
  "matchroom": {
-  "fp": "b2c266826121b76d",
+  "fp": "f0aaf5ea094e90c1",
   "events": [
    {
     "name": "Diaz VS Chaves",
@@ -619,7 +619,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-09T10:14:55.754333+00:00"
+  "checked": "2026-12-09T14:10:39.263610+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
@@ -938,13 +938,13 @@
   "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "zuffa": {
-  "fp": "a522398c6431fbc6",
+  "fp": "eba7dcd8dfd50965",
   "events": [
    {
     "name": "Fury vs Joshua",
     "date": "2026-12-11",
     "start_utc": null,
-    "venue": "Principality Stadium, Cardiff, Wales",
+    "venue": "Cardiff",
     "broadcaster": "Netflix",
     "price": null,
     "status": "scheduled",
@@ -952,14 +952,26 @@
      {
       "a": "Fury",
       "b": "Joshua",
-      "weight": "heavyweight",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Martin Bakole",
+      "b": "Deontay Wilder",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Vic Pasillas",
+      "b": "Hayato Tsutsumi",
+      "weight": null,
       "title": false
      }
     ],
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-09T11:58:24.249853+00:00"
+  "checked": "2026-12-09T14:10:39.263610+00:00"
  },
  "iba": {
   "fp": "49f5ec76525584cc",
