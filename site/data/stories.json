@@ -1,6 +1,61 @@
 [
  {
   "fid": null,
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Riley Says Jake Paul Gets First Title Defense If He Wins",
+  "sum": "Viddal Riley says he'd make Jake Paul his first world title defense, and he expects the fight to be painful for Paul.",
+  "tags": [
+   "Viddal Riley",
+   "Jake Paul"
+  ],
+  "q": "I'd do the first defense of my world title to Jake Paul.",
+  "who": "Viddal Riley",
+  "ctx": "Interview on The MMA Hour",
+  "ev": "RILEY VS PAUL",
+  "body": [
+   "Viddal Riley says that if he wins a world title, Jake Paul will be his first opponent. He says he has always said it, and when the host asked if he would really defend against Paul, he agreed.",
+   "Riley admits Paul doesn't necessarily deserve the shot. He says the call is meant to hold Paul to his own talk about becoming a world champion: “This is his buzz.” He says that as champion, he would be the closest chance Paul gets to prove everyone wrong without it being all talk.",
+   "Asked how the fight would go, Riley laughed off the question, then said “It'll be pain.” He insists he respects every opponent through preparation and discipline, not through how he speaks about them. He says the levels are nowhere near each other and that Paul is not ranked at the moment.",
+   "Why it matters: Riley is trying to put himself in Paul's sights by tying the fight to a world title win. For now it is a conditional callout, and Riley has to win the title first."
+  ],
+  "id": "riley-says-jake-paul-gets-first-title-defense-if-he-wins-ww_0nt",
+  "src": "The MMA Hour",
+  "url": "https://www.youtube.com/watch?v=ww_0nTZpCpg&t=7s",
+  "clip": "https://www.youtube.com/watch?v=ww_0nTZpCpg",
+  "vid": "ww_0nTZpCpg",
+  "published": "2026-12-09T01:05:55.215184Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Vanhouter Says Itauma Was Pushed Too Early Against Hergovich",
+  "sum": "Zuffa's heavyweight prospect says Itauma's title shot came too soon, then predicts Essomba won't last the distance on Friday's Fury-Joshua card.",
+  "tags": [
+   "Da'Mazion Vanhouter",
+   "Moses Itauma",
+   "Michael Essomba"
+  ],
+  "q": "My reaction was he just got pushed too early.",
+  "who": "Da'Mazion Vanhouter",
+  "ctx": "Interview on The Ariel Helwani Show",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Da'Mazion Vanhouter fights Michael Essomba on the Netflix main card this Friday. Asked about Moses Itauma's recent fight with Phil Hergovich, he said Itauma was moved too fast. He pointed out that Itauma hadn't gone the distance before and couldn't keep his gas in the later rounds.",
+   "Vanhouter said Itauma was winning that fight and has the boxing skill. In his view, another fight like the Germaine Franklin bout would have helped before going for the belt. He thinks Itauma can bounce back if he fixes his stamina, and called him a problem if he can do it for all 12 rounds.",
+   "Vanhouter said he doesn't care who he fights and would face anybody at the top. He put his own timeline at maybe two years before he reaches that level, sooner if he can. On Essomba, he said he knows he's muscle-bound and hits hard, but he still predicted: “He won't make the last bell.” How long it takes, he said, he'll work out in the ring.",
+   "Why it matters: Vanhouter is being touted as the next great American heavyweight, and he's drawing a clear line between his own build-up and Itauma's. Friday's main-card fight on Netflix is his chance to show the plan works."
+  ],
+  "id": "vanhouter-says-itauma-was-pushed-too-early-against-hergovich-nhvnqv",
+  "src": "The MMA Hour",
+  "url": "https://www.youtube.com/watch?v=nhvnqVCVyh8&t=983s",
+  "clip": "https://www.youtube.com/watch?v=nhvnqVCVyh8",
+  "vid": "nhvnqVCVyh8",
+  "published": "2026-12-09T01:05:55.215184Z"
+ },
+ {
+  "fid": null,
   "c": "ufc",
   "mood": "Callout",
   "h": "Santos Says Moicano Callout Was A Joke, Eyes Pitbull Next",
