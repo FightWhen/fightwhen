@@ -1,1 +1,1 @@
-{"id": null, "_how": "To put one fight on the home page poster, replace null with its id in quotes, e.g. \"fj\". It stays until that fight is over. Set back to null to let the robots choose."}
+{"id": "fj", "_how": "To put one fight on the home page poster, replace the id in quotes, e.g. \"fj\". It stays until that fight is over. Set to null to let the robots choose."}

@@ -471,6 +471,7 @@ if(keep<arts.length){box.insertAdjacentHTML("afterend",`<button type="button" cl
 addEventListener("resize",()=>{clearTimeout(window.__fn);window.__fn=setTimeout(fitNews,150)});
 addEventListener("load",()=>fitNews());document.fonts&&document.fonts.ready.then(()=>fitNews());
 let showPast=false,showLater=false;
+const isRes=x=>/^result$/i.test(x.mood||"")||/^result-/.test(x.id||"");
 const startOf=x=>+new Date(x.utc||x.d+"T23:59:59Z");
 const isPastF=x=>x.utc?new Date(x.utc)<new Date()-6*36e5:new Date(x.d+"T23:59:59Z")<new Date()-864e5;
 const resText=x=>{const b=x.card&&x.card[0]&&x.card[0].b[0];const r=b&&b[5]&&b[5].res;if(!r)return"";return(r.w==="d"?"Draw":r.w==="nc"?"No contest":(r.w==="a"?b[0]:b[2]).split(" ").pop()+" won")+" · "+r.m+(r.r?", round "+r.r:"")};
@@ -482,12 +483,13 @@ const list=fights.filter(x=>on.includes(x.c)&&!(x.utc?new Date(x.utc)<now-6*36e5
 document.getElementById("sched-count").textContent=list.length+(list.length===1?" event":" events");
 const shownList=list.filter(x=>startOf(x)<=+now+92*864e5),later=list.length-shownList.length;
 const pastList=fights.filter(x=>on.includes(x.c)&&isPastF(x)&&+now-startOf(x)<=30*864e5).sort((a,b)=>startOf(b)-startOf(a));
-document.getElementById("rows").innerHTML=(pastList.length?`<li class="foldli"><button type="button" class="fold res" id="pastfold" aria-expanded="${showPast}"><span class="ftag">Results</span><span class="rlast">${esc(pastList.find(resText)?"Latest: "+resText(pastList.find(resText)):"Last 30 days")}</span><span class="fc">${pastList.length} in 30 days</span><span class="fa" aria-hidden="true">${showPast?"▴":"▾"}</span></button></li>`+(showPast?pastList.map(rowHtml).join(""):""):"")+(list.length?(showLater?list:shownList).map(rowHtml).join("")+(later&&!showLater?`<li class="foldli"><button type="button" class="fold later" id="laterbtn">Show later fights <span class="fc">${later}</span></button></li>`:""):`<li class="empty">Nothing on the calendar for these picks. Turn on another category above.</li>`);
+/* Results live in the news (Results filter), not in the schedule. */
+document.getElementById("rows").innerHTML=(list.length?(showLater?list:shownList).map(rowHtml).join("")+(later&&!showLater?`<li class="foldli"><button type="button" class="fold later" id="laterbtn">Show later fights <span class="fc">${later}</span></button></li>`:""):`<li class="empty">Nothing on the calendar for these picks. Turn on another category above.</li>`);
 const inOn=quotes.filter(x=>on.includes(x.c));
 const nsports=[...new Set(inOn.map(x=>x.c))];
-if(newsSport!=="all"&&!nsports.includes(newsSport))newsSport="all";
-document.getElementById("ntabs").innerHTML=nsports.length>1?[["all","All",inOn.length],...cats.filter(c=>nsports.includes(c.id)).map(c=>[c.id,c.n,inOn.filter(x=>x.c===c.id).length])].map(([id,n,k])=>`<button type="button" class="ntab" data-ns="${id}" aria-pressed="${newsSport===id}">${esc(n)} <span>${k}</span></button>`).join(""):"";
-const qs=newsSport==="all"?inOn:inOn.filter(x=>x.c===newsSport);
+if(newsSport!=="all"&&newsSport!=="results"&&!nsports.includes(newsSport))newsSport="all";
+document.getElementById("ntabs").innerHTML=nsports.length>1?[["all","All",inOn.length],...(inOn.some(isRes)?[["results","Results",inOn.filter(isRes).length]]:[]),...cats.filter(c=>nsports.includes(c.id)).map(c=>[c.id,c.n,inOn.filter(x=>x.c===c.id).length])].map(([id,n,k])=>`<button type="button" class="ntab" data-ns="${id}" aria-pressed="${newsSport===id}">${esc(n)} <span>${k}</span></button>`).join(""):"";
+const qs=newsSport==="all"?inOn:newsSport==="results"?inOn.filter(isRes):inOn.filter(x=>x.c===newsSport);
 const hl=document.getElementById("hl");if(qs.length){hl.href="#story-"+qs[0].id;hl.innerHTML=`<b>Latest</b><span>${esc(qs[0].h)}</span>`;hl.hidden=false}else hl.hidden=true;
 document.getElementById("quotes").innerHTML=qs.length?qs.map((x,i)=>`<article class="q${i===0?" lead":""}"><a class="qa" href="#story-${x.id}"><div class="clip">${pic(x,i)}</div><div class="meta">${tag(x.c)}<span class="mood">${esc(x.mood)}</span></div><h3>${esc(x.h)}</h3><p class="sum">${esc(x.sum)}</p>${x.q?`<blockquote>“${esc(x.q)}”</blockquote><p class="who"><b>${esc(x.who)}</b> · ${esc(x.ctx)}</p>`:""}<p class="fts">${x.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</p><p class="rd">${meta(x)}</p></a></article>`).join(""):`<p class="empty">No quotes yet for these picks. More land after every fight night.</p>`;
 fitNews();
