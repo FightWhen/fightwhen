@@ -899,10 +899,28 @@
      ],
      [
       "King Green",
-      "",
+      "36-18-1",
       "Jared Gordon",
-      "",
-      "Catchweight (165 lbs)"
+      "21-10",
+      "Catchweight (165 lbs)",
+      {
+       "tape": {
+        "a": [
+         "",
+         "5′10″",
+         "71″",
+         ""
+        ],
+        "b": [
+         "38",
+         "5′9″",
+         "68″",
+         "Orthodox"
+        ]
+       },
+       "ca": "USA",
+       "cb": "USA"
+      }
      ]
     ],
     "w": "Paramount+"
@@ -1066,17 +1084,53 @@
     "b": [
      [
       "Malcolm Wellmaker",
-      "",
+      "10-3",
       "John Yannis",
       "",
-      "Featherweight"
+      "Featherweight",
+      {
+       "tape": {
+        "a": [
+         "32",
+         "5′10″",
+         "71.5″",
+         ""
+        ],
+        "b": [
+         "",
+         "5′7″",
+         "70.5″",
+         ""
+        ]
+       },
+       "ca": "USA",
+       "cb": "USA"
+      }
      ],
      [
       "Angela Hill",
-      "",
+      "19-16",
       "Shanelle Dyer",
-      "",
-      "Women's Strawweight"
+      "8-1",
+      "Women's Strawweight",
+      {
+       "tape": {
+        "a": [
+         "",
+         "5′3″",
+         "64″",
+         ""
+        ],
+        "b": [
+         "",
+         "5′6″",
+         "65″",
+         ""
+        ]
+       },
+       "ca": "USA",
+       "cb": "GBR"
+      }
      ]
     ],
     "w": "Paramount+ · UFC Fight Pass"

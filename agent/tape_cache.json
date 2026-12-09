@@ -1326,5 +1326,98 @@
   "sources": [
    "https://www.ufc.com/athlete/cody-haddon"
   ]
+ },
+ "king-green": {
+  "v": 2,
+  "checked": "2026-12-09",
+  "values": {
+   "height_in": 70.0,
+   "reach_in": 71.0,
+   "country": "USA",
+   "record": "36-18-1"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.ufc.com/athlete/king-green"
+  ]
+ },
+ "jared-gordon": {
+  "v": 2,
+  "checked": "2026-12-09",
+  "values": {
+   "dob": "1988-09-06",
+   "height_in": 69.0,
+   "reach_in": 68.0,
+   "stance": "Orthodox",
+   "country": "USA",
+   "record": "21-10"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Jared Gordon",
+   "https://www.ufc.com/athlete/jared-gordon"
+  ]
+ },
+ "malcolm-wellmaker": {
+  "v": 2,
+  "checked": "2026-12-09",
+  "values": {
+   "dob": "1994-06-04",
+   "height_in": 70.0,
+   "reach_in": 71.5,
+   "country": "USA",
+   "record": "10-3"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata",
+   "https://www.ufc.com/athlete/malcolm-wellmaker"
+  ]
+ },
+ "john-yannis": {
+  "v": 2,
+  "checked": "2026-12-09",
+  "values": {
+   "height_in": 67.0,
+   "reach_in": 70.5,
+   "country": "USA"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.ufc.com/athlete/john-yannis"
+  ]
+ },
+ "angela-hill": {
+  "v": 2,
+  "checked": "2026-12-09",
+  "values": {
+   "height_in": 63.0,
+   "reach_in": 64.0,
+   "country": "USA",
+   "record": "19-16"
+  },
+  "conflicts": [
+   "dob: 1988-01-12 (Wikidata), 1985-01-12 (Wikipedia: Angela Hill)"
+  ],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Angela Hill",
+   "https://www.ufc.com/athlete/angela-hill"
+  ]
+ },
+ "shanelle-dyer": {
+  "v": 2,
+  "checked": "2026-12-09",
+  "values": {
+   "height_in": 66.0,
+   "reach_in": 65.0,
+   "country": "GBR",
+   "record": "8-1"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.ufc.com/athlete/shanelle-dyer"
+  ]
  }
 }
