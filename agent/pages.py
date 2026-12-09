@@ -315,7 +315,9 @@ body{{background-color:#E9E5D8}}
 .art .src{{font-family:Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;font-size:12px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;color:var(--ink)}}
 .art p{{font-family:'Source Serif 4',Georgia,serif}}
 .art .thumb+p::first-letter{{float:left;font:900 64px/.82 'Playfair Display',Georgia,serif;margin:6px 8px 0 0}}
-.thumb{{position:relative;background:#DCD7C8}}
+.thumb{{position:relative;background:#DCD7C8}}.thumb img{{filter:grayscale(1) contrast(1.15) brightness(1.04);transition:filter .25s}}
+.thumb::after{{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(28,23,18,.32) 1px,transparent 1.4px);background-size:4px 4px;mix-blend-mode:multiply;transition:opacity .25s}}
+.thumb:hover img{{filter:none}}.thumb:hover::after{{opacity:0}}
 blockquote{{border-left:0;border-top:4px solid var(--ink);border-bottom:4px solid var(--ink);padding:14px 0;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;font-size:24px;line-height:1.25}}
 blockquote cite{{font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase}}</style>
 </head>
