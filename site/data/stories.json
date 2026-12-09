@@ -2,6 +2,167 @@
  {
   "fid": null,
   "c": "boxing",
+  "mood": "Hype",
+  "h": "Jake Paul's Return Will Be Streamed by Prime Video and DAZN",
+  "sum": "BoxingScene reports that Jake Paul's return will be streamed by Prime Video and DAZN.",
+  "tags": [
+   "Jake Paul",
+   "Prime Video",
+   "DAZN"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that Jake Paul's return will be streamed by Prime Video and DAZN.",
+   "The item does not give the opponent, date or venue for the return."
+  ],
+  "id": "brief-jake-pauls-return-will-be-streamed-by-prime-video-and-dazn-0e05e6",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/jake-pauls-return-will-be-streamed-by-prime-video-and-dazn",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-09T09:18:58Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Shakur Stevenson Signs Multi-Fight Deal With Matchroom Boxing",
+  "sum": "Shakur Stevenson has signed a multi-fight deal with Matchroom Boxing, according to BoxingScene.",
+  "tags": [
+   "Shakur Stevenson",
+   "Matchroom Boxing"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that Shakur Stevenson has signed a multi-fight deal with Matchroom Boxing.",
+   "The item does not give the terms of the agreement, any fight dates or opponents."
+  ],
+  "id": "brief-shakur-stevenson-signs-multi-fight-deal-with-matchroom-boxin-c743ad",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/shakur-stevenson-signs-multi-fight-deal-with-matchroom-boxing",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-09T09:18:58Z"
+ },
+ {
+  "fid": "2026-12-13-erislandy-lara-vs-tim-tszyu",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Thurman Leans Lara 60/40 Over Tszyu In Styles Clash",
+  "sum": "Keith Thurman sees Lara as the sharper, bigger man and gives him the edge, though he says a Tszyu win would be a huge statement.",
+  "tags": [
+   "Keith Thurman",
+   "Erislandy Lara",
+   "Tim Tszyu"
+  ],
+  "q": "I would say 60/40 uh leaning towards Lara.",
+  "who": "Keith Thurman",
+  "ctx": "Interview with Fight Hub TV",
+  "ev": "LARA VS TSZYU",
+  "body": [
+   "Keith Thurman is giving Erislandy Lara the edge over Tim Tszyu, putting it at 60/40. He calls Lara the bigger man in height and reach, and the sharper fighter. He also says Lara is a great fighter and that the matchup is challenging for Tszyu.",
+   "Thurman points to how Tszyu was being caught by Errol Spence's little one-twos. He says Spence isn't a big combination puncher, and argues that Lara's spacing and Cuban style could cause Tszyu even more trouble. His point is that styles make fights.",
+   "He says that is why some people don't like this matchup for Tszyu. Even so, Thurman says: “Tim Tszyu winning this would be such a big statement.”",
+   "Why it matters: Thurman has fought at the top level, and his read is that Tszyu faces a stylistic problem in Lara. A win would still be a major result for Tszyu."
+  ],
+  "id": "thurman-leans-lara-60-40-over-tszyu-in-styles-clash-e30kgc",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=E30kGcRRkwc&t=51s",
+  "clip": "https://www.youtube.com/watch?v=E30kGcRRkwc",
+  "vid": "E30kGcRRkwc",
+  "published": "2026-12-09T09:16:10.181547Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Hitchins Says He Built His Career Without Handouts After Tank Spat",
+  "sum": "Richardson Hitchins answers Gervonta Davis's online comment, insists nobody handed him anything, and describes a brief, cordial run-in with Tank before the Lamont Roach bout.",
+  "tags": [
+   "Richardson Hitchins",
+   "Gervonta Davis"
+  ],
+  "q": "I put the work in myself. Nobody gave me no change. Nobody gave me no cars. Nobody bought me no apartment.",
+  "who": "Richardson Hitchins",
+  "ctx": "Interview with Fight Hub TV",
+  "ev": "HITCHINS VS TANK BEEF",
+  "body": [
+   "Richardson Hitchins has responded to his social media back-and-forth with Gervonta Davis. Asked for clarity on the beef, he said \"it is what it is\" and admitted the two have history. Tank felt he helped Hitchins, he said, while Hitchins feels he has helped Tank.",
+   "Hitchins focused on the comment Tank made about him. He said no one used their platform to get him on an undercard, and that he earned every opportunity himself. He now calls himself champion and says he is making the best of it.",
+   "He also described a chance meeting with Tank in Manhattan around the Lamont Roach bout, a day or so before the weigh-in. Hitchins said “It was brief. It was cordial.” He said there was no animosity. He added that his focus is on building his legacy and that the beef doesn't really bother him.",
+   "Why it matters: The online war of words between two big names has now drawn a public answer from Hitchins. He is downplaying any bad blood, but his line about nobody giving him anything is a clear response to Tank."
+  ],
+  "id": "hitchins-says-he-built-his-career-without-handouts-after-tan-2jysfj",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=2JysFJvMZAU&t=194s",
+  "clip": "https://www.youtube.com/watch?v=2JysFJvMZAU",
+  "vid": "2JysFJvMZAU",
+  "published": "2026-12-09T09:16:10.181547Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Hitchins Claims Davis Holds Real Hate After Friendship Soured",
+  "sum": "Richardson Hitchins walks through how his friendship with Gervonta Davis fell apart, and he doesn't hold back on his former friend's character.",
+  "tags": [
+   "Richardson Hitchins",
+   "Gervonta Davis",
+   "Shakur Stevenson"
+  ],
+  "q": "Gervonta got like a bully type mentality. He's a bully cuz Gervonta is really soft.",
+  "who": "Richardson Hitchins",
+  "ctx": "Sit-down interview on FightHype",
+  "ev": "HITCHINS VS DAVIS",
+  "body": [
+   "Hitchins says he became close with Gervonta Davis after meeting through a mutual friend, and that he looked up to Davis as a talented fighter. He says Davis would make the drive to New York, where Hitchins showed him around the city.",
+   "Then things changed. Hitchins says that once he started making his own money, “It just started getting really weird”. He believes Davis now has real hate toward him and says “love turn to hate”.",
+   "Hitchins describes a dice game at his home that turned into a heated back-and-forth between Davis and a cousin of his. He also says Davis flinched when he saw him outside a hotel days before the Lamont fight. He thinks Davis's later press conference remarks were really about his own long-running arguments with Davis over Shakur Stevenson.",
+   "Why it matters: Hitchins and Davis are both world champions, and this is a public, personal split between two of boxing's names. There is no fight booked between them, but the bad blood keeps growing."
+  ],
+  "id": "hitchins-claims-davis-holds-real-hate-after-friendship-soure--5me_h",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=-5ME_hhLiC4&t=429s",
+  "clip": "https://www.youtube.com/watch?v=-5ME_hhLiC4",
+  "vid": "-5ME_hhLiC4",
+  "published": "2026-12-09T09:16:10.181547Z"
+ },
+ {
+  "fid": "ufc335",
+  "c": "ufc",
+  "mood": "Hungry",
+  "h": "Johnson Says Words Won't Matter In Moreno Fight At UFC 335",
+  "sum": "Charles Johnson isn't fixated on Brandon Moreno's name. He expects Moreno to lean on his jab and says this fight is about redemption in Vegas.",
+  "tags": [
+   "Charles Johnson",
+   "Brandon Moreno"
+  ],
+  "q": "Words won't matter. You got to go out here and you got to check the boxes and you got to perform on that night when it's time to perform.",
+  "who": "Charles Johnson",
+  "ctx": "Fight week interview with MMA Junkie",
+  "ev": "JOHNSON VS MORENO",
+  "body": [
+   "Charles Johnson says he doesn't make much of Brandon Moreno's reputation going into their flyweight fight at UFC 335. He calls Moreno great and says he is in a strong position, but says it's on him to take that position away.",
+   "Johnson expects Moreno to build everything off his boxing. In his words, Moreno will “definitely want to win the fight behind his jab and his boxing and his right hand”. Johnson says he has been exposed to enough boxing matches to be ready for it. He also says he will stay disciplined and that both men are great in certain areas.",
+   "He also called the card's venue a chance at redemption. “it's redemption for me man. January was tough” he said, adding that he had never fought at T-Mobile Arena before and wants a new emotional tie to Vegas. He called 2026 a character-building year and said the fight is definitely a \"now\" moment, though not a never.",
+   "Why it matters: Johnson sees a win over a former champion as a way to turn a tough year into momentum, and he says he is ready to take it on a stacked year-end card."
+  ],
+  "id": "johnson-says-words-won-t-matter-in-moreno-fight-at-ufc-335-f92sno",
+  "src": "MMA Junkie",
+  "url": "https://www.youtube.com/watch?v=f92sNoSTAPs&t=236s",
+  "clip": "https://www.youtube.com/watch?v=f92sNoSTAPs",
+  "vid": "f92sNoSTAPs",
+  "published": "2026-12-09T09:16:10.181547Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
   "mood": "Hungry",
   "h": "Norman Vows To Force His Way Into Title Mix After Ramos",
   "sum": "Brian Norman Jr. says a win over Abel Ramos will put him in the title picture, and he plans to climb every ranking to force fights.",
