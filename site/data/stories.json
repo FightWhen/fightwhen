@@ -2,6 +2,33 @@
  {
   "fid": "fj",
   "c": "boxing",
+  "mood": "Mind games",
+  "h": "Fury Wins Coin Toss, Sends Joshua Out First",
+  "sum": "Fury won the coin toss and chose the walkout order, so Joshua goes first. The mood at the face-off was noticeably cooler than last time.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "I know what you are. I can see into your soul.",
+  "who": "Tyson Fury",
+  "ctx": "Face-off and press conference",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Tyson Fury won the coin toss at the press conference, which gave him the call on the walkout order. He chose for Anthony Joshua to walk first.",
+   "Fury opened his remarks with a stare-down style message, saying he knows what he's dealing with and promising people will find out what the Gypsy King is. He also joked about winning the toss again, calling himself a lucky Gypsy.",
+   "The host noted the two had been cordial at their last meeting and said this one felt different. Asked what had changed, Joshua kept it simple: “We're here for a fight.” They were two days out at that point.",
+   "Why it matters: The host said the winner will join Muhammad Ali, Lennox Lewis and Evander Holyfield as a three-time heavyweight world champion. With the friendliness gone, the build-up has turned more serious."
+  ],
+  "id": "fury-wins-coin-toss-sends-joshua-out-first-zufy43",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=zufy43hjjPc&t=183s",
+  "clip": "https://www.youtube.com/watch?v=zufy43hjjPc",
+  "vid": "zufy43hjjPc",
+  "published": "2026-12-09T16:37:48.145171Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
   "mood": "Respect",
   "h": "Fury Tells Joshua His Tragedy Prompted The Comeback",
   "sum": "Fury says news of Joshua's tragedy pulled him out of a holiday and into a decision to fight again. It's a rare personal side to the build-up.",
