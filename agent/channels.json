@@ -155,5 +155,8 @@
   "results",
   "trainer",
   "sparring"
- ]
+ ],
+ "news_per_day": 12,
+ "news_fight_window_days": 30,
+ "_news_focus": "News is limited to main stories: main-event fighters in the next 30 days, recent results, and the big names in fighters.json. news_per_day caps written stories per Chicago day; results, previews and roundups don't count."
 }

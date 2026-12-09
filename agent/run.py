@@ -19,6 +19,8 @@ import unicodedata
 
 import anthropic
 import requests
+
+import focus
 from youtube_transcript_api import YouTubeTranscriptApi
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -373,7 +375,11 @@ def main():
 
     mode = "fight-night" if fight_night(fights) else "normal"
     log(f"Run at {NOW:%Y-%m-%d %H:%M} UTC ({mode} mode)")
-    words = watch_words(fights)
+    # Main stories only: the video has to be about a main-event fighter in the next 30 days,
+    # a recent result, or a big name (see focus.py). Checked before paying for anything.
+    words = focus.words_for(focus.main_names(fights))
+    room = focus.room(published)
+    log(f"Room for {room} more stories today (cap {focus.DAILY_CAP}).")
     new = []
 
     candidates = []
@@ -404,10 +410,18 @@ def main():
     limit = CONFIG.get("max_transcripts_per_run", 40)
     checked = 0
 
+    ranked = []
     for video in unique.values():
-        state["seen"].append(video["id"])
-        if not looks_relevant(video, words):
+        days = focus.match(video["title"] + " " + video["description"], words)
+        if days is None:
+            state["seen"].append(video["id"])     # not a main story: never pay for it
             continue
+        ranked.append((days, video))
+    ranked.sort(key=lambda x: x[0])               # soonest big fights first
+    for _, video in ranked:
+        if sum(1 for s in new if (s.get("mood") or "").lower() != "result") >= room:
+            break                                 # today's cap is used up; these wait for tomorrow's room
+        state["seen"].append(video["id"])
         if checked >= limit:
             state["seen"].pop()  # leave it for the next run
             continue
