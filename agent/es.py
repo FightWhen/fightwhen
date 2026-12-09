@@ -107,21 +107,21 @@ def head(title, desc, url, en, image=None, ld=()):
 <link rel="alternate" hreflang="es" href="{P.BASE}{url}">
 <link rel="alternate" hreflang="en" href="{P.BASE}{en}">
 <link rel="alternate" hreflang="x-default" href="{P.BASE}{en}">
-<meta name="theme-color" content="#EADCBE">
+<meta name="theme-color" content="#0F0E0C">
 <meta property="og:type" content="website"><meta property="og:site_name" content="FightWhen"><meta property="og:locale" content="es_MX">
 <meta property="og:url" content="{P.BASE}{url}"><meta property="og:title" content="{P.e(title)}">
 <meta property="og:description" content="{P.e(desc)}"><meta property="og:image" content="{image or P.BASE + '/og.png'}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Oswald:wght@500;600;700&family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
 {lds}
 <style>{P.CSS}
-.lang{{margin-left:auto;margin-right:14px;color:var(--soft);font-size:14px;text-decoration:none}}.lang:hover{{color:var(--red)}}
+.lang{{margin-left:auto;margin-right:14px;color:var(--soft);font-size:14px;text-decoration:none}}.lang:hover{{color:#F2EBDD}}
 .sched{{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}}
-.sched a{{display:grid;grid-template-columns:3.4em 1fr auto;gap:14px;align-items:center;background:var(--card);border:1.5px solid var(--ink);border-radius:0;padding:12px 16px;text-decoration:none;color:var(--ink)}}
-.sched .d{{font-family:"Alfa Slab One",Georgia,serif;font-size:26px;line-height:1;text-align:center}}.sched .d small{{display:block;font:600 10px Inter,sans-serif;color:var(--soft);letter-spacing:.08em;text-transform:uppercase;margin-top:4px}}
-.sched b{{display:block;font:600 18px Oswald,sans-serif}}.sched span{{color:var(--soft);font-size:13px}}
+.sched a{{display:grid;grid-template-columns:3.4em 1fr auto;gap:14px;align-items:center;background:#1B1915;border-radius:14px;padding:12px 16px;text-decoration:none;color:#F2EBDD}}
+.sched .d{{font-family:Anton,Impact,sans-serif;font-size:26px;line-height:1;text-align:center}}.sched .d small{{display:block;font:600 10px Inter,sans-serif;color:var(--soft);letter-spacing:.08em;text-transform:uppercase;margin-top:4px}}
+.sched b{{display:block;font-size:16px}}.sched span{{color:var(--soft);font-size:13px}}
 .sched .t{{text-align:right;font-weight:700;white-space:nowrap}}.sched .t small{{display:block;color:var(--soft);font-weight:500;font-size:12px}}
 @media(max-width:520px){{.sched a{{grid-template-columns:3em 1fr}}.sched .t{{grid-column:2;text-align:left}}}}
 </style>
