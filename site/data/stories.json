@@ -1,5 +1,88 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Fury Tells Joshua His Tragedy Prompted The Comeback",
+  "sum": "Fury says news of Joshua's tragedy pulled him out of a holiday and into a decision to fight again. It's a rare personal side to the build-up.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "And you think how precious life is and how short it can be to not do something you really want to do.",
+  "who": "Tyson Fury",
+  "ctx": "Face-to-face conversation with Anthony Joshua, in a video from The Ring Magazine",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Tyson Fury told Anthony Joshua that Joshua's tragedy earlier this year is what prompted him to return. He opened by saying “you've inspired me to come back.” Joshua acknowledged that Fury had said it before.",
+   "Fury said he was on a month-long holiday in Thailand with his family, doing a little training in the sunshine and feeling good. Then he heard about Joshua's tragedy, which he said deflated him.",
+   "That news made him think about how precious and short life is. Fury said: “this is the turning moment for me.” The conversation then turned to loss. The talk was humbling and there was no trash talk.",
+   "Why it matters: Fury has given a clear and personal reason for his comeback, and he credits Joshua for it. That sets an unusually respectful tone going into their fight on December 11."
+  ],
+  "id": "fury-tells-joshua-his-tragedy-prompted-the-comeback-hdi9hv",
+  "src": "The Ring Magazine",
+  "url": "https://www.youtube.com/watch?v=HDI9hVWFmt0&t=31s",
+  "clip": "https://www.youtube.com/watch?v=HDI9hVWFmt0",
+  "vid": "HDI9hVWFmt0",
+  "published": "2026-12-09T14:50:13.074600Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Haye Says Fury's Body Is The One Likely To Fall Apart",
+  "sum": "Haye can't call the styles but backs the fresher body, and says Fury's is likelier to fall apart. He also waves off sparring knockdown talk.",
+  "tags": [
+   "David Haye",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "I think out of the two of them, if one of their bodies are going to fall apart, it's going to be Tyson Fury.",
+  "who": "David Haye",
+  "ctx": "Fight week interview with The Ring's Louis Hart in Cardiff",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Former cruiserweight champion David Haye says he can't predict how Fury vs Joshua will play out stylistically, because he doesn't know what each man will bring. His pick comes down to longevity. He says the fighter who looks after himself best outside camp lasts longest, and with both men a similar age, he'd go with the one whose body is fresher.",
+   "He stops short of naming a winner outright, but his logic points away from Fury. Haye also said he wasn't impressed by either man's last fight. He thinks both would admit the same on reflection, and that neither can bring that kind of performance into Friday night.",
+   "Haye also brushed off the sparring claims. The interviewer noted that Eddie Hearn said Fury was dropped in sparring, and that Joshua had a mark by his left eye at the face-off. Haye said it means nothing, because “sparring is practice” and getting dropped just shows a fighter has live sparring partners. He said Joshua's mark means he has been getting good rounds.",
+   "Why it matters: Haye's pick rests on age and durability rather than styles or sparring rumours. It also adds a respected voice to the argument over which heavyweight has more left."
+  ],
+  "id": "haye-says-fury-s-body-is-the-one-likely-to-fall-apart-znxizs",
+  "src": "The Ring Magazine",
+  "url": "https://www.youtube.com/watch?v=ZNXIzsYUuKY&t=295s",
+  "clip": "https://www.youtube.com/watch?v=ZNXIzsYUuKY",
+  "vid": "ZNXIzsYUuKY",
+  "published": "2026-12-09T14:50:13.074600Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Atlas Says Piñeiro's Experience Beat Vasquez's Youth And Speed",
+  "sum": "Teddy Atlas says veteran Stephanie Piñeiro dominated Litzy Vasquez at home in Puerto Rico, and he explains the game plan mistake that kept Vasquez walking into left hands.",
+  "tags": [
+   "Stephanie Piñeiro",
+   "Litzy Vasquez",
+   "Teddy Atlas"
+  ],
+  "q": "Experience matters, you know, and sometimes being older is not a detriment.",
+  "who": "Teddy Atlas",
+  "ctx": "Post-fight commentary on The Fight with Teddy Atlas, recapping his Wynn Records Network call",
+  "ev": "PIÑEIRO VS VASQUEZ",
+  "body": [
+   "Teddy Atlas called Stephanie Piñeiro's win over Litzy Vasquez on the Wynn Records Network, on a Salita Promotions card. Multiple titles were on the line. Piñeiro fought in front of her fans in Puerto Rico, and Atlas said she won every round or most rounds, though the rounds stayed competitive.",
+   "Atlas put it down to experience against youth. Vasquez is 11 years younger and has speed and talent, but he said Piñeiro had faced better competition. His main complaint was the game plan. Vasquez kept moving straight in on a southpaw who sets on her legs to punch, instead of using her mobility to get angles.",
+   "He said the result was predictable once she kept doing it: “There was not a round she didn't eat left hands for that reason.” He also praised Vasquez's resolve, pointing to “the heart, the fire, the desire, the will of Vasquez,” and said she made every round a firefight even though that cost her.",
+   "Why it matters: Atlas says Piñeiro's win came from veteran craft against a younger fighter who didn't adjust to a southpaw. He says he will call more Salita Promotions fights, with the next one to be announced once confirmed."
+  ],
+  "id": "atlas-says-pineiro-s-experience-beat-vasquez-s-youth-and-spe-o0jmet",
+  "src": "THE FIGHT with Teddy Atlas",
+  "url": "https://www.youtube.com/watch?v=o0jMEt0_c50&t=64s",
+  "clip": "https://www.youtube.com/watch?v=o0jMEt0_c50",
+  "vid": "o0jMEt0_c50",
+  "published": "2026-12-09T14:50:13.074600Z"
+ },
+ {
   "fid": null,
   "c": "boxing",
   "mood": "Result",
