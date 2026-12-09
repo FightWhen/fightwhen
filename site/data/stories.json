@@ -1,5 +1,61 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hungry",
+  "h": "Clarke Says He Lobbied For Wilder Fight But Got Nowhere",
+  "sum": "Frazer Clarke says he called all the necessary people to get in the mix for a Wilder fight, and says the calls went nowhere.",
+  "tags": [
+   "Frazer Clarke",
+   "Deontay Wilder"
+  ],
+  "q": "I rang all the necessary parties and spoke to them and said, look, I'm ready. I'm fit. I'm ready. I'm here.",
+  "who": "Frazer Clarke",
+  "ctx": "Interview with Fight Hub TV",
+  "ev": "CLARKE ON WILDER",
+  "body": [
+   "Frazer Clarke says he wanted in on a fight with Deontay Wilder and made sure the right people knew it. He told Fight Hub TV he contacted everyone he felt he needed to.",
+   "Clarke said he put himself in the conversation and delivered the same message every time: he was fit and ready to go. He also said he had trained hard with Wilder in mind. His verdict on the response was blunt: he got no traction. “I tried.”",
+   "The comments came as Clarke spoke about the Fury vs Joshua build-up. He said he didn't want to pick a winner and just wanted to see a good fight.",
+   "Why it matters: Clarke is making it plain he was available and wanted the Wilder fight, and that his push went nowhere. It shows the frustration of a heavyweight who feels passed over."
+  ],
+  "id": "clarke-says-he-lobbied-for-wilder-fight-but-got-nowhere-dbu3uf",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=DBu3UFUwdCk&t=247s",
+  "clip": "https://www.youtube.com/watch?v=DBu3UFUwdCk",
+  "vid": "DBu3UFUwdCk",
+  "published": "2026-12-09T18:03:59.164141Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Hearn Says Joshua Turned Down $20M To Keep Fury Fight In UK",
+  "sum": "Hearn alleges Zuffa made a second $10 million offer behind his back, and he rips Dana White for missing the Fury-Joshua press conference.",
+  "tags": [
+   "Eddie Hearn",
+   "Anthony Joshua",
+   "Tyson Fury",
+   "Dana White"
+  ],
+  "q": "Anthony Joshua turned down $20 million to keep this fight in the UK.",
+  "who": "Eddie Hearn",
+  "ctx": "Post-press conference interview with iFL TV in Cardiff",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Eddie Hearn says Anthony Joshua is the reason Fury vs Joshua is happening in the UK. He claims the first offer was $10 million, and that Zuffa then went around him with another $10 million in what he called an illegal approach. He says Joshua turned both down.",
+   "Hearn also answered Frank Warren's claim about Saudi Arabia. He says a deal was signed for Saudi Arabia years ago because that was the only way the fight could happen. He says that when the current fight was signed, Joshua insisted on the UK and refused a push to move it to the US.",
+   "He then went after Dana White for not turning up. Hearn says he expected White at the press conference, and that he had prepared a list of positive things Zuffa had done for the promotion, meant to make peace. After White stayed away, he said “Mr. White can't lace my boots.” Hearn says he is on Piers Morgan tonight and wants to go live opposite White.",
+   "Why it matters: The promotional war around Fury vs Joshua is getting personal just days before fight night. Hearn is publicly accusing Zuffa of going behind his back."
+  ],
+  "id": "hearn-says-joshua-turned-down-20m-to-keep-fury-fight-in-uk-vhizr_",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=vhiZr_b4SlY&t=242s",
+  "clip": "https://www.youtube.com/watch?v=vhiZr_b4SlY",
+  "vid": "vhiZr_b4SlY",
+  "published": "2026-12-09T18:03:59.164141Z"
+ },
+ {
   "fid": "fj",
   "c": "boxing",
   "mood": "Mind games",
