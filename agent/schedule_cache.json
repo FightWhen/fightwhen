@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-10T18:46:56.197175+00:00",
+ "_last_full_run": "2026-12-10T20:44:51.486613+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -508,7 +508,7 @@
   "checked": "2026-12-08T18:10:43.883497+00:00"
  },
  "matchroom": {
-  "fp": "489020ec74639b6d",
+  "fp": "3952bc12cf0d386f",
   "events": [
    {
     "name": "Diaz VS Chaves",
@@ -619,7 +619,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-10T18:46:56.197175+00:00"
+  "checked": "2026-12-10T20:44:51.486613+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
@@ -765,9 +765,9 @@
   "checked": "2026-12-02T20:25:12.511737+00:00"
  },
  "card:Tyson Fury vs. Anthony Joshua": {
-  "fp": "be11da09b417ff06",
+  "fp": "34f4db61f61f5cfe",
   "bouts": [],
-  "checked": "2026-12-10T15:11:35.137251+00:00"
+  "checked": "2026-12-10T20:44:51.486613+00:00"
  },
  "card:Bare Knuckle Fighting Championship": {
   "fp": "c7295b16ef0bf1b8",
