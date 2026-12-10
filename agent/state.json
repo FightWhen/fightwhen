@@ -1,11 +1,5 @@
 {
  "seen": [
-  "KMDGJ4-Lhqo",
-  "QspoF7LhH0o",
-  "gUn53Xk7xig",
-  "e2CTBOamMr4",
-  "4GuNg3WT6E0",
-  "Lg735SHFudw",
   "_ret5fxNmcI",
   "3Mb2hGM7WFk",
   "uObYKQ6DBx0",
@@ -2999,64 +2993,15 @@
   "45u6JG5E994",
   "_SH1Yne_-Yw",
   "OirBMtkz9gQ",
-  "24DCd3LkT0s"
+  "24DCd3LkT0s",
+  "2I_ByHlaS4Q",
+  "89hF9TX2MBo",
+  "ftQsDwUaHsU",
+  "vDdjhXPuh4s",
+  "Qucdnze1jhU",
+  "ToJVCBOXelk"
  ],
- "pending": [
-  {
-   "fid": "fj",
-   "c": "boxing",
-   "mood": "Hungry",
-   "h": "Wilder Calls Bakole An Obstacle, Says Willing To Die In Ring",
-   "sum": "At the final presser, Wilder said Bakole is an obstacle he must clear and that he alone is willing to die in the ring.",
-   "tags": [
-    "Deontay Wilder",
-    "Martin Bakole"
-   ],
-   "q": "if you ain't willing to do that, then get out of my way because I'm coming.",
-   "who": "Deontay Wilder",
-   "ctx": "Final press conference with Fight Hub TV",
-   "ev": "WILDER VS BAKOLE",
-   "body": [
-    "Asked who Bakole is standing in front of, Wilder said he is in the sport to fight whoever sits at the top. When it was put to him that Bakole is an obstacle to get rid of, he answered \"Most definitely.\"",
-    "Wilder then claimed to be the only fighter willing to die in the ring, literally, and told anyone not prepared to do the same to get out of his way. He said he only got into boxing because of his daughter's spina bifida: “I only got into this business because of my daughter that was born with spina bifida.”",
-    "Bakole stayed calmer. He thanked Wilder for accepting the fight, said he does not care about the right hand, and said the bout means a lot to him. He also made his own call: “I think Friday night is going to be Martin Bakole.”",
-    "Why it matters: Wilder frames Bakole as the roadblock between him and the top of the heavyweight division, while Bakole sees this as a career-defining night. Neither man is talking like an opponent in a tune-up."
-   ],
-   "id": "wilder-calls-bakole-an-obstacle-says-willing-to-die-in-ring-8wv6sg",
-   "src": "Fight Hub TV",
-   "url": "https://www.youtube.com/watch?v=8WV6sGjzrlc&t=1316s",
-   "clip": "https://www.youtube.com/watch?v=8WV6sGjzrlc",
-   "vid": "8WV6sGjzrlc",
-   "published": "2026-12-09T16:37:48.145171Z"
-  },
-  {
-   "fid": null,
-   "c": "boxing",
-   "mood": "Bold prediction",
-   "h": "Wilder Predicts Knockout While Bakole Promises Punishment",
-   "sum": "Asked if their heavyweight fight ends in a knockout, Wilder said it definitely does. Bakole said he's not hunting a stoppage anymore and wants to punish.",
-   "tags": [
-    "Deontay Wilder",
-    "Martin Bakole"
-   ],
-   "q": "I don't look for knockout anymore, but I'm jumping there for punishment.",
-   "who": "Martin Bakole",
-   "ctx": "Final press conference ahead of the Netflix boxing card",
-   "ev": "WILDER VS BAKOLE",
-   "body": [
-    "At the final press conference, both heavyweights were asked whether their fight ends in a knockout. Wilder answered first and left no room for doubt: “This fight definitely ends in a knockout.”",
-    "Bakole took a different line. He said he no longer goes looking for the stoppage and wants to punish Wilder instead. He also said Friday night is going to belong to him.",
-    "Bakole added that everyone knows about Wilder's big shot, but questioned whether Wilder has anything else if that punch is taken away. He said he is not afraid or scared of anything and noted that in heavyweight boxing one punch can change everything.",
-    "Why it matters: Wilder is promising a finish, while Bakole is talking about a longer night of damage. Whichever plan works could decide who stays in the heavyweight conversation."
-   ],
-   "id": "wilder-predicts-knockout-while-bakole-promises-punishment-rccbzt",
-   "src": "Seconds Out",
-   "url": "https://www.youtube.com/watch?v=rCcbztqSbTc&t=267s",
-   "clip": "https://www.youtube.com/watch?v=rCcbztqSbTc",
-   "vid": "rCcbztqSbTc",
-   "published": "2026-12-09T16:37:48.145171Z"
-  }
- ],
+ "pending": [],
  "channel_ids": {
   "EsNews Boxing (Elie Seckbach)": "UCI-Oq7oFGakzSzHFlTtsUsQ",
   "iFL TV": "UCdl_gZZR6BtKi45eHFGAduw",
@@ -3091,7 +3036,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-10T02:21:37.612807Z",
+ "last_full_run": "2026-12-10T04:10:07.427298Z",
  "last_search": "2026-12-10T02:21:37.612807Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
@@ -3494,6 +3439,8 @@
   "weekend-2026-12-04",
   "weekend-2026-12-11",
   "white-reveals-he-apologized-to-obama-after-hokit-s-remarks-xzmnac",
+  "wilder-calls-bakole-an-obstacle-says-willing-to-die-in-ring-8wv6sg",
+  "wilder-predicts-knockout-while-bakole-promises-punishment-rccbzt",
   "wilder-says-bakole-will-be-boogeyman-only-in-his-own-mind-i74muc",
   "wilder-says-he-tried-to-make-joshua-fight-happen-yfq_yw",
   "wilder-took-bakole-fight-without-hesitation-after-opponent-s-k7zzcu",
