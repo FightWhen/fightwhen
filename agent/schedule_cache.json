@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-10T02:11:20.481973+00:00",
+ "_last_full_run": "2026-12-10T04:02:12.582535+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -508,10 +508,10 @@
   "checked": "2026-12-08T18:10:43.883497+00:00"
  },
  "matchroom": {
-  "fp": "e8f6143b17addfd4",
+  "fp": "383b648b894c90aa",
   "events": [
    {
-    "name": "Diaz VS Chaves",
+    "name": "Diaz vs Chaves",
     "date": "2026-12-10",
     "start_utc": null,
     "venue": "Caribe Royale, Orlando, Florida, USA",
@@ -529,7 +529,7 @@
     "c": "boxing"
    },
    {
-    "name": "Fury VS Joshua",
+    "name": "Fury vs Joshua",
     "date": "2026-12-11",
     "start_utc": null,
     "venue": "Principality Stadium, Cardiff, UK",
@@ -547,7 +547,7 @@
     "c": "boxing"
    },
    {
-    "name": "Bivol VS Smith",
+    "name": "Bivol vs Smith",
     "date": "2026-12-12",
     "start_utc": null,
     "venue": "UMMC Arena, Yekaterinburg, Russia",
@@ -565,7 +565,7 @@
     "c": "boxing"
    },
    {
-    "name": "Soro VS Liddard",
+    "name": "Soro vs Liddard",
     "date": "2026-12-12",
     "start_utc": null,
     "venue": "Salle des Étoiles, Monte Carlo, Monaco",
@@ -583,7 +583,7 @@
     "c": "boxing"
    },
    {
-    "name": "Miller VS Yoka",
+    "name": "Miller vs Yoka",
     "date": "2026-12-20",
     "start_utc": null,
     "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
@@ -601,7 +601,7 @@
     "c": "boxing"
    },
    {
-    "name": "Ennis VS Kelly",
+    "name": "Ennis vs Kelly",
     "date": "2027-02-27",
     "start_utc": null,
     "venue": "State Farm Arena, Atlanta, Georgia, USA",
@@ -619,7 +619,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-10T02:11:20.481973+00:00"
+  "checked": "2026-12-10T04:02:12.582535+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
