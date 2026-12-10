@@ -81,7 +81,7 @@ def short_name(f):
 
 
 def watch_html(f):
-    rows = f.get("watch") or ([{"r": "", "n": f["w"], "p": f.get("wp", "")}] if f.get("w") and f["w"] != "TBA" else [])
+    rows = f.get("watch") or ([{"r": "", "n": f["w"], "p": f.get("wp") or f.get("wnote", "")}] if f.get("w") and f["w"] != "TBA" else [])
     if not rows:
         return ('<p class="muted">Broadcaster not announced yet. We add it as soon as two sources '
                 'confirm it.</p>')
@@ -201,7 +201,7 @@ def page(f, stories, bars, others, image=None):
         qa.append((f"What time is {name} in Australia?", f"{when(utc, 'Australia/Sydney')} in Sydney and Melbourne (AEDT), {when(utc, 'Australia/Perth', False)} in Perth."))
         qa.append((f"What time is {name} in Mexico?", f"{when(utc, 'America/Mexico_City')} Mexico City time."))
     if watch_plain:
-        qa.append((f"Where can I watch {name}?", f"{f['f']} is on {watch_plain}{' (' + f['wp'] + ')' if f.get('wp') else ''}."))
+        qa.append((f"Where can I watch {name}?", f"{f['f']} is on {watch_plain}{' (' + (f.get('wp') or f['wnote']) + ')' if f.get('wp') or f.get('wnote') else ''}."))
     if main_b and not result:
         qa.append((f"Who is fighting in {name}?", f"The main event is {main_b[0]}{' (' + main_b[1] + ')' if main_b[1] else ''} vs {main_b[2]}{' (' + main_b[3] + ')' if main_b[3] else ''}."))
     sched = [x for x in f.get("sched") or [] if len(x) == 2 and x[1]] if not result else []
