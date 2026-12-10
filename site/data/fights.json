@@ -550,8 +550,8 @@
   "v": "Principality Stadium, Cardiff",
   "w": "Netflix",
   "u": "Co-main: Deontay Wilder vs Martin Bakole",
-  "utc": "2026-12-12T01:30:00Z",
-  "lab": "Ringwalks, reported",
+  "utc": "2026-12-12T01:00:00Z",
+  "lab": "Ringwalks, approx.",
   "big": 1,
   "card": [
    {
@@ -635,7 +635,22 @@
     "w": "Netflix"
    }
   ],
-  "cn": "More undercard bouts may be added."
+  "cn": "More undercard bouts may be added.",
+  "sched": [
+   [
+    "Main card on Netflix",
+    "2026-12-11T23:00:00Z"
+   ],
+   [
+    "Ringwalks",
+    "2026-12-12T01:00:00Z"
+   ],
+   [
+    "First bell, approx.",
+    "2026-12-12T01:30:00Z"
+   ]
+  ],
+  "wp": "included with a Netflix membership, no pay-per-view"
  },
  {
   "id": "2026-12-11-pfl-mena-12",

@@ -175,6 +175,11 @@ def page(f, stories, bars, others, image=None):
         zones = '<p class="muted">We add the start time as soon as two sources confirm it.</p>'
         cd = ""
     watch_plain = f.get("w") if f.get("w") and f["w"] != "TBA" else ""
+    mc0 = next((t for lab_, t in f.get("sched") or [] if "main card" in str(lab_).lower()), None)
+    if utc and mc0 and "ringwalk" in (f.get("lab") or "").lower():
+        answer = (f"{f['f']} ringwalks are at about {when(utc, 'America/New_York', False)} ET / "
+                  f"{when(utc, 'America/Los_Angeles', False)} PT on {date_txt} ({when(utc, 'Europe/London')} UK), "
+                  f"with the main card from {when(mc0, 'America/New_York', False)} ET")
     main_b = next((s["b"][0] for s in f.get("card", []) if s.get("b")), None)
     res = main_b[5].get("res") if main_b and len(main_b) > 5 and isinstance(main_b[5], dict) else None
     import seo
@@ -199,6 +204,18 @@ def page(f, stories, bars, others, image=None):
         qa.append((f"Where can I watch {name}?", f"{f['f']} is on {watch_plain}{' (' + f['wp'] + ')' if f.get('wp') else ''}."))
     if main_b and not result:
         qa.append((f"Who is fighting in {name}?", f"The main event is {main_b[0]}{' (' + main_b[1] + ')' if main_b[1] else ''} vs {main_b[2]}{' (' + main_b[3] + ')' if main_b[3] else ''}."))
+    sched = [x for x in f.get("sched") or [] if len(x) == 2 and x[1]] if not result else []
+    sched_html = ""
+    if sched:
+        sched_html = ('<section><h2>Fight night times</h2><ul class="zones">' + "".join(
+            f'<li><span>{e(lab_)}</span><b data-utc="{e(t)}" data-fmt="time">{e(when(t, "America/New_York", False))} ET</b>'
+            f'<small style="display:block;margin-top:4px;color:var(--soft)">{e(when(t, "Europe/London", False))} UK</small></li>' for lab_, t in sched) +
+            '</ul><p class="muted">Times in your time zone. Ringwalks move with the earlier fights, so they can run a little late.</p></section>')
+        mc = next((t for lab_, t in sched if "main card" in lab_.lower()), None)
+        if mc:
+            qa.insert(1, (f"What time does the {name} main card start?",
+                          f"{when(mc, 'America/New_York', False)} ET / {when(mc, 'America/Chicago', False)} CT / "
+                          f"{when(mc, 'America/Los_Angeles', False)} PT, {when(mc, 'Europe/London', False)} UK."))
     faq_section = "<section><h2>Questions</h2>" + "".join(
         f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in qa) + "</section>"
     url = f"{BASE}/fight/{page_slug(f)}/"
@@ -250,6 +267,7 @@ def page(f, stories, bars, others, image=None):
 <div class="ticket"><div class="in">{title_tag}{big_time}{cd}</div></div>
 {"" if result else cal.buttons(f)}
 <p class="where">{e(f.get('v') or 'Venue TBA')}</p>
+{sched_html}
 <section class="box" id="watch"><h2>Where to watch</h2>{watch_html(f)}
 {'<a class="btn" href="#bars">Watch it at a bar near you</a>' if bars_for(f, bars) else ''}</section>
 {card_html(f)}
