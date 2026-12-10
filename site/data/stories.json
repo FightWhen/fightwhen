@@ -1,6 +1,39 @@
 [
  {
   "fid": null,
+  "c": "pfl",
+  "mood": "Hype",
+  "h": "This Weekend's Fights: Oliveira-Lopes, Bivol-Smith",
+  "sum": "8 cards from Friday to Sunday, with times and where to watch.",
+  "tags": [
+   "Henry",
+   "Tyson Fury",
+   "Soro",
+   "Dmitry Bivol",
+   "Charles Oliveira",
+   "Erislandy Lara"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "THIS WEEKEND",
+  "body": [
+   "Every card this weekend, in order. Open any fight for start times in your time zone.",
+   "Friday: PFL MENA 12 (PFL).",
+   "Friday: BKFC 97 Hollywood, FL: Henry vs. Collard (BKFC).",
+   "Friday: Tyson Fury vs Anthony Joshua (Boxing on Netflix).",
+   "Saturday: ONE Fight Night 49 (ONE on Prime Video).",
+   "Saturday: Soro vs Liddard (Boxing). Plus 3 more on the schedule."
+  ],
+  "id": "weekend-2026-12-11",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "roundup",
+  "published": "2026-12-10T00:22:35Z"
+ },
+ {
+  "fid": null,
   "c": "boxing",
   "mood": "Hungry",
   "h": "Clarke Says He Lobbied For Wilder Fight But Got Nowhere",
