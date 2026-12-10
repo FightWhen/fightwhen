@@ -339,6 +339,17 @@ a.clip:hover .play{background:var(--red)}
 .nextcard .bout.long{font-size:clamp(36px,5.2vw,68px)!important}
 
 .rows>li.tbig,.rows>li.ttitle{position:relative;overflow:hidden}.rows>li.tbig::before,.rows>li.ttitle::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--brand,#E5383B)}.rows>li.ttitle::before{background:var(--gold,#C9A24A)}
+
+/* Slim next-big-fight banner: one red strip */
+.nextcard.slim{display:flex!important;align-items:center;flex-wrap:wrap;gap:8px 20px;background:var(--red);border:0;border-radius:12px;padding:14px 22px}
+.nextcard.slim .lab{margin:0;font:700 11px "IBM Plex Mono",monospace;letter-spacing:.24em;color:#1A0F0E;border:1.5px solid #1A0F0E;border-radius:6px;padding:5px 8px;text-transform:uppercase}
+.nextcard.slim .lab::before,.nextcard.slim .lab::after{content:none}
+.nextcard.slim .bout{font:400 38px/1 Anton,Impact,sans-serif!important;color:#F6EFE2;text-transform:uppercase;margin:0;display:block;padding:0;border:0}
+.nextcard.slim .bout span{font-size:22px;color:#1A0F0E}
+.nextcard.slim .when{margin:0;font:600 15px Inter,sans-serif;color:#1A0F0E}
+.nextcard.slim .cd{margin-left:auto;background:#1A0F0E;color:#F2EBDD;border-radius:8px;padding:8px 12px;font:600 18px "IBM Plex Mono",monospace}
+.nextcard.slim .nbmore{font:700 14px Inter,sans-serif;color:#1A0F0E;text-decoration:none;border-bottom:2px solid #1A0F0E;white-space:nowrap}
+@media(max-width:620px){.nextcard.slim{padding:12px 14px;gap:6px 12px}.nextcard.slim .bout{font-size:30px!important;flex-basis:100%}.nextcard.slim .lab{order:-1}.nextcard.slim .cd{margin-left:0;font-size:16px;padding:6px 10px}}
 </style>
 </head>
 <body>
@@ -358,10 +369,7 @@ a.clip:hover .play{background:var(--red)}
 <button id="tab-news" role="tab" aria-selected="false" aria-controls="news">News</button>
 </div></nav>
 
-<section data-home class="hero pad" id="top"><div class="wrap"><div class="nextcard"><div class="nb">
-<div><p class="lab">Next big fight</p><h1 class="bout" id="nb-bout">Fury <span>vs</span> Joshua</h1><p class="when" id="nb-when"></p></div>
-<div class="cdbox"><span class="cd" id="nb-cd"></span><small>until ringwalks</small></div>
-</div></div></div></section>
+<section data-home class="hero pad" id="top"><div class="wrap"><div class="nextcard slim"><span class="lab">Next big fight</span><h1 class="bout" id="nb-bout">Fury <span>vs</span> Joshua</h1><p class="when" id="nb-when"></p><span class="cd" id="nb-cd" title="Until ringwalks"></span><a class="nbmore" id="nb-more" href="/fight/fj/">Fight details →</a></div></div></section>
 
 <div data-home class="filters pad"><div class="wrap"><p class="promise">Start times in your time zone, where to watch, and results.</p><div class="pills" id="chips" role="group" aria-label="Choose which sports to show"></div></div></div>
 
@@ -504,7 +512,7 @@ const nb=NB,nbT=nb.utc||new Date().toISOString(),mb=((nb.card||[]).find(c=>c&&c.
 const pair=mb&&mb[0]&&mb[2]?[mb[0],mb[2]]:(nb.f.split(":").pop().match(/(.+?)\s+vs\.?\s+(.+)/i)||[]).slice(1);
 document.getElementById("nb-bout").classList.toggle("long",(pair.length===2?last(pair[0])+last(pair[1]):nb.f).length>15);document.getElementById("nb-bout").innerHTML=pair.length===2?`${esc(last(pair[0]))} <span>vs</span> ${esc(last(pair[1]))}`:esc(nb.f);
 const city=(nb.v||"").includes(",")?nb.v.split(",").slice(1).join(",").trim():nb.v;
-document.getElementById("nb-when").textContent=[nb.utc?`${fmt(nb.utc,{weekday:"short",month:"short",day:"numeric"})} · ${fmt(nb.utc,{hour:"numeric",minute:"2-digit"})} ${abbr(nb.utc)}`:`${fdate(nb)} · Time TBA`,city&&city!=="Venue TBA"?city:"",nb.w&&nb.w!=="TBA"?nb.w:""].filter(Boolean).join(" · ");
+document.getElementById("nb-when").textContent=[nb.utc?`${fmt(nb.utc,{weekday:"short"})} ${fmt(nb.utc,{hour:"numeric",minute:"2-digit"})} ${abbr(nb.utc)}`:`${fdate(nb)} · Time TBA`,nb.w&&nb.w!=="TBA"?nb.w:""].filter(Boolean).join(" · ");document.getElementById("nb-more").href=`/fight/${encodeURIComponent(nb.id)}/`;void city;
 document.getElementById("tzname").textContent=place?abbr(nbT):`${abbr(nbT)} (auto)`;
 tick();
 };
