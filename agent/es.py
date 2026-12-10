@@ -37,7 +37,7 @@ def hora(utc, zone, with_day=False):
 
 
 LABS = {"Main card": "Cartelera principal", "Card start": "Inicio de la función", "Prelims": "Preliminares",
-        "Ringwalks, reported": "Salida al ring (reportada)", "Ringwalks": "Salida al ring", "Main event": "Pelea estelar",
+        "Ringwalks, reported": "Salida al ring (reportada)", "Ringwalks, approx.": "Salida al ring (aprox.)", "Ringwalks": "Salida al ring", "Main event": "Pelea estelar",
         "Event start": "Inicio del evento", "Card start, approx.": "Inicio de la función (aprox.)",
         "Main card, approx.": "Cartelera principal (aprox.)", "Start, approx.": "Inicio (aprox.)", "Doors": "Apertura de puertas"}
 WEIGHTS = [("Light Heavyweight", "Peso semipesado"), ("Heavyweight", "Peso pesado"), ("Cruiserweight", "Peso crucero"),
