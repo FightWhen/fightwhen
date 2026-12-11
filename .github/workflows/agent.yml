@@ -64,6 +64,7 @@ jobs:
           git config user.name "fightwhen-agent"
           git config user.email "fightwhen-agent@users.noreply.github.com"
           git add agent/state.json site/data/stories.json
+          [ -f site/data/highlights.json ] && git add site/data/highlights.json
           [ -f agent/briefs_cache.json ] && git add agent/briefs_cache.json
           git diff --cached --quiet && exit 0
           git commit -m "News agent: new stories"
