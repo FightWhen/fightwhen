@@ -1,1 +1,50 @@
-{"updated": "", "full": "", "items": []}
+{
+ "updated": "2026-12-11T03:01:32.761877Z",
+ "full": "2026-12-11T03:01:32.761877Z",
+ "items": [
+  {
+   "fid": "ben",
+   "a": "David Benavidez",
+   "b": "Michał Cieślak",
+   "c": "boxing",
+   "d": "2026-12-05",
+   "res": {
+    "w": "a",
+    "m": "TKO",
+    "r": 3
+   },
+   "vid": "Dk054ay0InQ",
+   "title": "PBC FIGHT HIGHLIGHTS: Benavidez vs Cieślak | December 5, 2026",
+   "channel": "Premier Boxing Champions",
+   "posted": "2026-12-06T05:47:23Z"
+  },
+  {
+   "fid": "2026-12-05-walker-rocha",
+   "a": "Walker",
+   "b": "Rocha",
+   "c": "boxing",
+   "d": "2026-12-05",
+   "res": {
+    "w": "a",
+    "m": "KO",
+    "r": 2
+   },
+   "vid": "qmQH840GyDk",
+   "title": "HOMETOWN HERO! | Conah Walker vs Alexis Rocha | Fight Highlights",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-06T00:01:39Z"
+  },
+  {
+   "fid": "2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
+   "a": "Adam Azim",
+   "b": "Gabriel Gollaz Valenzuela",
+   "c": "boxing",
+   "d": "2026-12-04",
+   "res": null,
+   "vid": "xwozQZER5Zw",
+   "title": "FULL CARD HIGHLIGHTS | Adam Azim vs. Gabriel Valenzuela",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-05T00:26:36Z"
+  }
+ ]
+}
