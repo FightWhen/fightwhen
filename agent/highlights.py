@@ -115,6 +115,22 @@ def best_video(videos, a, b, start):
     return best[1] if best else None
 
 
+def search_official(query, official, a, b, start):
+    try:
+        r = requests.get("https://www.googleapis.com/youtube/v3/search",
+                         params={"part": "snippet", "q": query, "type": "video", "maxResults": 15,
+                                 "publishedAfter": start.isoformat().replace("+00:00", "Z"), "key": KEY}, timeout=30)
+        r.raise_for_status()
+    except requests.RequestException as e:
+        print(f"- search failed: {e.__class__.__name__}")
+        return None
+    videos = [{"id": it["id"]["videoId"], "title": it["snippet"]["title"],
+               "channel": official[it["snippet"]["channelId"]],
+               "published": when(it["snippet"]["publishedAt"])}
+              for it in r.json().get("items", []) if it["snippet"].get("channelId") in official]
+    return best_video(videos, a, b, start)
+
+
 def main():
     if not KEY:
         sys.exit("Set YOUTUBE_API_KEY.")
@@ -149,8 +165,14 @@ def main():
                                    "channel": name, "published": published})
             except requests.RequestException as e:
                 print(f"- {name}: {e.__class__.__name__}")
+        official = {cid: name for name, cid in channel_ids()}
+        tried = set(out.get("searched", []))
         for f, start, a, b, res in wanted:
             v = best_video(videos, surname(a), surname(b), start)
+            if not v and f["id"] not in tried and len(tried) < 400:
+                # Not in the channels' recent uploads: one YouTube search per fight, ever (searches cost more quota).
+                tried.add(f["id"])
+                v = search_official(f"{a} vs {b} highlights", official, surname(a), surname(b), start)
             if not v:
                 continue
             found[f["id"]] = {"fid": f["id"], "a": a, "b": b, "c": f.get("c", ""), "d": f.get("d", ""),
@@ -175,8 +197,8 @@ def main():
     cutoff = (NOW - dt.timedelta(days=KEEP_DAYS)).date().isoformat()
     items = sorted((x for x in found.values() if x.get("d", "") >= cutoff), key=lambda x: (x["d"], x["posted"]), reverse=True)
     new = {"updated": out.get("updated", ""), "full": (NOW.isoformat().replace("+00:00", "Z") if full else out.get("full", "")),
-           "items": items}
-    if added or items != out.get("items") or full:
+           "items": items, "searched": sorted(tried) if wanted else out.get("searched", [])}
+    if added or items != out.get("items") or full or new["searched"] != out.get("searched", []):
         new["updated"] = NOW.isoformat().replace("+00:00", "Z") if (added or items != out.get("items")) else new["updated"]
         OUT.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n")
     print(f"{len(items)} fights with highlights in the last {KEEP_DAYS} days ({added} new). Result stories updated: {tagged}.")
