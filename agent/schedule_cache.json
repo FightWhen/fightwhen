@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-10T22:39:24.331456+00:00",
+ "_last_full_run": "2026-12-11T00:28:17.444308+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -508,26 +508,8 @@
   "checked": "2026-12-08T18:10:43.883497+00:00"
  },
  "matchroom": {
-  "fp": "35c6a2cdbb345fd2",
+  "fp": "20b611ea4a0890e8",
   "events": [
-   {
-    "name": "Diaz VS Chaves",
-    "date": "2026-12-10",
-    "start_utc": null,
-    "venue": "Caribe Royale, Orlando, Florida, USA",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Diaz",
-      "b": "Chaves",
-      "weight": null,
-      "title": false
-     }
-    ],
-    "c": "boxing"
-   },
    {
     "name": "Fury VS Joshua",
     "date": "2026-12-11",
@@ -605,7 +587,7 @@
     "date": "2027-02-27",
     "start_utc": null,
     "venue": "State Farm Arena, Atlanta, Georgia, USA",
-    "broadcaster": null,
+    "broadcaster": "Fight Pass",
     "price": null,
     "status": "scheduled",
     "bouts": [
@@ -619,7 +601,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-10T22:39:24.331456+00:00"
+  "checked": "2026-12-11T00:28:17.444308+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
@@ -765,9 +747,9 @@
   "checked": "2026-12-02T20:25:12.511737+00:00"
  },
  "card:Tyson Fury vs. Anthony Joshua": {
-  "fp": "6dc043eafdb42740",
+  "fp": "9997dbae582a6264",
   "bouts": [],
-  "checked": "2026-12-10T22:39:24.331456+00:00"
+  "checked": "2026-12-11T00:28:17.444308+00:00"
  },
  "card:Bare Knuckle Fighting Championship": {
   "fp": "c7295b16ef0bf1b8",
