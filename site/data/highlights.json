@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-11T03:01:32.761877Z",
- "full": "2026-12-11T03:01:32.761877Z",
+ "updated": "2026-12-11T07:14:52.981590Z",
+ "full": "2026-12-11T07:14:52.981590Z",
  "items": [
+  {
+   "fid": "2026-12-10-diaz-chaves",
+   "a": "Diaz",
+   "b": "Chaves",
+   "c": "boxing",
+   "d": "2026-12-10",
+   "res": null,
+   "vid": "E_KJ0boxU84",
+   "title": "Christopher Diaz vs Alan Chaves | FIGHT HIGHLIGHTS",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-11T05:58:45Z"
+  },
   {
    "fid": "ben",
    "a": "David Benavidez",
@@ -48,6 +60,13 @@
   }
  ],
  "searched": [
+  "2026-11-27-andy-cruz-artur-subkhankulov",
+  "2026-11-28-agit-kabayel-nelson-hysa",
+  "2026-12-04-aaron-mckenna-jevgenijs-aleksejevs",
+  "2026-12-04-dustin-pague-vs-mike-richman",
+  "2026-12-04-hasanboy-dusmatov-roderick-bautista",
+  "2026-12-05-adesanya-kopylov",
+  "2026-12-05-ufc-fight-night-adesanya-vs-m",
   "2026-12-10-diaz-chaves"
  ]
 }

@@ -1,5 +1,345 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Arum Warns White Next UFC Fighter Lawsuit Could Reach $1 Billion",
+  "sum": "Bob Arum says Dana White is stuck between UFC and boxing, and that deeper involvement in boxing could cost him in court with his own fighters.",
+  "tags": [
+   "Bob Arum",
+   "Dana White"
+  ],
+  "q": "he's between a rock and a hard place because as he gets more and more into boxing, he has a problem with the fighters at the UFC",
+  "who": "Bob Arum",
+  "ctx": "Fight week interview with Fight Hub TV in Cardiff",
+  "ev": "ARUM VS WHITE",
+  "body": [
+   "Asked how he rates Zuffa Boxing as the year closes, Arum declined to give a verdict and told reporters to judge it themselves. He praised Dana White's work at the UFC and said it was good that White “put his toe in the water of boxing”.",
+   "Arum then argued that White is exposed. He said UFC fighters have already sued over pay, claiming a monopoly. By Arum's account, the first suit settled for $400 million and a second, covering later years, may settle for around $500 million.",
+   "If White stays in boxing, Arum expects the pressure to grow. He said “next suit that the UFC guys bring against him will probably be a billion dollars”. He called it White's decision and said he has always felt this way, while adding that White is clever and a good promoter.",
+   "Why it matters: Arum is questioning whether boxing makes sense for White at all, a pointed message from a rival promoter as the year-end deadline White set for judging Zuffa Boxing approaches."
+  ],
+  "id": "arum-warns-white-next-ufc-fighter-lawsuit-could-reach-1-bill-uwzfeh",
+  "src": "Fight Hub TV",
+  "url": "https://www.youtube.com/watch?v=UwZFehGhYg0&t=170s",
+  "clip": "https://www.youtube.com/watch?v=UwZFehGhYg0",
+  "vid": "UwZFehGhYg0",
+  "published": "2026-12-11T07:08:25.778067Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Paris Fury Backs Tyson To Beat Joshua And Isn't Worried",
+  "sum": "Tyson Fury's wife says she's not too worried on the eve of the Joshua fight. She expects a win, either early or late.",
+  "tags": [
+   "Paris Fury",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "I believe Tyson will win. I've believed it for the last 15 years.",
+  "who": "Paris Fury",
+  "ctx": "Interview with iFL TV the day before the fight",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Paris Fury says Tyson is in high spirits and that camp has gone well. She told iFL TV he has been in America for about four months and sounded happy and excited when she last spoke to him.",
+   "Asked whether she is worried about the fight, she said she isn't too concerned. She thinks it will either go the distance or end early, but she believes it will go the Fury way. In her words, “it'll either go the distance or it'll go short”.",
+   "She also spoke about the press conference, where she said Tyson and Joshua exchanged words, as you would expect. She said Eddie Hearn “had a little bit more to say than a promoter should”, but added that was not for her to comment on. She praised Joshua for being respectful to the family after a moment with her son Adonis.",
+   "Why it matters: Fury's camp is projecting calm and confidence, and his wife's pick is a straight win with no fear about how long it lasts."
+  ],
+  "id": "paris-fury-backs-tyson-to-beat-joshua-and-isn-t-worried-8rxmfr",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=8RXmfRbZzYU&t=165s",
+  "clip": "https://www.youtube.com/watch?v=8RXmfRbZzYU",
+  "vid": "8RXmfRbZzYU",
+  "published": "2026-12-11T07:08:25.778067Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Hearn Says Dana White Took The Bait In Fight Week Clash",
+  "sum": "On the eve of Fury vs Joshua, Eddie Hearn says his run-in with Dana White is over and insists his side's money is in escrow.",
+  "tags": [
+   "Eddie Hearn",
+   "Dana White",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "I could not believe he took the bait.",
+  "who": "Eddie Hearn",
+  "ctx": "Interview with iFL TV on the eve of Fury vs Joshua",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Hearn says his exchange with Dana White the day before is finished business. He says he had felt White was disrespectful about him and his business, and that the reply was just reward. He added that he has had around 10,000 messages about it and only one negative one.",
+   "He says White's corporate people were telling him not to engage, but that once Hearn had called him out, White felt he had to answer. Asked whether he would offer a handshake, Hearn said he doesn't expect one back and only cares about Joshua winning. He also dismissed any idea that White could get him banned from the show.",
+   "Hearn said Fury was “some absolute drivel” at the press conference, but that he found it entertaining. He claims a friend of Fury's told him he had never seen Tyson so rattled, though Hearn added that a press conference has no bearing on the fight. On the report about money in escrow, he said his side's money is in place.",
+   "Why it matters: The war of words between the two camps has spilled over from the fighters to the promoters. Hearn's escrow comment also answers a report about the money behind a fight that is due to happen on Friday."
+  ],
+  "id": "hearn-says-dana-white-took-the-bait-in-fight-week-clash-sc5bwg",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=sc5bwg6Qbmg&t=150s",
+  "clip": "https://www.youtube.com/watch?v=sc5bwg6Qbmg",
+  "vid": "sc5bwg6Qbmg",
+  "published": "2026-12-11T07:08:25.778067Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Smith Says Dana Trails Hearn, Predicts Joshua Knockout",
+  "sum": "Frank Smith watched Hearn and Dana White go head to head and thinks White is outmatched. He also backs Joshua to stop Fury in Cardiff.",
+  "tags": [
+   "Frank Smith",
+   "Eddie Hearn",
+   "Dana White",
+   "Anthony Joshua"
+  ],
+  "q": "you can't beat him at that. It's too dangerous of a thing to do against him.",
+  "who": "Frank Smith",
+  "ctx": "Fight week interview with iFL TV in Monte Carlo",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Frank Smith says he was in Joshua's dressing room in Cardiff when he heard loud noises next door. He went through the curtains and found Eddie Hearn and Dana White one-on-one, with Piers in the middle. Smith says he would have pulled the plug sooner if he had been on White's side.",
+   "He says Hearn is too dangerous an opponent in that setting, and he insists he isn't saying so just because he has worked for Hearn all his life. In his view “Dana's like five steps behind”, and he doubts White still has the hunger for that kind of fight.",
+   "Smith argues White has never faced an equal rival in the last 10 to 15 years and is not used to pushback. He also says Hearn lives and breathes boxing, while White is successful across many fields and was glancing at names on a board while reeling off fighters.",
+   "Asked who wins on Friday, Smith answered “AJ knockout, devastating.” He said he is hosting a watch party in Monaco for about 350 people, and only Joshua fans are allowed in.",
+   "Why it matters: Smith's comments show how heated the Matchroom-Zuffa rivalry has become in fight week. They also show how confident Joshua's side is going into Cardiff."
+  ],
+  "id": "smith-says-dana-trails-hearn-predicts-joshua-knockout-ykvxlh",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=yKVxlh4dsgQ&t=279s",
+  "clip": "https://www.youtube.com/watch?v=yKVxlh4dsgQ",
+  "vid": "yKVxlh4dsgQ",
+  "published": "2026-12-11T07:08:25.778067Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Mind games",
+  "h": "Bunce Won't Pick Fury Or Joshua, Sees Rematch Coming",
+  "sum": "Steve Bunce has no strong pick for Fury vs Joshua. He thinks both are more faded than fans believe and that emotional control will decide it.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua",
+   "Steve Bunce"
+  ],
+  "q": "I think we've got two fighters who are a little bit more faded than we maybe allow ourselves to believe.",
+  "who": "Steve Bunce",
+  "ctx": "Pre-press conference interview with iFL TV",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Steve Bunce says that, unlike in recent years, he has no strong opinion on how Fury vs Joshua plays out. He says he hasn't had one since the fight was announced. He can make a case for either man winning, in different ways.",
+   "He argues that Joshua isn't the only one showing his age, even if everyone assumes he is. Bunce questions what the years have taken out of Fury, and says that at some point that wear could show no matter how much boxing IQ or desire a fighter has.",
+   "Bunce says the fight will come down to patience and control of emotion. With a huge crowd and years of buildup, he thinks the occasion could get to one of them. He adds that this is not an AI fight, and he believes both men know they are not what they were. He also sees a rematch in about May at Wembley as near enough certain: “That seems near enough nailed on.”",
+   "Why it matters: A respected voice who normally picks a side can't split two fighters he thinks are past their best. His read puts mental composure ahead of power or skill on Friday night."
+  ],
+  "id": "bunce-won-t-pick-fury-or-joshua-sees-rematch-coming-om1rvp",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=Om1rVpiXo0M&t=889s",
+  "clip": "https://www.youtube.com/watch?v=Om1rVpiXo0M",
+  "vid": "Om1rVpiXo0M",
+  "published": "2026-12-11T07:08:25.778067Z"
+ },
+ {
+  "fid": "2026-12-20-jarrell-miller-vs-tony-yoka",
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Miller Says Wilder Pulled Out Of Fight Before Yoka Booking",
+  "sum": "Miller says a Wilder fight was close before Wilder called it off, and explains how he ended up facing Yoka on December 20.",
+  "tags": [
+   "Jarrell Miller",
+   "Deontay Wilder",
+   "Tony Yoka",
+   "Tyson Fury"
+  ],
+  "q": "Deontay called and said he doesn't want that fight anymore.",
+  "who": "Jarrell Miller",
+  "ctx": "Zoom interview with IFL TV",
+  "ev": "MILLER VS YOKA",
+  "body": [
+   "Jarrell Miller says a fight with Deontay Wilder was close to being made for the end of the year. He says the sides got down to the numbers, and Wilder's manager Shelly Finkel told them they wanted it. Then, in Miller's telling, Wilder pulled the plug while they waited for paperwork.",
+   "Miller says Yoka was a last-minute choice after that. He was given three names and asked which was closest to Tyson Fury's height, because he was already sharing a camp with Fury. He also says he was meant to be on the Fury-Joshua undercard, but that didn't work out. He insists he is taking Yoka seriously: “I'm not looking past Tony Yoka.”",
+   "Asked whether he was the sparring partner who dropped Fury, Miller wouldn't confirm or deny it. He says he's no snitch, and that Fury looks phenomenal. He picks Fury to win: “I see Tyson stopping in the later rounds”. He also says a Joshua fight is doable if Joshua beats Fury, and that he is the mandatory challenger.",
+   "Why it matters: Miller's account of the Wilder talks adds a new twist to the build-up to his December 20 bout with Yoka. His view of the Fury-Joshua winner could also shape what he chases next."
+  ],
+  "id": "miller-says-wilder-pulled-out-of-fight-before-yoka-booking-p2q4ij",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=p2Q4IJp3lyw&t=210s",
+  "clip": "https://www.youtube.com/watch?v=p2Q4IJp3lyw",
+  "vid": "p2Q4IJp3lyw",
+  "published": "2026-12-11T07:08:25.778067Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Jones Says Catterall Wants No Deal, Must Fight For Full Title",
+  "sum": "Sam Jones says Jack Catterall isn't keen on any deal and must get a full world title fight if one happens. Talks are happening but nothing is close.",
+  "tags": [
+   "Jack Catterall",
+   "Sam Jones"
+  ],
+  "q": "Jack does not want to do any type of deal.",
+  "who": "Sam Jones",
+  "ctx": "Interview with iFL TV during Fury vs Joshua fight week",
+  "ev": "CATTERALL FEBRUARY PLANS",
+  "body": [
+   "Asked for an exclusive on where things stand with Jack Catterall, Sam Jones said Catterall has no appetite for any type of deal. He added that he doesn't want one either.",
+   "Jones said they are trying to get Catterall to fight in February. If any deal is done, he said, Catterall must fight for the full version of the world title.",
+   "He floated a possible trade-off. If the other side is prepared to meet that condition, Jones said, then Lopez and Garcia might be allowed to have their unification fight. He said that could be a big fight for the zone. He stressed that Catterall would have to benefit from any arrangement.",
+   "On how close things are, Jones was blunt. Nothing has been signed off or agreed, so “we're not close”. He did confirm “there are talks happening”.",
+   "Why it matters: Catterall's February plans appear to hinge on a full world title fight. That demand could shape whether a Lopez-Garcia unification goes ahead."
+  ],
+  "id": "jones-says-catterall-wants-no-deal-must-fight-for-full-title-w7ab7j",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=W7ab7jjpSeE&t=225s",
+  "clip": "https://www.youtube.com/watch?v=W7ab7jjpSeE",
+  "vid": "W7ab7jjpSeE",
+  "published": "2026-12-11T07:08:25.778067Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Coppinger Fires Back At Hearn, Calls Him Boxing's Biggest Egomaniac",
+  "sum": "Mike Coppinger denies leaking the Shakur Stevenson news, calls out Eddie Hearn's ego and tells him to stop talking about Dana White and just promote Fury-Joshua.",
+  "tags": [
+   "Mike Coppinger",
+   "Eddie Hearn",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "What it comes down to is Eddie's immense ego. He's the biggest egomaniac in the sport, and he wanted to make the announcement himself.",
+  "who": "Mike Coppinger",
+  "ctx": "Interview with IFL TV ahead of Fury vs Joshua",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Coppinger was responding to Hearn's recent interview comments. On the Front Office Sports report that Hearn was offered or asked for an extra $10 million to take the fight to New York, he says he hasn't seen the documents but understands it's true. He adds that Hearn deserves credit for winning the fight for the UK, then says “10 million dollars was the price to to betray the UK public.”",
+   "The interviewer said Hearn described it as an illegal approach from Zuffa to Joshua. Coppinger says he doesn't know what's going on there, and wonders why Matchroom didn't simply deny the report.",
+   "Coppinger flatly denies Hearn's claim that he and Zuffa leaked the Shakur Stevenson news. He says the information came from nowhere near Zuffa or Turki Alalshikh's side, and blames Hearn's ego for the anger. He also claims Bam hasn't fought this year because Hearn matched a $3 million Zuffa offer, then wanted others to pay for Fury-Joshua. He says he believes Bam's next opponent will be Christian Medina.",
+   "His message to Hearn is that he has no problem with him, but the Dana White obsession has to stop: “Promote the fight. You're here. You have it in the UK. Just promote it. Stop talking about Dana.” Why it matters: the war of words between Hearn and the Zuffa-aligned camp is spilling into fight week and shaping how the biggest UK fight in years is being sold."
+  ],
+  "id": "coppinger-fires-back-at-hearn-calls-him-boxing-s-biggest-ego-qce7g1",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=QcE7g1RwhLM&t=240s",
+  "clip": "https://www.youtube.com/watch?v=QcE7g1RwhLM",
+  "vid": "QcE7g1RwhLM",
+  "published": "2026-12-11T07:08:25.778067Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Arum Says Shu Shu Vs Inoue Looks Set For Tokyo Dome",
+  "sum": "Bob Arum says Shu Shu vs Inoue looks like it's happening and that the plan is a Tokyo Dome date. He plans to be there.",
+  "tags": [
+   "Bob Arum",
+   "Shu Shu",
+   "Naoya Inoue"
+  ],
+  "q": "I think they intend to put that fight in the Tokyo Dome in uh in Japan.",
+  "who": "Bob Arum",
+  "ctx": "Fight week interview with Seconds Out",
+  "ev": "SHU SHU VS INOUE",
+  "body": [
+   "Asked whether Shu Shu is going to fight Inoue, Bob Arum said it looks that way. He called it a highly anticipated fight and said the plan is to stage it at the Tokyo Dome in Japan.",
+   "Arum sees it as a real test for both men: “good test for Inoue, good test for Shu Shu”. He added that it will make a good purse, which he said is why fighters fight.",
+   "He said he will fly over to watch it. He gives Shu Shu a good chance, but called Inoue “one of the great fighters of our time”.",
+   "Why it matters: A Shu Shu vs Inoue fight in the Tokyo Dome would be one of the biggest events on the boxing calendar. Arum's comments are the clearest sign yet that it is moving forward."
+  ],
+  "id": "arum-says-shu-shu-vs-inoue-looks-set-for-tokyo-dome-kwrqt-",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=kwrqt-MXo8M&t=296s",
+  "clip": "https://www.youtube.com/watch?v=kwrqt-MXo8M",
+  "vid": "kwrqt-MXo8M",
+  "published": "2026-12-11T07:08:25.778067Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Fury Refuses Joshua Handshake, Says He's Here To Fight",
+  "sum": "Fury rejected a friendly approach at a boxing event the day before facing Joshua. He called his opponent a coward and promised a knockout.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "We're here to fight. And he's getting knocked out tomorrow. Don't worry about that.",
+  "who": "Tyson Fury",
+  "ctx": "Confrontation at a boxing event, the day before the fight",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Tyson Fury turned down a handshake from Anthony Joshua at a boxing event, according to the video's title. The video's description says he called his opponent a coward.",
+   "Fury said he came to pick a fight and not to kiss anyone's backside. He told the crowd, “I'm the gypsy king.” He also dismissed the friendly approach as \"nicey nicey\" and said he is only there to fight.",
+   "He finished by saying the knockout comes tomorrow and that nobody needs to worry about it. His exchange with the crowd was met with cheering.",
+   "Why it matters: With the fight a day away, Fury is refusing any show of respect and promising a stoppage. The tension will carry into the ring."
+  ],
+  "id": "fury-refuses-joshua-handshake-says-he-s-here-to-fight-pe6ieu",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=PE6iEUqlSYM&t=14s",
+  "clip": "https://www.youtube.com/watch?v=PE6iEUqlSYM",
+  "vid": "PE6iEUqlSYM",
+  "published": "2026-12-11T07:08:25.778067Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bold prediction",
+  "h": "Chisora Tips Joshua To Stop Fury, Calls Snub Netflix Drama",
+  "sum": "Derek Chisora expects Anthony Joshua to knock out Tyson Fury, possibly early, and says Fury's refused handshake was staged for the cameras.",
+  "tags": [
+   "Derek Chisora",
+   "Anthony Joshua",
+   "Tyson Fury",
+   "Ben Davison"
+  ],
+  "q": "Tyson's not all that. He's just doing that for Netflix.",
+  "who": "Derek Chisora",
+  "ctx": "Interview with Seconds Out after the weigh-in",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Derek Chisora has picked Anthony Joshua to win by knockout. He said both men look in great shape after the weigh-in, but he expects a finish. Asked who would deliver it, he answered flatly: “AJ is going to knock him out.” He added that it might go early.",
+   "Chisora backed the call with Joshua's corner. He praised Ben Davison as a proper fighter who doesn't go in for dancing around, and said he has told Joshua to listen to Davison and come back to the corner between rounds. Chisora said Davison's fighters sometimes ignore the game plan once the bell rings.",
+   "On Fury refusing to shake Joshua's hand at the weigh-in, Chisora said it's an act. He believes the real Fury would shake hands and hang out, and that the snub is drama for the Netflix cameras. He still enjoyed the fiery press conference, including Eddie Hearn and Frank Warren getting involved.",
+   "Why it matters: Chisora has fought Fury many times, so his read carries weight with fans. His advice to Joshua is simple: go for the knockout."
+  ],
+  "id": "chisora-tips-joshua-to-stop-fury-calls-snub-netflix-drama-jkxmyo",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=jKXmYoN-V7Q&t=123s",
+  "clip": "https://www.youtube.com/watch?v=jKXmYoN-V7Q",
+  "vid": "jKXmYoN-V7Q",
+  "published": "2026-12-11T07:08:25.778067Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Mind games",
+  "h": "Joshua Says He's In Fury's Head After Handshake Snub",
+  "sum": "Joshua explains his handshake gesture, says Fury is rattled before the fight, and promises a devastating night. His message came after the weigh-in.",
+  "tags": [
+   "Anthony Joshua",
+   "Tyson Fury",
+   "Ben Davison"
+  ],
+  "q": "I'm in his head. He's dancing around and the fight's not even here yet.",
+  "who": "Anthony Joshua",
+  "ctx": "Post-weigh-in interview with Seconds Out",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Joshua says the handshake he offered Fury at the weigh-in was a sign of respect, not a peace offering. He argues that two British fighters should show the next generation \"pure competition.\" He says he understands Fury's mentality and that neither man was right or wrong in how he handled it.",
+   "Joshua then claimed a mental edge. He says Fury is \"dancing around\" before the fight has started, while he stays calm. He describes himself this way: “I'm a sniper. I lock in when the time's right.”",
+   "On fight night, Joshua said he is well prepared and that decisions he made months ago will pay off. He praised Ben Davison and the camp atmosphere. He gave little away about tactics beyond saying he will read the play and answer the questions. He also made a bold call: “It's going to be devastating.”",
+   "Why it matters: Fury has refused the handshake and Joshua is now openly claiming the mind games. Both sides are staking out psychological ground just hours before the first bell."
+  ],
+  "id": "joshua-says-he-s-in-fury-s-head-after-handshake-snub-klrxnj",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=KlRxnj40iq0&t=141s",
+  "clip": "https://www.youtube.com/watch?v=KlRxnj40iq0",
+  "vid": "KlRxnj40iq0",
+  "published": "2026-12-11T07:08:25.778067Z"
+ },
+ {
   "fid": "fj",
   "c": "boxing",
   "mood": "Defiant",
