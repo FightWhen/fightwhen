@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-11T15:02:21.033586+00:00",
+ "_last_full_run": "2026-12-11T16:54:18.117294+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -408,7 +408,7 @@
   "checked": "2026-12-11T12:48:14.353178+00:00"
  },
  "bkfc": {
-  "fp": "b391bd0b8980611a",
+  "fp": "f6b912da339cacc8",
   "events": [
    {
     "name": "BKFC 97 HOLLYWOOD HENRY vs COLLARD",
@@ -418,7 +418,38 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "RUDOLEH CAMERON",
+      "b": "CARLO RICCI",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "BILLY GONZALEZ",
+      "b": "ANGELO COLON",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "ROMAIN COURCIER",
+      "b": "ALEX CASTRO",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "LAZAR STOJADINOVIC",
+      "b": "REY TRUJILLO",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "LEO ACANDA",
+      "b": "JUSTIN WALTERS",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "bkfc"
    },
    {
@@ -429,7 +460,38 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "COLE FERRELL",
+      "b": "ROBERT ARMAS",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "JOEY GAMBINO",
+      "b": "MATT DENNING",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "ALVAREZ FAMEZ",
+      "b": "JOSH MARER",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "RAMIRO FIGUEROA",
+      "b": "MICK WHITEHEAD",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "JULIO PEREZ RODRIGUEZ",
+      "b": "GABRIEL MOTA",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "bkfc"
    },
    {
@@ -440,7 +502,38 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "CALEB JOSEPH AVILA",
+      "b": "JAMES DELSID",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "CHASE GORMLEY",
+      "b": "LEWIS RUMSEY",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "DANIEL BRADLEY",
+      "b": "RODNEY THOMAS",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "MIKE HANSEN",
+      "b": "JARED LENNON",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "ERIC SOTO",
+      "b": "JUAN FIGUERVA",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "bkfc"
    },
    {
@@ -451,7 +544,38 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "BENJAMIN LOWE",
+      "b": "HARRY BRAY",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "STEW MARTIN",
+      "b": "CRAIG KENNERDALE",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "TOMMY HAWTHORN",
+      "b": "DAN MOREL",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "MATTY HODGSON",
+      "b": "LEIGH COHOON",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "JIMMY SWEENEY",
+      "b": "JAMES LILLEY",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "bkfc"
    },
    {
@@ -477,10 +601,10 @@
     "c": "bkfc"
    }
   ],
-  "checked": "2026-12-11T05:00:49.583562+00:00"
+  "checked": "2026-12-11T16:54:18.117294+00:00"
  },
  "matchroom": {
-  "fp": "f41df0112696dea4",
+  "fp": "fa71756e8bf58b81",
   "events": [
    {
     "name": "Fury VS Joshua",
@@ -573,7 +697,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-11T15:02:21.033586+00:00"
+  "checked": "2026-12-11T16:54:18.117294+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
@@ -892,7 +1016,7 @@
   "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "zuffa": {
-  "fp": "a481eb563b5bc4f9",
+  "fp": "276722f58b27f62f",
   "events": [
    {
     "name": "Fury vs Joshua",
@@ -913,7 +1037,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-11T12:48:14.353178+00:00"
+  "checked": "2026-12-11T16:54:18.117294+00:00"
  },
  "iba": {
   "fp": "49f5ec76525584cc",
@@ -1125,9 +1249,9 @@
   "checked": "2026-12-08T16:30:05.586392+00:00"
  },
  "boxxer": {
-  "fp": "0aace703097cc1fa",
+  "fp": "54957d26944a9ae5",
   "events": [],
-  "checked": "2026-12-11T09:16:19.970905+00:00"
+  "checked": "2026-12-11T16:54:18.117294+00:00"
  },
  "card:UFC Fight Night 295": {
   "fp": "94b2d63d8a4dbf34",
