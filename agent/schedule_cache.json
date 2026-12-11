@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-11T03:04:22.412977+00:00",
+ "_last_full_run": "2026-12-11T05:00:49.583562+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -408,7 +408,7 @@
   "checked": "2026-12-10T12:55:30.963939+00:00"
  },
  "bkfc": {
-  "fp": "68c77b24dc9e5f9f",
+  "fp": "b391bd0b8980611a",
   "events": [
    {
     "name": "BKFC 97 HOLLYWOOD HENRY vs COLLARD",
@@ -477,10 +477,10 @@
     "c": "bkfc"
    }
   ],
-  "checked": "2026-12-11T03:04:22.412977+00:00"
+  "checked": "2026-12-11T05:00:49.583562+00:00"
  },
  "matchroom": {
-  "fp": "5b189ecf3f3a4bfa",
+  "fp": "3484cc6085e3f6dd",
   "events": [
    {
     "name": "Fury VS Joshua",
@@ -573,7 +573,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-11T03:04:22.412977+00:00"
+  "checked": "2026-12-11T05:00:49.583562+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
