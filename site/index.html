@@ -350,6 +350,24 @@ a.clip:hover .play{background:var(--red)}
 .nextcard.slim .cd{margin-left:auto;background:#1A0F0E;color:#F2EBDD;border-radius:8px;padding:8px 12px;font:600 18px "IBM Plex Mono",monospace}
 .nextcard.slim .nbmore{font:700 14px Inter,sans-serif;color:#1A0F0E;text-decoration:none;border-bottom:2px solid #1A0F0E;white-space:nowrap}
 @media(max-width:620px){.nextcard.slim{padding:12px 14px;gap:6px 12px}.nextcard.slim .bout{font-size:30px!important;flex-basis:100%}.nextcard.slim .lab{order:-1}.nextcard.slim .cd{margin-left:0;font-size:16px;padding:6px 10px}}
+
+/* Three equal columns: Schedule, News, Highlights */
+@media(min-width:901px){.split{grid-template-columns:repeat(3,minmax(0,1fr))!important;max-width:1440px}}
+.tabs,nav .tabs{grid-template-columns:repeat(3,1fr)!important}
+@media(min-width:901px){.tabs,nav .tabs{display:none!important}}
+#hlsec{background:var(--news,#15130F);border:1px solid var(--line,#2A261D);border-radius:18px;padding:18px}
+.hlist{display:grid;gap:12px;margin-top:12px}
+.hv{background:var(--card,#1A1815);border:1px solid var(--line,#2A261D);border-radius:12px;overflow:hidden}
+.hva{display:block;color:inherit;text-decoration:none}
+.hvt{position:relative;display:block;aspect-ratio:16/9;background:#121110;overflow:hidden}
+.hvt img{width:100%;height:100%;object-fit:cover;display:block}
+.hvp{position:absolute;right:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:var(--red,#E23B3B)}
+.hvp::after{content:"";position:absolute;left:16px;top:12px;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #fff}
+.hvd{position:absolute;left:10px;bottom:10px;background:rgba(15,14,12,.85);color:#F2EBDD;border-radius:6px;padding:3px 7px;font:600 11px Inter,sans-serif;letter-spacing:.04em}
+.hvb{display:block;padding:10px 12px 12px}.hvb b{display:block;font:600 16px Inter,sans-serif}
+.hvb small{display:block;margin-top:3px;color:var(--soft);font-size:13px}.hvb em{display:block;margin-top:6px;font:600 12px Inter,sans-serif;font-style:normal;color:var(--gold,#C9A24A)}
+.hva:hover b{text-decoration:underline}
+.hempty{color:var(--soft);font-size:14px;line-height:1.5;margin:14px 0}
 </style>
 </head>
 <body>
@@ -367,6 +385,7 @@ a.clip:hover .play{background:var(--red)}
 <div data-home class="tabs wrap" role="tablist" aria-label="Sections">
 <button id="tab-sched" role="tab" aria-selected="true" aria-controls="sched">Schedule</button>
 <button id="tab-news" role="tab" aria-selected="false" aria-controls="news">News</button>
+<button id="tab-hl" role="tab" aria-selected="false" aria-controls="hlsec">Highlights</button>
 </div></nav>
 
 <section data-home class="hero pad" id="top"><div class="wrap"><div class="nextcard slim"><span class="lab">Next big fight</span><h1 class="bout" id="nb-bout">Fury <span>vs</span> Joshua</h1><p class="when" id="nb-when"></p><span class="cd" id="nb-cd" title="Until ringwalks"></span><a class="nbmore" id="nb-more" href="/fight/fj/">Fight details →</a></div></div></section>
@@ -384,6 +403,11 @@ a.clip:hover .play{background:var(--red)}
 <div class="head"><h2>News</h2><span>Straight from the fighters</span></div>
 <div class="ntabs" id="ntabs" role="group" aria-label="Show news for one sport"></div>
 <div class="quotes" id="quotes"></div>
+</section>
+<section class="col" id="hlsec" role="tabpanel" aria-labelledby="tab-hl" hidden>
+<div class="head"><h2>Highlights</h2><span>Official videos · last 30 days</span></div>
+<div class="ntabs" id="htabs" role="group" aria-label="Show highlights for one sport"></div>
+<div class="hlist" id="hlist"></div>
 </section>
 </main>
 
@@ -411,7 +435,7 @@ const cats=[
 {id:"rizin",n:"RIZIN",s:"Pride’s heir",c:"#f472b6"}
 ];
 const load=p=>fetch(p,{cache:"no-store"}).then(r=>r.json());
-const [fights,quotes,bars,ranks]=await Promise.all([load("data/fights.json"),load("data/stories.json"),load("data/bars.json").catch(()=>[]),load("data/poster.json").catch(()=>({}))]);
+const [fights,quotes,bars,ranks,hls]=await Promise.all([load("data/fights.json"),load("data/stories.json"),load("data/bars.json").catch(()=>[]),load("data/poster.json").catch(()=>({})),load("data/highlights.json").catch(()=>({items:[]}))]);
 /* The poster: a pinned fight if set, else the biggest boxing/UFC fight in the next 7 days, or the biggest coming up if nothing that week is big. Scores (belts + stage) come from agent/poster.py. */
 const pickNb=()=>{const P=ranks||{},sc=Object.fromEntries((P.ranks||[]).map(r=>[r.id,r.s])),st=x=>+new Date(x.utc||x.d+"T23:59:59Z"),now=Date.now(),alive=x=>st(x)>now-6*36e5;const pin=fights.find(x=>x.id===P.pin&&alive(x));if(pin)return pin;const up=fights.filter(x=>sc[x.id]!=null&&alive(x));if(!up.length)return fights.find(x=>x.big)||fights[0];const wk=up.filter(x=>st(x)<=now+7*864e5),pool=wk.length&&Math.max(...wk.map(x=>sc[x.id]))>=(P.big||5)?wk:up;return pool.reduce((a,x)=>sc[x.id]>sc[a.id]||(sc[x.id]===sc[a.id]&&st(x)<st(a))?x:a)};
 const NB=pickNb();
@@ -474,6 +498,22 @@ const realName=n=>n&&n.trim().split(/\s+/).length>=2&&!/^(tba|tbd|tbc|opponent)\
 
 let newsMore=0;
 /* Desktop: show only as many stories as fit beside the schedule, then a More news button. */
+/* Highlights: official videos from the last 30 days (agent/highlights.py). Thumbnails open the video on YouTube. */
+let hlSport="all",hlMore=0;
+const hlItems=()=>(hls&&hls.items||[]).filter(h=>h.vid&&cats.some(c=>c.id===h.c));
+const resLine=h=>{const r=h.res;if(!r)return "";if(r.w==="d")return "Draw";if(r.w==="nc")return "No contest";const w=String(r.w==="a"?h.a:h.b).split(" ").pop();return `${w} wins · ${r.m||"decision"}${r.r?", round "+r.r:""}`};
+const renderHl=()=>{const all=hlItems(),sports=[...new Set(all.map(h=>h.c))];if(hlSport!=="all"&&!sports.includes(hlSport))hlSport="all";
+const tabs=[["all","All",all.length],...cats.filter(c=>sports.includes(c.id)).map(c=>[c.id,c.n,all.filter(h=>h.c===c.id).length])];
+document.getElementById("htabs").innerHTML=all.length>0&&sports.length>1?tabs.map(([id,n,k])=>`<button type="button" class="ntab" data-hs="${id}" aria-pressed="${hlSport===id}">${esc(n)} <span>${k}</span></button>`).join(""):"";
+const list=hlSport==="all"?all:all.filter(h=>h.c===hlSport);
+document.getElementById("hlist").innerHTML=list.length?list.map(h=>{const last=n=>String(n).split(" ").pop();const day=new Date(h.d+"T12:00:00Z").toLocaleDateString(undefined,{month:"short",day:"numeric",timeZone:"UTC"});
+return `<article class="hv"><a href="https://www.youtube.com/watch?v=${esc(h.vid)}" target="_blank" rel="noopener" class="hva"><span class="hvt"><img src="https://i.ytimg.com/vi/${esc(h.vid)}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="hvp" aria-hidden="true"></span><span class="hvd">${esc(day)} · ${esc((cats.find(c=>c.id===h.c)||{}).n||"")}</span></span><span class="hvb"><b>${esc(last(h.a))} vs ${esc(last(h.b))}</b>${resLine(h)?`<small>${esc(resLine(h))}</small>`:""}<em>▶ Official highlights · ${esc(h.channel)}</em></span></a></article>`}).join(""):`<p class="hempty">Official highlights show up here within minutes of a promoter posting them.</p>`;
+document.querySelectorAll("#htabs .ntab").forEach(b=>b.onclick=()=>{hlSport=b.dataset.hs;hlMore=0;renderHl();fitHl()});fitHl()};
+const fitHl=()=>{const box=document.getElementById("hlist"),sc=document.getElementById("sched");if(!box||!sc)return;document.getElementById("hmore")?.remove();const it=[...box.querySelectorAll("article.hv")];it.forEach(a=>a.hidden=false);
+if(!matchMedia("(min-width:901px)").matches||it.length<3)return;const top=box.getBoundingClientRect().top,target=sc.getBoundingClientRect().bottom-top-64;
+let keep=it.length;for(let i=0;i<it.length;i++){if(it[i].getBoundingClientRect().bottom-top>target){keep=Math.max(i,2);break}}
+keep=Math.min(it.length,keep+hlMore);it.forEach((a,i)=>a.hidden=i>=keep);
+if(keep<it.length){box.insertAdjacentHTML("afterend",`<button type="button" class="nmore" id="hmore">More highlights <span>${it.length-keep}</span></button>`);document.getElementById("hmore").onclick=()=>{hlMore+=4;fitHl()}}};
 const fitNews=()=>{const box=document.getElementById("quotes"),sc=document.getElementById("sched");if(!box||!sc)return;
 document.getElementById("nmore")?.remove();const arts=[...box.querySelectorAll("article.q")];arts.forEach(a=>a.hidden=false);
 if(!matchMedia("(min-width:901px)").matches||arts.length<4)return;
@@ -482,7 +522,7 @@ let keep=arts.length;for(let i=0;i<arts.length;i++){if(arts[i].getBoundingClient
 keep=Math.min(arts.length,keep+newsMore);arts.forEach((a,i)=>a.hidden=i>=keep);
 if(keep<arts.length){box.insertAdjacentHTML("afterend",`<button type="button" class="nmore" id="nmore">More news <span>${arts.length-keep}</span></button>`);document.getElementById("nmore").onclick=()=>{newsMore+=6;fitNews()}}};
 addEventListener("resize",()=>{clearTimeout(window.__fn);window.__fn=setTimeout(fitNews,150)});
-addEventListener("load",()=>fitNews());document.fonts&&document.fonts.ready.then(()=>fitNews());
+addEventListener("load",()=>{fitNews();fitHl()});document.fonts&&document.fonts.ready.then(()=>fitNews());
 let showPast=false,showLater=false;
 const isRes=x=>/^result$/i.test(x.mood||"")||/^result-/.test(x.id||"");
 const startOf=x=>+new Date(x.utc||x.d+"T23:59:59Z");
@@ -506,6 +546,7 @@ const qs=newsSport==="all"?inOn:newsSport==="results"?inOn.filter(isRes):inOn.fi
 const hl=document.getElementById("hl");if(qs.length){hl.href="#story-"+qs[0].id;hl.innerHTML=`<b>Latest</b><span>${esc(qs[0].h)}</span>`;hl.hidden=false}else hl.hidden=true;
 document.getElementById("quotes").innerHTML=qs.length?qs.map((x,i)=>`<article class="q${i===0?" lead":""}"><a class="qa" href="#story-${x.id}"><div class="clip">${pic(x,i)}</div><div class="meta">${tag(x.c)}<span class="mood">${esc(x.mood)}</span></div><h3>${esc(x.h)}</h3><p class="sum">${esc(x.sum)}</p>${x.q?`<blockquote>“${esc(x.q)}”</blockquote><p class="who"><b>${esc(x.who)}</b> · ${esc(x.ctx)}</p>`:""}<p class="fts">${x.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</p><p class="rd">${meta(x)}</p></a></article>`).join(""):`<p class="empty">No quotes yet for these picks. More land after every fight night.</p>`;
 fitNews();
+renderHl();
 document.getElementById("refs-n").textContent=quotes.filter(x=>x.url).length;
 document.getElementById("refs").innerHTML=quotes.filter(x=>x.url).map((x,i)=>`<li><span class="n">${i+1}</span> ${esc(x.who||x.src)}, “${esc(x.h)}”: <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.src)}</a>${x.clip?` · <a href="${esc(x.clip)}" target="_blank" rel="noopener">original video</a>`:""}</li>`).join("");
 const nb=NB,nbT=nb.utc||new Date().toISOString(),mb=((nb.card||[]).find(c=>c&&c.b&&c.b.length)||{b:[]}).b[0],last=n=>String(n).trim().split(/\s+/).pop();
@@ -517,11 +558,12 @@ document.getElementById("tzname").textContent=place?abbr(nbT):`${abbr(nbT)} (aut
 tick();
 };
 const tick=()=>{const nb=NB;const ms=new Date(nb.utc||nb.d+"T23:59:59Z")-new Date();const el=document.getElementById("nb-cd");if(isLive(nb)){el.textContent="Live now";return}if(ms<=0){el.textContent="Fight’s over";return}const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5);el.textContent=d>0?`${d}d ${h}h`:`${h}h ${Math.floor(ms%36e5/6e4)}m`};
-const ts=document.getElementById("tab-sched"),tn=document.getElementById("tab-news"),ps=document.getElementById("sched"),pn=document.getElementById("news");
-const show=n=>{const s=n==="sched";document.body.classList.toggle("newsmode",!s);ts.setAttribute("aria-selected",s);tn.setAttribute("aria-selected",!s);ps.hidden=!s;pn.hidden=s;store.set("uc-tab",n)};
+const ts=document.getElementById("tab-sched"),tn=document.getElementById("tab-news"),th=document.getElementById("tab-hl"),ps=document.getElementById("sched"),pn=document.getElementById("news"),ph=document.getElementById("hlsec");
+const show=n=>{if(!["sched","news","hl"].includes(n))n="sched";document.body.classList.toggle("newsmode",n!=="sched");ts.setAttribute("aria-selected",n==="sched");tn.setAttribute("aria-selected",n==="news");th.setAttribute("aria-selected",n==="hl");ps.hidden=n!=="sched";pn.hidden=n!=="news";ph.hidden=n!=="hl";store.set("uc-tab",n);if(n==="hl")fitHl()};
 ts.addEventListener("click",()=>show("sched"));
 {const cb=document.getElementById("calbtn"),cm=document.getElementById("calmenu");cb.addEventListener("click",e=>{e.stopPropagation();cm.hidden=!cm.hidden;cb.setAttribute("aria-expanded",!cm.hidden)});document.addEventListener("click",e=>{if(!cm.hidden&&!e.target.closest(".calall")){cm.hidden=true;cb.setAttribute("aria-expanded","false")}})}
 tn.addEventListener("click",()=>show("news"));
+th.addEventListener("click",()=>show("hl"));
 show(store.get("uc-tab","sched"));
 const alias={uk:"gb",usa:"us",america:"us",britain:"gb"};
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").trim();
