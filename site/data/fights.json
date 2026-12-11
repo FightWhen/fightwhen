@@ -1252,7 +1252,7 @@
       "Kade Ruotolo",
       "",
       "Ok Rae Yoon",
-      "",
+      "4-3",
       "Lightweight MMA",
       {
        "ca": "USA",
@@ -1548,7 +1548,9 @@
       "Brady",
       "",
       "",
-      {}
+      {
+       "ca": "BRA"
+      }
      ]
     ]
    }
@@ -1714,14 +1716,14 @@
       "Evgenii Kurdanov",
       "",
       "Robbie Peralta",
-      "",
+      "4-2",
       "",
       {
        "tape": {
         "a": [
          "",
          "5′9″",
-         "",
+         "69″",
          ""
         ],
         "b": [
@@ -1759,7 +1761,9 @@
       "Saint Denis",
       "",
       "",
-      {}
+      {
+       "cb": "FRA"
+      }
      ]
     ]
    }
