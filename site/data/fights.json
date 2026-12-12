@@ -559,9 +559,9 @@
     "b": [
      [
       "Tyson Fury",
-      "36-2-1",
+      "36-3-1",
       "Anthony Joshua",
-      "30-4",
+      "31-4",
       "Heavyweight · 12 rounds",
       {
        "ca": "GBR",
@@ -579,6 +579,10 @@
          "82″",
          "Orthodox"
         ]
+       },
+       "res": {
+        "w": "b",
+        "m": "majority decision"
        }
       }
      ],
