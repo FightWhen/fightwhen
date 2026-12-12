@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-11T22:30:23.152294+00:00",
+ "_last_full_run": "2026-12-12T00:20:49.330920+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -346,19 +346,8 @@
   "checked": "2026-12-09T17:52:12.146611+00:00"
  },
  "pfl": {
-  "fp": "8dd8f90db3775f3b",
+  "fp": "ff01e8e46efcacad",
   "events": [
-   {
-    "name": "PFL MENA 12",
-    "date": "2026-12-11",
-    "start_utc": null,
-    "venue": "Dhahran Expo, Khobar, Saudi Arabia",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "pfl"
-   },
    {
     "name": "PFL Africa: Kigali",
     "date": "2026-12-12",
@@ -382,7 +371,7 @@
     "c": "pfl"
    }
   ],
-  "checked": "2026-12-11T20:41:41.095647+00:00"
+  "checked": "2026-12-12T00:20:49.330920+00:00"
  },
  "one": {
   "fp": "27e25fb6645edc45",
@@ -586,26 +575,8 @@
   "checked": "2026-12-11T16:54:18.117294+00:00"
  },
  "matchroom": {
-  "fp": "a6e69210aa53b878",
+  "fp": "e1f695b1dd6ac1c8",
   "events": [
-   {
-    "name": "Fury VS Joshua",
-    "date": "2026-12-11",
-    "start_utc": null,
-    "venue": "Principality Stadium, Cardiff, UK",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Fury",
-      "b": "Joshua",
-      "weight": null,
-      "title": false
-     }
-    ],
-    "c": "boxing"
-   },
    {
     "name": "Bivol VS Smith",
     "date": "2026-12-12",
@@ -679,7 +650,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-11T22:30:23.152294+00:00"
+  "checked": "2026-12-12T00:20:49.330920+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
@@ -840,101 +811,9 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "card:UFC 335": {
-  "fp": "68af0c79fbc91215",
-  "bouts": [
-   {
-    "a": "Charles Oliveira",
-    "b": "Diego Lopes",
-    "weight": "Lightweight",
-    "title": true,
-    "sec": "Main card"
-   },
-   {
-    "a": "Alex Pereira",
-    "b": "Sergei Pavlovich",
-    "weight": "Heavyweight",
-    "title": false,
-    "sec": "Main card"
-   },
-   {
-    "a": "Brandon Moreno",
-    "b": "Charles Johnson",
-    "weight": "Flyweight",
-    "title": false,
-    "sec": "Main card"
-   },
-   {
-    "a": "King Green",
-    "b": "Jared Gordon",
-    "weight": "Catchweight (165 lbs)",
-    "title": false,
-    "sec": "Main card"
-   },
-   {
-    "a": "Damian Pinas",
-    "b": "Christopher Ewert",
-    "weight": "Light Heavyweight",
-    "title": false,
-    "sec": "Main card"
-   },
-   {
-    "a": "Kyler Phillips",
-    "b": "Ethyn Ewing",
-    "weight": "Bantamweight",
-    "title": false,
-    "sec": "Prelims"
-   },
-   {
-    "a": "Chase Hooper",
-    "b": "Chris Padilla",
-    "weight": "Lightweight",
-    "title": false,
-    "sec": "Prelims"
-   },
-   {
-    "a": "Chris Gutiérrez",
-    "b": "Cody Haddon",
-    "weight": "Bantamweight",
-    "title": false,
-    "sec": "Prelims"
-   },
-   {
-    "a": "Quentin Pasley",
-    "b": "Junior Tafa",
-    "weight": "Light Heavyweight",
-    "title": false,
-    "sec": "Prelims"
-   },
-   {
-    "a": "Jacqueline Cavalcanti",
-    "b": "Michelle Montague",
-    "weight": "Women's Bantamweight",
-    "title": false,
-    "sec": "Early prelims"
-   },
-   {
-    "a": "Malcolm Wellmaker",
-    "b": "John Yannis",
-    "weight": "Featherweight",
-    "title": false,
-    "sec": "Early prelims"
-   },
-   {
-    "a": "Angela Hill",
-    "b": "Shanelle Dyer",
-    "weight": "Women's Strawweight",
-    "title": false,
-    "sec": "Early prelims"
-   },
-   {
-    "a": "Roque Conceição Jr.",
-    "b": "Nilson Rojas",
-    "weight": "Flyweight",
-    "title": false,
-    "sec": "Early prelims"
-   }
-  ],
-  "checked": "2026-12-08T03:23:51.739476+00:00"
+  "fp": "f1e8f24595c3d55e",
+  "bouts": [],
+  "checked": "2026-12-12T00:20:49.330920+00:00"
  },
  "card:Tim Tszyu vs. Erislandy Lara": {
   "fp": "04da5642fde0e281",
@@ -998,28 +877,9 @@
   "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "zuffa": {
-  "fp": "72e88f5b7ac205e5",
-  "events": [
-   {
-    "name": "Fury vs Joshua",
-    "date": "2026-12-11",
-    "start_utc": null,
-    "venue": "Principality Stadium, Cardiff, Wales",
-    "broadcaster": "Netflix",
-    "price": null,
-    "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Tyson Fury",
-      "b": "Anthony Joshua",
-      "weight": null,
-      "title": false
-     }
-    ],
-    "c": "boxing"
-   }
-  ],
-  "checked": "2026-12-11T20:41:41.095647+00:00"
+  "fp": "6c322f97347bd444",
+  "events": [],
+  "checked": "2026-12-12T00:20:49.330920+00:00"
  },
  "iba": {
   "fp": "52097ec52164e130",
