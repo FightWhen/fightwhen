@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-12T02:06:59.561773+00:00",
+ "_last_full_run": "2026-12-12T03:51:33.084446+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -379,50 +379,8 @@
   "checked": "2026-12-12T02:06:59.561773+00:00"
  },
  "bkfc": {
-  "fp": "f6b912da339cacc8",
+  "fp": "e0d30477eea12e72",
   "events": [
-   {
-    "name": "BKFC 97 HOLLYWOOD HENRY vs COLLARD",
-    "date": "2026-12-11",
-    "start_utc": null,
-    "venue": "HARD ROCK LIVE - HOLLYWOOD, FL",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [
-     {
-      "a": "RUDOLEH CAMERON",
-      "b": "CARLO RICCI",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "BILLY GONZALEZ",
-      "b": "ANGELO COLON",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "ROMAIN COURCIER",
-      "b": "ALEX CASTRO",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "LAZAR STOJADINOVIC",
-      "b": "REY TRUJILLO",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "LEO ACANDA",
-      "b": "JUSTIN WALTERS",
-      "weight": null,
-      "title": false
-     }
-    ],
-    "c": "bkfc"
-   },
    {
     "name": "BKFSEA BRUISE CRUISE STEWART vs DURAN",
     "date": "2027-01-23",
@@ -433,32 +391,32 @@
     "status": "scheduled",
     "bouts": [
      {
-      "a": "COLE FERRELL",
-      "b": "ROBERT ARMAS",
+      "a": "Kai Stewart",
+      "b": "Bryan Duran",
       "weight": null,
       "title": false
      },
      {
-      "a": "JOEY GAMBINO",
-      "b": "MATT DENNING",
+      "a": "George Thorpe",
+      "b": "Josh Kuhne",
       "weight": null,
       "title": false
      },
      {
-      "a": "ALVAREZ FAMEZ",
-      "b": "JOSH MARER",
+      "a": "Nathan Rivera",
+      "b": "Brandon Meneses",
       "weight": null,
       "title": false
      },
      {
-      "a": "RAMIRO FIGUEROA",
-      "b": "MICK WHITEHEAD",
+      "a": "Julio Perez Rodriguez",
+      "b": "Gabriel Mota",
       "weight": null,
       "title": false
      },
      {
-      "a": "JULIO PEREZ RODRIGUEZ",
-      "b": "GABRIEL MOTA",
+      "a": "Ramiro Figueroa",
+      "b": "Mick Whitehead",
       "weight": null,
       "title": false
      }
@@ -475,32 +433,32 @@
     "status": "scheduled",
     "bouts": [
      {
-      "a": "CALEB JOSEPH AVILA",
-      "b": "JAMES DELSID",
+      "a": "Evgenii Kurdanov",
+      "b": "Robbie Peralta",
       "weight": null,
       "title": false
      },
      {
-      "a": "CHASE GORMLEY",
-      "b": "LEWIS RUMSEY",
+      "a": "Ryan Petersen",
+      "b": "Josenaldo Silva",
       "weight": null,
       "title": false
      },
      {
-      "a": "DANIEL BRADLEY",
-      "b": "RODNEY THOMAS",
+      "a": "Anthony Gonzalez",
+      "b": "Zach Russ",
       "weight": null,
       "title": false
      },
      {
-      "a": "MIKE HANSEN",
-      "b": "JARED LENNON",
+      "a": "Iman Williams",
+      "b": "Sean Schultz",
       "weight": null,
       "title": false
      },
      {
-      "a": "ERIC SOTO",
-      "b": "JUAN FIGUERVA",
+      "a": "Eric Soto",
+      "b": "Juan Figuerva",
       "weight": null,
       "title": false
      }
@@ -517,32 +475,32 @@
     "status": "scheduled",
     "bouts": [
      {
-      "a": "BENJAMIN LOWE",
-      "b": "HARRY BRAY",
+      "a": "Ben Bonner",
+      "b": "Rico Franco",
       "weight": null,
       "title": false
      },
      {
-      "a": "STEW MARTIN",
-      "b": "CRAIG KENNERDALE",
+      "a": "Jimmy Sweeney",
+      "b": "James Lilley",
       "weight": null,
       "title": false
      },
      {
-      "a": "TOMMY HAWTHORN",
-      "b": "DAN MOREL",
+      "a": "Matty Hodgson",
+      "b": "Leigh Cohoon",
       "weight": null,
       "title": false
      },
      {
-      "a": "MATTY HODGSON",
-      "b": "LEIGH COHOON",
+      "a": "Tommy Hawthorn",
+      "b": "Dan Morel",
       "weight": null,
       "title": false
      },
      {
-      "a": "JIMMY SWEENEY",
-      "b": "JAMES LILLEY",
+      "a": "Stew Martin",
+      "b": "Craig Kennerdale",
       "weight": null,
       "title": false
      }
@@ -550,14 +508,21 @@
     "c": "bkfc"
    },
    {
-    "name": "KNUCKLEMANIA VII",
+    "name": "BKFC KNUCKLEMANIA VII",
     "date": "2027-02-27",
     "start_utc": null,
     "venue": "KASEYA CENTER - MIAMI, FL",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Leonardo Perdomo",
+      "b": "Ben Rothwell",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "bkfc"
    },
    {
@@ -572,10 +537,10 @@
     "c": "bkfc"
    }
   ],
-  "checked": "2026-12-11T16:54:18.117294+00:00"
+  "checked": "2026-12-12T03:51:33.084446+00:00"
  },
  "matchroom": {
-  "fp": "a3394c1dfc585b9f",
+  "fp": "ec0fe4f3e2b5bb59",
   "events": [
    {
     "name": "Bivol VS Smith",
@@ -650,7 +615,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-12T02:06:59.561773+00:00"
+  "checked": "2026-12-12T03:51:33.084446+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
@@ -877,9 +842,9 @@
   "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "zuffa": {
-  "fp": "d8ad234c027ada8c",
+  "fp": "95e8e264f3c345c3",
   "events": [],
-  "checked": "2026-12-12T02:06:59.561773+00:00"
+  "checked": "2026-12-12T03:51:33.084446+00:00"
  },
  "iba": {
   "fp": "52097ec52164e130",
