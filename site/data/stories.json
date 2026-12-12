@@ -1,5 +1,31 @@
 [
  {
+  "fid": "2026-12-19-anthony-cacace-nick-ball",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Cacace vs Ball",
+  "sum": "Anthony Cacace and Nick Ball headline Saturday, December 19. Times, card and where to watch.",
+  "tags": [
+   "Anthony Cacace",
+   "Nick Ball"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "ANTHONY CACACE VS NICK BALL:",
+  "body": [
+   "Anthony Cacace (25-1) and Nick Ball (23-1-1) meet on Saturday, December 19 at O2 Arena, Belfast, UK.",
+   "The bout: Super-Featherweight, title fight.",
+   "Open the fight card below for the start time where you are."
+  ],
+  "id": "preview-2026-12-19-anthony-cacace-nick-ball",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-12-12T00:45:24Z"
+ },
+ {
   "fid": null,
   "c": "boxing",
   "mood": "Bold prediction",
