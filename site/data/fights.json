@@ -1626,6 +1626,59 @@
   ]
  },
  {
+  "id": "2027-01-23-cole-ferrell-robert-armas",
+  "c": "bkfc",
+  "d": "2027-01-23",
+  "day": "Sat",
+  "f": "Bkfsea Bruise Cruise Stewart vs Duran",
+  "t": "",
+  "v": "Norwegian Jewel, Bahamas",
+  "w": "TBA",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "COLE FERRELL",
+      "",
+      "ROBERT ARMAS",
+      "",
+      ""
+     ],
+     [
+      "JOEY GAMBINO",
+      "",
+      "MATT DENNING",
+      "",
+      ""
+     ],
+     [
+      "ALVAREZ FAMEZ",
+      "",
+      "JOSH MARER",
+      "",
+      ""
+     ],
+     [
+      "RAMIRO FIGUEROA",
+      "",
+      "MICK WHITEHEAD",
+      "",
+      ""
+     ],
+     [
+      "JULIO PEREZ RODRIGUEZ",
+      "",
+      "GABRIEL MOTA",
+      "",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "2027-01-30-van-kape",
   "c": "ufc",
   "d": "2027-01-30",
@@ -1740,6 +1793,59 @@
   ]
  },
  {
+  "id": "2027-02-05-caleb-joseph-avila-james-delsid",
+  "c": "bkfc",
+  "d": "2027-02-05",
+  "day": "Fri",
+  "f": "BKFC Fight Night Palm Desert Kurdanov vs Peralta",
+  "t": "",
+  "v": "Acriure Arena, Palm Desert, CA",
+  "w": "TBA",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "CALEB JOSEPH AVILA",
+      "",
+      "JAMES DELSID",
+      "",
+      ""
+     ],
+     [
+      "CHASE GORMLEY",
+      "",
+      "LEWIS RUMSEY",
+      "",
+      ""
+     ],
+     [
+      "DANIEL BRADLEY",
+      "",
+      "RODNEY THOMAS",
+      "",
+      ""
+     ],
+     [
+      "MIKE HANSEN",
+      "",
+      "JARED LENNON",
+      "",
+      ""
+     ],
+     [
+      "ERIC SOTO",
+      "",
+      "JUAN FIGUERVA",
+      "",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "2027-02-06-salkilld-saint-denis",
   "c": "ufc",
   "d": "2027-02-06",
@@ -1833,6 +1939,59 @@
        "ca": "GBR",
        "cb": "GBR"
       }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-02-13-benjamin-lowe-harry-bray",
+  "c": "bkfc",
+  "d": "2027-02-13",
+  "day": "Sat",
+  "f": "BKFC 99 Sheffield Bonner vs Franco",
+  "t": "",
+  "v": "Utilita Arena, Sheffield, UK",
+  "w": "TBA",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "BENJAMIN LOWE",
+      "",
+      "HARRY BRAY",
+      "",
+      ""
+     ],
+     [
+      "STEW MARTIN",
+      "",
+      "CRAIG KENNERDALE",
+      "",
+      ""
+     ],
+     [
+      "TOMMY HAWTHORN",
+      "",
+      "DAN MOREL",
+      "",
+      ""
+     ],
+     [
+      "MATTY HODGSON",
+      "",
+      "LEIGH COHOON",
+      "",
+      ""
+     ],
+     [
+      "JIMMY SWEENEY",
+      "",
+      "JAMES LILLEY",
+      "",
+      ""
      ]
     ]
    }
