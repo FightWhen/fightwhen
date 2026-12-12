@@ -979,19 +979,14 @@
  },
  "damian-pinas": {
   "v": 2,
-  "checked": "2026-11-28",
+  "checked": "2026-12-12",
   "values": {
-   "dob": "2002-03-12",
    "height_in": 73.0,
-   "reach_in": 79.0,
-   "record": "11-1"
+   "reach_in": 79.5,
+   "country": "ABW"
   },
-  "conflicts": [
-   "country: SUR (Wikidata), ABW (https://www.ufc.com/athlete/damian-pinas)"
-  ],
+  "conflicts": [],
   "sources": [
-   "Wikidata",
-   "Wikipedia: Damian Pinas",
    "https://www.ufc.com/athlete/damian-pinas"
   ]
  },
@@ -1011,7 +1006,7 @@
  },
  "kyler-phillips": {
   "v": 2,
-  "checked": "2026-11-28",
+  "checked": "2026-12-12",
   "values": {
    "dob": "1995-06-12",
    "height_in": 68.0,
@@ -1029,7 +1024,7 @@
  },
  "ethyn-ewing": {
   "v": 2,
-  "checked": "2026-11-28",
+  "checked": "2026-12-12",
   "values": {
    "dob": "1998-02-16",
    "height_in": 66.5,
@@ -1045,7 +1040,7 @@
  },
  "jacqueline-cavalcanti": {
   "v": 2,
-  "checked": "2026-11-28",
+  "checked": "2026-12-12",
   "values": {
    "dob": "1997-08-29",
    "height_in": 68.0,
@@ -1053,7 +1048,7 @@
    "record": "10-2"
   },
   "conflicts": [
-   "country: PRT (Wikidata), BRA (https://www.ufc.com/athlete/jacqueline-cavalcanti)"
+   "country: PRT (Wikidata), BRA (Wikipedia: Jacqueline Cavalcanti), PRT (https://www.ufc.com/athlete/jacqueline-cavalcanti)"
   ],
   "sources": [
    "Wikidata",
@@ -1063,11 +1058,12 @@
  },
  "michelle-montague": {
   "v": 2,
-  "checked": "2026-11-28",
+  "checked": "2026-12-12",
   "values": {
    "height_in": 69.0,
    "reach_in": 68.5,
-   "country": "NZL"
+   "country": "NZL",
+   "record": "8-0"
   },
   "conflicts": [],
   "sources": [
@@ -1076,12 +1072,11 @@
  },
  "quentin-pasley": {
   "v": 2,
-  "checked": "2026-11-28",
+  "checked": "2026-12-12",
   "values": {
    "height_in": 76.0,
    "reach_in": 78.0,
-   "country": "USA",
-   "record": "1-0"
+   "record": "4-0"
   },
   "conflicts": [],
   "sources": [
@@ -1090,7 +1085,7 @@
  },
  "junior-tafa": {
   "v": 2,
-  "checked": "2026-11-28",
+  "checked": "2026-12-12",
   "values": {
    "dob": "1996-09-21",
    "height_in": 75.0,
@@ -1099,7 +1094,7 @@
   },
   "conflicts": [
    "reach: 72.0 (Wikipedia: Junior Tafa), 75.0 (https://www.ufc.com/athlete/junior-tafa)",
-   "country: NZL (Wikidata), AUS (Wikipedia: Junior Tafa)"
+   "country: NZL (Wikidata), AUS (Wikipedia: Junior Tafa), AUS (https://www.ufc.com/athlete/junior-tafa)"
   ],
   "sources": [
    "Wikidata",
@@ -1109,16 +1104,17 @@
  },
  "roque-conceicao-jr": {
   "v": 2,
-  "checked": "2026-11-28",
+  "checked": "2026-12-12",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "nilson-rojas": {
   "v": 2,
-  "checked": "2026-11-28",
+  "checked": "2026-12-12",
   "values": {
-   "height_in": 65.0,
+   "height_in": 66.0,
+   "reach_in": 63.0,
    "country": "PER",
    "record": "9-1"
   },
@@ -1428,6 +1424,370 @@
   "conflicts": [],
   "sources": [
    "https://www.ufc.com/athlete/shanelle-dyer"
+  ]
+ },
+ "cole-ferrell": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 68.0,
+   "stance": "Orthodox",
+   "country": "USA"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/cole-ferrell"
+  ]
+ },
+ "robert-armas": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 67.0,
+   "country": "USA"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/robert-armas"
+  ]
+ },
+ "joey-gambino": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 69.0,
+   "country": "USA"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/joey-gambino"
+  ]
+ },
+ "matt-denning": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 68.0,
+   "country": "USA",
+   "record": "1-0"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/matt-denning"
+  ]
+ },
+ "alvarez-famez": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "josh-marer": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "height_in": 68.0,
+   "reach_in": 72.0,
+   "country": "USA"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/josh-marer"
+  ]
+ },
+ "ramiro-figueroa": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 75.0,
+   "stance": "Orthodox",
+   "country": "USA"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/ramiro-figueroa"
+  ]
+ },
+ "mick-whitehead": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 72.0,
+   "country": "AUS"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/mick-whitehead"
+  ]
+ },
+ "julio-perez-rodriguez": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 79.0,
+   "stance": "Southpaw",
+   "country": "USA",
+   "record": "4-2"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/julio-perez-rodriguez"
+  ]
+ },
+ "gabriel-mota": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "height_in": 69.0,
+   "reach_in": 72.0,
+   "country": "USA",
+   "record": "2-3"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/gabriel-mota"
+  ]
+ },
+ "caleb-joseph-avila": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 73.0,
+   "country": "USA",
+   "record": "1-3"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/caleb-joseph-avila"
+  ]
+ },
+ "james-delsid": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "chase-gormley": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "dob": "1983-08-11",
+   "height_in": 75.0,
+   "stance": "Orthodox",
+   "country": "USA"
+  },
+  "conflicts": [
+   "reach: 77.0 (Wikipedia: Chase Gormley), 78.0 (https://www.bkfc.com/fighters/chase-gormley)"
+  ],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Chase Gormley",
+   "https://www.bkfc.com/fighters/chase-gormley"
+  ]
+ },
+ "lewis-rumsey": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 76.0,
+   "country": "USA"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/lewis-rumsey"
+  ]
+ },
+ "daniel-bradley": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "rodney-thomas": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 72.0,
+   "stance": "Southpaw",
+   "country": "USA",
+   "record": "1-3"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/rodney-thomas"
+  ]
+ },
+ "mike-hansen": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 69.0,
+   "country": "USA",
+   "record": "2-1"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/mike-hansen"
+  ]
+ },
+ "jared-lennon": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 73.0,
+   "country": "USA",
+   "record": "1-2"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/jared-lennon"
+  ]
+ },
+ "eric-soto": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "height_in": 74.0,
+   "reach_in": 71.0,
+   "country": "USA",
+   "record": "1-0"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/eric-soto"
+  ]
+ },
+ "juan-figuerva": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "benjamin-lowe": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "height_in": 73.0,
+   "reach_in": 76.0,
+   "country": "GBR"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/benjamin-lowe"
+  ]
+ },
+ "harry-bray": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 73.0,
+   "country": "GBR",
+   "record": "1-0"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/harry-bray"
+  ]
+ },
+ "stew-martin": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 68.0,
+   "country": "GBR"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/stew-martin"
+  ]
+ },
+ "craig-kennerdale": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "tommy-hawthorn": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 72.0,
+   "country": "GBR",
+   "record": "2-0"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/tommy-hawthorn"
+  ]
+ },
+ "dan-morel": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 70.0,
+   "country": "GBR"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/dan-morel"
+  ]
+ },
+ "matty-hodgson": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 77.0,
+   "country": "GBR",
+   "record": "7-5"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/matty-hodgson"
+  ]
+ },
+ "leigh-cohoon": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "height_in": 72.0,
+   "reach_in": 74.0,
+   "country": "GBR",
+   "record": "4-2"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/leigh-cohoon"
+  ]
+ },
+ "jimmy-sweeney": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 68.0,
+   "country": "GBR",
+   "record": "30-6"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/jimmy-sweeney"
+  ]
+ },
+ "james-lilley": {
+  "v": 2,
+  "checked": "2026-12-12",
+  "values": {
+   "reach_in": 71.0,
+   "stance": "Southpaw",
+   "country": "GBR"
+  },
+  "conflicts": [],
+  "sources": [
+   "https://www.bkfc.com/fighters/james-lilley"
   ]
  }
 }
