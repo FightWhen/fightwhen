@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-12T03:51:33.084446+00:00",
+ "_last_full_run": "2026-12-12T05:54:45.041260+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -379,7 +379,7 @@
   "checked": "2026-12-12T02:06:59.561773+00:00"
  },
  "bkfc": {
-  "fp": "e0d30477eea12e72",
+  "fp": "b6cee00c9dbabcb5",
   "events": [
    {
     "name": "BKFSEA BRUISE CRUISE STEWART vs DURAN",
@@ -503,6 +503,12 @@
       "b": "Craig Kennerdale",
       "weight": null,
       "title": false
+     },
+     {
+      "a": "Leonardo Perdomo",
+      "b": "Ben Rothwell",
+      "weight": null,
+      "title": false
      }
     ],
     "c": "bkfc"
@@ -515,14 +521,7 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Leonardo Perdomo",
-      "b": "Ben Rothwell",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "bkfc"
    },
    {
@@ -537,10 +536,10 @@
     "c": "bkfc"
    }
   ],
-  "checked": "2026-12-12T03:51:33.084446+00:00"
+  "checked": "2026-12-12T05:54:45.041260+00:00"
  },
  "matchroom": {
-  "fp": "ec0fe4f3e2b5bb59",
+  "fp": "0375d09d0c726500",
   "events": [
    {
     "name": "Bivol VS Smith",
@@ -615,7 +614,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-12T03:51:33.084446+00:00"
+  "checked": "2026-12-12T05:54:45.041260+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
@@ -1056,9 +1055,9 @@
   "checked": "2026-12-08T16:30:05.586392+00:00"
  },
  "boxxer": {
-  "fp": "54957d26944a9ae5",
+  "fp": "0aace703097cc1fa",
   "events": [],
-  "checked": "2026-12-11T22:30:23.152294+00:00"
+  "checked": "2026-12-12T05:54:45.041260+00:00"
  },
  "card:UFC Fight Night 295": {
   "fp": "94b2d63d8a4dbf34",
