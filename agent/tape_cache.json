@@ -197,16 +197,17 @@
  },
  "tyson-fury": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1988-08-12",
    "height_in": 81.0,
    "reach_in": 85.0,
    "stance": "Orthodox",
-   "country": "GBR",
    "record": "36-2-1"
   },
-  "conflicts": [],
+  "conflicts": [
+   "country: GBR (Wikidata), ENG (Wikipedia: Tyson Fury)"
+  ],
   "sources": [
    "Wikidata",
    "Wikipedia: Tyson Fury"
@@ -214,7 +215,7 @@
  },
  "anthony-joshua": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1989-10-15",
    "reach_in": 82.0,
@@ -232,7 +233,7 @@
  },
  "deontay-wilder": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1985-10-22",
    "height_in": 79.5,
@@ -250,7 +251,7 @@
  },
  "martin-bakole": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1993-06-01",
    "height_in": 78.0,
@@ -267,21 +268,21 @@
  },
  "damazion-vanhouter": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "michael-essomba": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "dmitry-bivol": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1990-12-18",
    "height_in": 72.0,
@@ -298,7 +299,7 @@
  },
  "callum-smith": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1990-04-23",
    "height_in": 75.0,
@@ -315,12 +316,10 @@
  },
  "charles-oliveira": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "height_in": 70.0,
-   "reach_in": 74.0,
-   "country": "BRA",
-   "record": "37-11"
+   "reach_in": 74.0
   },
   "conflicts": [],
   "sources": [
@@ -329,7 +328,7 @@
  },
  "diego-lopes": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1994-12-30",
    "height_in": 71.0,
@@ -347,7 +346,7 @@
  },
  "alex-pereira": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1987-07-07",
    "height_in": 76.5,
@@ -365,7 +364,7 @@
  },
  "sergei-pavlovich": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1992-05-13",
    "height_in": 75.0,
@@ -383,10 +382,12 @@
  },
  "bo-nickal": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "height_in": 73.0,
-   "reach_in": 76.0
+   "reach_in": 76.0,
+   "country": "USA",
+   "record": "9-1"
   },
   "conflicts": [],
   "sources": [
@@ -395,7 +396,7 @@
  },
  "joe-pyfer": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1996-09-17",
    "reach_in": 75.0,
@@ -413,7 +414,7 @@
  },
  "brandon-moreno": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1993-12-07",
    "height_in": 67.0,
@@ -430,20 +431,24 @@
  },
  "charles-johnson": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
+   "dob": "1991-01-10",
    "height_in": 69.0,
    "reach_in": 70.0,
+   "country": "USA",
    "record": "20-9"
   },
   "conflicts": [],
   "sources": [
+   "Wikidata",
+   "Wikipedia: Charles Johnson (fighter)",
    "https://www.ufc.com/athlete/charles-johnson"
   ]
  },
  "maycee-barber": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1998-05-18",
    "height_in": 65.0,
@@ -460,7 +465,7 @@
  },
  "carli-judice": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1999-03-02",
    "height_in": 67.0,
@@ -476,30 +481,31 @@
  },
  "chase-demoor": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1996-06-12",
    "height_in": 77.0,
    "reach_in": 84.0,
    "stance": "Orthodox",
    "country": "USA",
-   "record": "5-1"
+   "record": "12-2-1"
   },
   "conflicts": [],
   "sources": [
+   "Wikidata",
    "Wikipedia: Chase DeMoor"
   ]
  },
  "andrei-arlovski": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "kade-ruotolo": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "2003-01-22",
    "height_in": 71.0,
@@ -515,16 +521,15 @@
  },
  "ok-rae-yoon": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1991-03-23",
    "height_in": 72.0,
    "reach_in": 75.0,
-   "country": "KOR"
+   "country": "KOR",
+   "record": "4-3"
   },
-  "conflicts": [
-   "record: 17-6 (Wikipedia: Ok Rae-yoon), 4-3 (https://www.onefc.com/athletes/ok-rae-yoon/)"
-  ],
+  "conflicts": [],
   "sources": [
    "Wikidata",
    "Wikipedia: Ok Rae-yoon",
@@ -533,7 +538,7 @@
  },
  "maurice-abevi": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "height_in": 72.0,
    "country": "CHE",
@@ -546,7 +551,7 @@
  },
  "dzhabir-dzhabrailov": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "height_in": 74.0,
    "country": "TUR",
@@ -559,14 +564,14 @@
  },
  "henry": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "collard": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
@@ -635,21 +640,21 @@
  },
  "soro": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "liddard": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "anthony-cacace": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1989-02-02",
    "height_in": 70.0,
@@ -666,7 +671,7 @@
  },
  "nick-ball": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1997-02-28",
    "height_in": 62.0,
@@ -683,7 +688,7 @@
  },
  "jake-paul": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1997-01-17",
    "reach_in": 76.0,
@@ -701,7 +706,7 @@
  },
  "cedric-doumbe": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1992-08-30",
    "reach_in": 73.0,
@@ -717,7 +722,7 @@
  },
  "ryan-garner": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1998-01-05",
    "height_in": 66.0,
@@ -732,7 +737,7 @@
  },
  "jazza-dickens": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1991-04-12",
    "height_in": 65.0,
@@ -749,43 +754,47 @@
  },
  "rodriguez": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "garcia": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "bonfim": {
   "v": 2,
-  "checked": "2026-11-27",
-  "values": {},
+  "checked": "2026-12-11",
+  "values": {
+   "country": "BRA"
+  },
   "conflicts": [],
-  "sources": []
+  "sources": [
+   "https://www.ufc.com/athlete/bonfim"
+  ]
  },
  "brady": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "kai-stewart": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "2000-06-17",
-   "height_in": 68.0,
    "reach_in": 70.0,
-   "country": "USA",
-   "record": "10-0"
+   "country": "USA"
   },
-  "conflicts": [],
+  "conflicts": [
+   "height: 68.0 (Wikidata), 68.0 (Wikipedia: Kai Stewart), 66.0 (https://www.bkfc.com/fighters/kai-stewart)"
+  ],
   "sources": [
    "Wikidata",
    "Wikipedia: Kai Stewart",
@@ -794,13 +803,11 @@
  },
  "bryan-duran": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
-   "height_in": 67.0,
-   "reach_in": 70.0,
+   "height_in": 70.0,
    "stance": "Southpaw",
-   "country": "CUB",
-   "record": "9-1"
+   "country": "CUB"
   },
   "conflicts": [],
   "sources": [
@@ -809,35 +816,35 @@
  },
  "barboza": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "duarte": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "van": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "kape": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "daniel-dubois": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1997-09-06",
    "height_in": 77.0,
@@ -854,7 +861,7 @@
  },
  "joseph-parker": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "dob": "1992-01-09",
    "height_in": 76.0,
@@ -871,9 +878,9 @@
  },
  "evgenii-kurdanov": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
-   "height_in": 69.0,
+   "reach_in": 69.0,
    "country": "RUS"
   },
   "conflicts": [],
@@ -883,11 +890,12 @@
  },
  "robbie-peralta": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "height_in": 67.0,
    "reach_in": 69.0,
-   "country": "USA"
+   "country": "USA",
+   "record": "4-2"
   },
   "conflicts": [],
   "sources": [
@@ -896,35 +904,39 @@
  },
  "salkilld": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "saint-denis": {
   "v": 2,
-  "checked": "2026-11-27",
-  "values": {},
+  "checked": "2026-12-11",
+  "values": {
+   "country": "FRA"
+  },
   "conflicts": [],
-  "sources": []
+  "sources": [
+   "https://www.ufc.com/athlete/saint-denis"
+  ]
  },
  "pyfer": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "nickal": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "ben-bonner": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
    "reach_in": 65.0,
    "country": "GBR",
@@ -937,12 +949,10 @@
  },
  "rico-franco": {
   "v": 2,
-  "checked": "2026-11-27",
+  "checked": "2026-12-11",
   "values": {
-   "height_in": 68.0,
    "reach_in": 69.0,
-   "country": "GBR",
-   "record": "11-3"
+   "country": "GBR"
   },
   "conflicts": [],
   "sources": [
