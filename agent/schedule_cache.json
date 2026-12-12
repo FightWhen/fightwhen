@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-12T17:28:28.896022+00:00",
+ "_last_full_run": "2026-12-12T19:40:06.834603+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -379,7 +379,7 @@
   "checked": "2026-12-12T02:06:59.561773+00:00"
  },
  "bkfc": {
-  "fp": "b6cee00c9dbabcb5",
+  "fp": "69313ddebd0862af",
   "events": [
    {
     "name": "BKFSEA BRUISE CRUISE STEWART vs DURAN",
@@ -417,6 +417,24 @@
      {
       "a": "Ramiro Figueroa",
       "b": "Mick Whitehead",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Alvarez Famez",
+      "b": "Josh Marer",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Joey Gambino",
+      "b": "Matt Denning",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Cole Ferrell",
+      "b": "Robert Armas",
       "weight": null,
       "title": false
      }
@@ -459,6 +477,30 @@
      {
       "a": "Eric Soto",
       "b": "Juan Figuerva",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Mike Hansen",
+      "b": "Jared Lennon",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Daniel Bradley",
+      "b": "Rodney Thomas",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Chase Gormley",
+      "b": "Lewis Rumsey",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Caleb Joseph Avila",
+      "b": "James Delsid",
       "weight": null,
       "title": false
      }
@@ -505,8 +547,8 @@
       "title": false
      },
      {
-      "a": "Leonardo Perdomo",
-      "b": "Ben Rothwell",
+      "a": "Benjamin Lowe",
+      "b": "Harry Bray",
       "weight": null,
       "title": false
      }
@@ -521,7 +563,14 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Leonardo Perdomo",
+      "b": "Ben Rothwell",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "bkfc"
    },
    {
@@ -536,10 +585,10 @@
     "c": "bkfc"
    }
   ],
-  "checked": "2026-12-12T05:54:45.041260+00:00"
+  "checked": "2026-12-12T19:40:06.834603+00:00"
  },
  "matchroom": {
-  "fp": "ea0f0af582a1edf0",
+  "fp": "f0d096801c7cb9d8",
   "events": [
    {
     "name": "Bivol VS Smith",
@@ -614,7 +663,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-12T15:28:39.916265+00:00"
+  "checked": "2026-12-12T19:40:06.834603+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
