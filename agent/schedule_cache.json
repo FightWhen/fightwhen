@@ -1,7 +1,7 @@
 {
- "_last_full_run": "2026-12-13T00:28:07.683277+00:00",
+ "_last_full_run": "2026-12-13T03:07:21.454341+00:00",
  "wiki-ufc": {
-  "fp": "b09ca10dfc929b8e",
+  "fp": "cc1f3d891a9248a0",
   "events": [
    {
     "name": "UFC Fight Night 301",
@@ -90,20 +90,9 @@
     "status": "scheduled",
     "bouts": [],
     "c": "ufc"
-   },
-   {
-    "name": "UFC 335: Oliveira vs. Lopes",
-    "date": "2026-12-12",
-    "start_utc": null,
-    "venue": "T-Mobile Arena, Las Vegas, Nevada, U.S.",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "ufc"
    }
   ],
-  "checked": "2026-12-05T19:19:30.770282+00:00"
+  "checked": "2026-12-13T03:07:21.454341+00:00"
  },
  "wiki-bkfc-year": {
   "fp": "d4f1919d00ba4ea2",
@@ -151,7 +140,7 @@
   "checked": "2026-12-06T04:23:49.810200+00:00"
  },
  "wiki-pfl": {
-  "fp": "f3d3a5f9cd8e6ba9",
+  "fp": "e2cb040b9938388d",
   "events": [
    {
     "name": "PFL Lyon: Lapilus vs. McKee",
@@ -161,22 +150,18 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
-    "c": "pfl"
-   },
-   {
-    "name": "PFL Africa 4",
-    "date": "2026-12-12",
-    "start_utc": null,
-    "venue": "BK Arena, Kigali, Rwanda",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Lapilus",
+      "b": "McKee",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "pfl"
    }
   ],
-  "checked": "2026-12-11T18:40:19.768711+00:00"
+  "checked": "2026-12-13T03:07:21.454341+00:00"
  },
  "wiki-one": {
   "fp": "eacf1a9b0eb2a008",
@@ -196,26 +181,8 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "ufc": {
-  "fp": "6dd08bdd43c2cbbc",
+  "fp": "31737df8add22718",
   "events": [
-   {
-    "name": "Oliveira vs Lopes",
-    "date": "2026-12-12",
-    "start_utc": "2026-12-13T02:00:00Z",
-    "venue": "T-Mobile Arena, Las Vegas, NV",
-    "broadcaster": "Paramount+",
-    "price": null,
-    "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Oliveira",
-      "b": "Lopes",
-      "weight": null,
-      "title": true
-     }
-    ],
-    "c": "ufc"
-   },
    {
     "name": "Rodriguez vs Garcia",
     "date": "2027-01-16",
@@ -255,8 +222,8 @@
    {
     "name": "Van vs Kape",
     "date": "2027-01-30",
-    "start_utc": "2027-01-31T02:00:00Z",
-    "venue": "Scotiabank Arena, Toronto ON, Canada",
+    "start_utc": "2027-01-31T01:00:00Z",
+    "venue": "Scotiabank Arena, Toronto ON",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
@@ -274,7 +241,7 @@
     "name": "Salkilld vs Saint Denis",
     "date": "2027-02-06",
     "start_utc": "2027-02-07T01:00:00Z",
-    "venue": "Afterpay Arena, Sydney Olympic Park NSW, Australia",
+    "venue": "Afterpay Arena, Sydney Olympic Park NSW",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
@@ -291,7 +258,7 @@
    {
     "name": "Pyfer vs Nickal",
     "date": "2027-02-13",
-    "start_utc": "2027-02-14T01:00:00Z",
+    "start_utc": "2027-02-13T22:00:00Z",
     "venue": "Rocket Arena, Cleveland, OH",
     "broadcaster": "Paramount+",
     "price": null,
@@ -309,19 +276,12 @@
    {
     "name": "TBD vs TBD",
     "date": "2027-02-20",
-    "start_utc": "2027-02-20T22:00:00Z",
+    "start_utc": "2027-02-21T01:00:00Z",
     "venue": "Kia Center, Orlando, FL",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "TBD",
-      "b": "TBD",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "ufc"
    },
    {
@@ -332,18 +292,11 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "TBD",
-      "b": "TBD",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-09T17:52:12.146611+00:00"
+  "checked": "2026-12-13T03:07:21.454341+00:00"
  },
  "pfl": {
   "fp": "40e9aee1ca3dc2a1",
@@ -368,57 +321,199 @@
   "checked": "2026-12-12T02:06:59.561773+00:00"
  },
  "bkfc": {
-  "fp": "ef6b4b589c7bec0e",
+  "fp": "69313ddebd0862af",
   "events": [
    {
     "name": "BKFSEA BRUISE CRUISE STEWART vs DURAN",
     "date": "2027-01-23",
     "start_utc": null,
-    "venue": "NORWEGIAN JEWEL - BAHAMAS",
+    "venue": "Norwegian Jewel - Bahamas",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Kai Stewart",
+      "b": "Bryan Duran",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "George Thorpe",
+      "b": "Josh Kuhne",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Nathan Rivera",
+      "b": "Brandon Meneses",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Julio Perez Rodriguez",
+      "b": "Gabriel Mota",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Ramiro Figueroa",
+      "b": "Mick Whitehead",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Joey Gambino",
+      "b": "Matt Denning",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Cole Ferrell",
+      "b": "Robert Armas",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "bkfc"
    },
    {
     "name": "BKFC FIGHT NIGHT PALM DESERT KURDANOV vs PERALTA",
     "date": "2027-02-05",
     "start_utc": null,
-    "venue": "ACRIURE ARENA - PALM DESERT, CA",
+    "venue": "Acriure Arena - Palm Desert, CA",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Evgenii Kurdanov",
+      "b": "Robbie Peralta",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Ryan Petersen",
+      "b": "Josenaldo Silva",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Anthony Gonzalez",
+      "b": "Zach Russ",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Iman Williams",
+      "b": "Sean Schultz",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Eric Soto",
+      "b": "Juan Figuerva",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Mike Hansen",
+      "b": "Jared Lennon",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Daniel Bradley",
+      "b": "Rodney Thomas",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Chase Gormley",
+      "b": "Lewis Rumsey",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Caleb Joseph Avila",
+      "b": "James Delsid",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "bkfc"
    },
    {
     "name": "BKFC 99 SHEFFIELD BONNER vs FRANCO",
     "date": "2027-02-13",
     "start_utc": null,
-    "venue": "UTILITA ARENA - SHEFFIELD, UK",
+    "venue": "Utilita Arena - Sheffield, UK",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Ben Bonner",
+      "b": "Rico Franco",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Jimmy Sweeney",
+      "b": "James Lilley",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Matty Hodgson",
+      "b": "Leigh Cohoon",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Tommy Hawthorn",
+      "b": "Dan Morel",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Stew Martin",
+      "b": "Craig Kennerdale",
+      "weight": null,
+      "title": false
+     },
+     {
+      "a": "Benjamin Lowe",
+      "b": "Harry Bray",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "bkfc"
    },
    {
     "name": "BKFC KNUCKLEMANIA VII",
     "date": "2027-02-27",
     "start_utc": null,
-    "venue": "KASEYA CENTER - MIAMI, FL",
+    "venue": "Kaseya Center - Miami, FL",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Leonardo Perdomo",
+      "b": "Ben Rothwell",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "bkfc"
    },
    {
     "name": "BKFC 100",
     "date": "2027-03-20",
     "start_utc": null,
-    "venue": "XFINITY MOBILE ARENA - PHILLY, PA",
+    "venue": "Xfinity Mobile Arena - Philly, PA",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -426,10 +521,10 @@
     "c": "bkfc"
    }
   ],
-  "checked": "2026-12-13T00:28:07.683277+00:00"
+  "checked": "2026-12-13T03:07:21.454341+00:00"
  },
  "matchroom": {
-  "fp": "585fdcb7906e1468",
+  "fp": "0adb4bbed7db8bb8",
   "events": [
    {
     "name": "Miller VS Yoka",
@@ -468,7 +563,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-13T00:28:07.683277+00:00"
+  "checked": "2026-12-13T03:07:21.454341+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
