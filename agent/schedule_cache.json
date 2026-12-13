@@ -1,8 +1,19 @@
 {
- "_last_full_run": "2026-12-13T12:23:16.964770+00:00",
+ "_last_full_run": "2026-12-13T14:38:55.960466+00:00",
  "wiki-ufc": {
-  "fp": "cc1f3d891a9248a0",
+  "fp": "800809f2a9da309c",
   "events": [
+   {
+    "name": "UFC Fight Night",
+    "date": "2027-03-27",
+    "start_utc": null,
+    "venue": "IG Arena, Nagoya, Japan",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "ufc"
+   },
    {
     "name": "UFC Fight Night 301",
     "date": "2027-03-06",
@@ -92,7 +103,7 @@
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-13T03:07:21.454341+00:00"
+  "checked": "2026-12-13T14:38:55.960466+00:00"
  },
  "wiki-bkfc-year": {
   "fp": "d4f1919d00ba4ea2",
@@ -365,13 +376,13 @@
   "checked": "2026-12-13T10:47:18.066165+00:00"
  },
  "matchroom": {
-  "fp": "494f8cc0bd51d75c",
+  "fp": "72c483de86036651",
   "events": [
    {
     "name": "Miller VS Yoka",
     "date": "2026-12-20",
     "start_utc": null,
-    "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
+    "venue": "StateHouse Forecourt (Opposite Conference Centre), Accra, Ghana",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -404,7 +415,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-13T08:26:25.606552+00:00"
+  "checked": "2026-12-13T14:38:55.960466+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
