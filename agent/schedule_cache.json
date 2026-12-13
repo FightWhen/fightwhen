@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-12T23:21:44.270267+00:00",
+ "_last_full_run": "2026-12-13T00:28:07.683277+00:00",
  "wiki-ufc": {
   "fp": "b09ca10dfc929b8e",
   "events": [
@@ -346,19 +346,8 @@
   "checked": "2026-12-09T17:52:12.146611+00:00"
  },
  "pfl": {
-  "fp": "2e8d666f2164713a",
+  "fp": "40e9aee1ca3dc2a1",
   "events": [
-   {
-    "name": "PFL Africa: Kigali",
-    "date": "2026-12-12",
-    "start_utc": "2026-12-12T16:00:00Z",
-    "venue": "BK Arena, Kigali, Rwanda",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "pfl"
-   },
    {
     "name": "PFL Lyon",
     "date": "2026-12-19",
@@ -371,7 +360,7 @@
     "c": "pfl"
    }
   ],
-  "checked": "2026-12-12T21:30:46.476718+00:00"
+  "checked": "2026-12-13T00:28:07.683277+00:00"
  },
  "one": {
   "fp": "ace1b353ba51a965",
@@ -379,7 +368,7 @@
   "checked": "2026-12-12T02:06:59.561773+00:00"
  },
  "bkfc": {
-  "fp": "69313ddebd0862af",
+  "fp": "ef6b4b589c7bec0e",
   "events": [
    {
     "name": "BKFSEA BRUISE CRUISE STEWART vs DURAN",
@@ -389,56 +378,7 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Kai Stewart",
-      "b": "Bryan Duran",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "George Thorpe",
-      "b": "Josh Kuhne",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Nathan Rivera",
-      "b": "Brandon Meneses",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Julio Perez Rodriguez",
-      "b": "Gabriel Mota",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Ramiro Figueroa",
-      "b": "Mick Whitehead",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Alvarez Famez",
-      "b": "Josh Marer",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Joey Gambino",
-      "b": "Matt Denning",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Cole Ferrell",
-      "b": "Robert Armas",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "bkfc"
    },
    {
@@ -449,62 +389,7 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Evgenii Kurdanov",
-      "b": "Robbie Peralta",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Ryan Petersen",
-      "b": "Josenaldo Silva",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Anthony Gonzalez",
-      "b": "Zach Russ",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Iman Williams",
-      "b": "Sean Schultz",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Eric Soto",
-      "b": "Juan Figuerva",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Mike Hansen",
-      "b": "Jared Lennon",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Daniel Bradley",
-      "b": "Rodney Thomas",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Chase Gormley",
-      "b": "Lewis Rumsey",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Caleb Joseph Avila",
-      "b": "James Delsid",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "bkfc"
    },
    {
@@ -515,44 +400,7 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Ben Bonner",
-      "b": "Rico Franco",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Jimmy Sweeney",
-      "b": "James Lilley",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Matty Hodgson",
-      "b": "Leigh Cohoon",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Tommy Hawthorn",
-      "b": "Dan Morel",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Stew Martin",
-      "b": "Craig Kennerdale",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Benjamin Lowe",
-      "b": "Harry Bray",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "bkfc"
    },
    {
@@ -563,14 +411,7 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Leonardo Perdomo",
-      "b": "Ben Rothwell",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "bkfc"
    },
    {
@@ -585,10 +426,10 @@
     "c": "bkfc"
    }
   ],
-  "checked": "2026-12-12T19:40:06.834603+00:00"
+  "checked": "2026-12-13T00:28:07.683277+00:00"
  },
  "matchroom": {
-  "fp": "aa04537acbfb9828",
+  "fp": "585fdcb7906e1468",
   "events": [
    {
     "name": "Miller VS Yoka",
@@ -627,7 +468,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-12T23:21:44.270267+00:00"
+  "checked": "2026-12-13T00:28:07.683277+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
