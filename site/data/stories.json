@@ -1,5 +1,399 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Hearn Rips Dana White For Leaving Joshua-Fury Early",
+  "sum": "Hearn says White and Nick Khan left the Joshua-Fury fight early and calls it disrespectful to the fighters, Netflix and Turki Alalshikh.",
+  "tags": [
+   "Eddie Hearn",
+   "Dana White",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "Do you honestly think that the promoter of the fight would leave in the eighth round?",
+  "who": "Eddie Hearn",
+  "ctx": "Post-fight interview with iFL TV",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Asked about reports that Dana White left after eight rounds, Hearn said that is what he was told. He added that White and Nick Khan both left the fight.",
+   "Hearn called the move “Just weird.” He said it was disrespectful to the fighters, to Netflix and to Turki Alalshikh, and that he just doesn't get it.",
+   "He contrasted it with his own conduct, saying he was running late for a flight to see Katie Taylor during the Andy Ruiz fight. People told him to leave, but he said “I'm not leaving my seat until the final bell goes.” Hearn said he stayed even though his side had clearly lost.",
+   "Why it matters: The Hearn-White feud didn't end with the final bell. Hearn is now questioning White's conduct on fight night, not just his role in the promotion."
+  ],
+  "id": "hearn-rips-dana-white-for-leaving-joshua-fury-early-w7n1om",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=W7N1omd_adM&t=439s",
+  "clip": "https://www.youtube.com/watch?v=W7N1omd_adM",
+  "vid": "W7N1omd_adM",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Chisora Tells Fury To Dump Sugar Hill After Joshua Loss",
+  "sum": "Derek Chisora says Fury was poor against Joshua, should change trainers, and that fans don't want a rematch after a fight he found boring.",
+  "tags": [
+   "Derek Chisora",
+   "Tyson Fury",
+   "Anthony Joshua",
+   "Sugar Hill"
+  ],
+  "q": "One fighter wanted to fight and one fighter wanted to hold. So, no.",
+  "who": "Derek Chisora",
+  "ctx": "Post-fight interview with iFL TV",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Derek Chisora had no kind words for Tyson Fury after Anthony Joshua beat him. He said Fury boxed badly, called the night a shambles and said he only landed about four great shots. He said the crowd was booing, and he described the fight as boring.",
+   "Chisora was clear about Fury's corner. He named Sugar Hill as the trainer he believes Fury has to move on from, saying “He needs to get rid of Sugar Hill.” He also said Fury has become a Netflix superstar who now does everything for the cameras and has lost sight of who he is.",
+   "He praised Joshua's performance but said there was far too much holding. He joked, “I thought I was in ballet dancing.” Chisora said he doesn't want to see a rematch, and that Joshua will fight again. Asked about his own next move, he said there's no money in fighting the other man mentioned, and named Miller as maybe the money fight.",
+   "Why it matters: Fury has now lost and faces open criticism of his camp from a fellow heavyweight. Chisora's rejection of a rematch adds to the debate over what comes next for both men."
+  ],
+  "id": "chisora-tells-fury-to-dump-sugar-hill-after-joshua-loss-zitpvn",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=zitpvnvjNDI&t=99s",
+  "clip": "https://www.youtube.com/watch?v=zitpvnvjNDI",
+  "vid": "zitpvnvjNDI",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "2026-11-28-agit-kabayel-nelson-hysa",
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Hrgovic Calls Kabayel-Hysa A Disgrace For Boxing",
+  "sum": "Hrgovic says the Kabayel vs Hysa heavyweight title fight was among the worst ever and hopes boxing sees no more like it. He also wants a unification fight.",
+  "tags": [
+   "Hrgovic",
+   "Kabayel",
+   "Hysa",
+   "Joshua"
+  ],
+  "q": "I mean, it was one of the worst fights, championship fights in heavyweight history.",
+  "who": "Filip Hrgovic",
+  "ctx": "Interview with iFL TV",
+  "ev": "KABAYEL VS HYSA",
+  "body": [
+   "Asked what he made of Kabayel vs Hysa, Hrgovic didn't hold back. He called it a disgrace for boxing and described a very weak opponent and a very weak performance.",
+   "He said he hopes fans won't see many more nights like it: “I hope so we're not going to see many more fights like that.”",
+   "Hrgovic also weighed in on Joshua's win over Fury. He said Joshua won at least 10 rounds, controlled the fight and used a great jab. On his own future, he said he expects to fight his mandatory next, though he wasn't sure of the details. Given the choice, he said, “I would like to unify immediately” against Joshua or anyone else.",
+   "Why it matters: Hrgovic is publicly trashing a heavyweight title fight while pushing for a unification bout. That signals he wants the big names, not just his mandatory."
+  ],
+  "id": "hrgovic-calls-kabayel-hysa-a-disgrace-for-boxing-s4pfak",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=S4pfAKW59s0&t=166s",
+  "clip": "https://www.youtube.com/watch?v=S4pfAKW59s0",
+  "vid": "S4pfAKW59s0",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Bellew Says Fury Will Box Again, Admits Dozing Off In Fight",
+  "sum": "Tony Bellew praises Joshua's upset win, insists Fury isn't done, and admits the fight put him to sleep in the later rounds.",
+  "tags": [
+   "Tony Bellew",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "Tyson Fury will be back in a boxing ring.",
+  "who": "Tony Bellew",
+  "ctx": "Post-fight interview with iFL TV",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Tony Bellew says he is over the moon for Anthony Joshua after the points win over Tyson Fury. He says Joshua outworked Fury and bullied him on the inside, and he is glad to see Joshua heavyweight champion once more.",
+   "Bellew admits he didn't see it coming. He says he “never thought Joshua could outpoint Tyson Fury.” He calls it the one outcome he didn't think was possible.",
+   "Asked what is next for Fury, Bellew doesn't expect a retirement. He says without a shadow of a doubt that Fury will fight again. He also admits the fight didn't hold his attention: “I fell asleep at one point.” He says it became repetition, but all that matters to him is that Joshua won.",
+   "Why it matters: Bellew's view runs against the talk that Fury may be finished. It also adds a blunt verdict on how the fight looked to people watching."
+  ],
+  "id": "bellew-says-fury-will-box-again-admits-dozing-off-in-fight-gj2fe2",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=gj2fE2xGlfI&t=110s",
+  "clip": "https://www.youtube.com/watch?v=gj2fE2xGlfI",
+  "vid": "gj2fE2xGlfI",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Respect",
+  "h": "Davison Says Fury Was Half Consoling Him In The Ring",
+  "sum": "Joshua's trainer reveals what Tyson Fury said to him in the ring after the fight, and why he thinks the public underestimated Joshua.",
+  "tags": [
+   "Ben Davison",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "I'm talking about the general public. I think they all massively underestimated him.",
+  "who": "Ben Davison, trainer of Anthony Joshua",
+  "ctx": "Post-fight interview with iFL TV",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Ben Davison says he spoke to Tyson Fury in the ring after Joshua's win, and that Fury was kind to him. He called the result “bitter sweet one for me” and said Fury is a good guy whatever persona people think they know. By his account, Fury was “half consoling me” in the ring.",
+   "Davison said the plan was for Joshua to bank rounds. He called Fury a phenomenal fighter who is hard to land clean on, so he said you can't rely on landing one shot. He said Joshua carried out what the team worked on.",
+   "He admitted the fight got messy with the clinching, said both fighters were responsible, and said the referee could have broken them up earlier at times. Asked what comes next for Joshua, he wouldn't say and said that is one for Joshua himself. He added that they have a great relationship and he expects to keep working with him.",
+   "Why it matters: Davison says Fury took the loss with respect, which cuts against the bad blood of fight week. His claim that the public underestimated Joshua also shows how the winning corner saw the result."
+  ],
+  "id": "davison-says-fury-was-half-consoling-him-in-the-ring-oayvbf",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=oAYvbFdzN70&t=198s",
+  "clip": "https://www.youtube.com/watch?v=oAYvbFdzN70",
+  "vid": "oAYvbFdzN70",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Joshua Says Yes To Dubois And Points Fury Toward Him",
+  "sum": "Fresh off beating Fury, Joshua says Fury should fight Dubois next, and says he'd like to fight Dubois himself.",
+  "tags": [
+   "Anthony Joshua",
+   "Tyson Fury",
+   "Daniel Dubois"
+  ],
+  "q": "whoever that's with, I think he should fight like Dubois.",
+  "who": "Anthony Joshua",
+  "ctx": "Post-fight interview with iFL TV",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Joshua was asked what Tyson Fury should do next. He said Fury has one more fight left on his contract and he expects Fury to honor it, so he doesn't see retirement coming.",
+   "As for the opponent, Joshua pointed to Dubois. He said Fury should take that fight whoever it ends up being with.",
+   "The interviewer then asked whether Joshua would fight Dubois himself. His answer was a flat “Yeah, I do.” He added that, from a competitive point of view, it's a good fight for him.",
+   "Why it matters: Joshua has put Dubois on the table for both himself and Fury, which gives the heavyweight picture a possible next step after Cardiff."
+  ],
+  "id": "joshua-says-yes-to-dubois-and-points-fury-toward-him-_xj2er",
+  "src": "iFL TV",
+  "url": "https://www.youtube.com/watch?v=_xJ2ERpvwLg&t=233s",
+  "clip": "https://www.youtube.com/watch?v=_xJ2ERpvwLg",
+  "vid": "_xJ2ERpvwLg",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Price Says Fury Looked Uncertain And Fearful Against Joshua",
+  "sum": "David Price says Fury wasn't himself in the loss to Joshua, showing doubt even walking to the ring. He isn't keen on a rematch.",
+  "tags": [
+   "David Price",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "Even walking to the ring, I feel like he had looked like he had a little bit of uncertainty in his eyes, maybe even a bit of fear.",
+  "who": "David Price",
+  "ctx": "Interview with Seconds Out the day after the fight",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "David Price says he leaned towards Joshua winning, and that plenty of people, himself included, thought Joshua could stop Fury. He didn't expect it to go the way it did, with Joshua outfoxing Fury in the clinches and with his game plan.",
+   "Price felt Fury “didn't look his usual self”. He thinks Fury was reacting a lot to Joshua's threats and feints, and wonders whether Fury has always had something about Joshua. He also suggests Fury may have been behind late on and didn't go for broke because of the threat Joshua carried.",
+   "Asked about a rematch, Price said probably not, because he expects the same type of fight. He sees Daniel Dubois as the obvious next opponent for Joshua. He also owned up to his own misread: “I thought he was shot after the last fight”, before saying Joshua looked fresh this time.",
+   "Why it matters: Price fought Fury himself and now says the champion looked beaten before the first punch landed. That feeds the debate over whether Fury runs it back or Joshua moves on to Dubois."
+  ],
+  "id": "price-says-fury-looked-uncertain-and-fearful-against-joshua-vlczms",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=vlCzMSR5NdY&t=86s",
+  "clip": "https://www.youtube.com/watch?v=vlCzMSR5NdY",
+  "vid": "vlCzMSR5NdY",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "John Fury Blames Holding But Says Joshua Won Fair",
+  "sum": "John Fury says Joshua was allowed to hold his way out of trouble and never faced a point deduction, but insists there are no excuses.",
+  "tags": [
+   "John Fury",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "It was just a lot of persistent holding every time Tyson got him in trouble, he was allowed to hold his way out of it.",
+  "who": "John Fury",
+  "ctx": "Post-fight interview after Fury vs Joshua",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Asked what Tyson Fury could have done more of, John Fury pointed to the holding. He said that whenever Tyson hurt Joshua, Joshua was able to clinch his way out of danger.",
+   "He also said he didn't think a point deduction was ever a real threat. The video description frames this as a complaint that the referee never took a point from Joshua.",
+   "John Fury was careful not to make it an excuse. He said “we're not making any excuses” and called the team warriors. He also said “AJ won fair and square” and wished Joshua luck.",
+   "Why it matters: The Fury camp is questioning how the clinching was policed while accepting the result. That keeps the argument over the officiating alive without a formal protest."
+  ],
+  "id": "john-fury-blames-holding-but-says-joshua-won-fair-mppapc",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=mppAPc5tWic&t=12s",
+  "clip": "https://www.youtube.com/watch?v=mppAPc5tWic",
+  "vid": "mppAPc5tWic",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Joshua Dedicates Win To Baby Girl, Credits Her Mother's Advice",
+  "sum": "Joshua says the baby's mother told him to stay focused instead of being somewhere else, and he dedicates his victory to his baby girl.",
+  "tags": [
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "with her support and letting me continue to focus, I was able to get the victory tonight.",
+  "who": "Anthony Joshua",
+  "ctx": "Post-fight interview",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Anthony Joshua opened by dedicating his win to his baby girl. He closed by saying it again.",
+   "He said he was getting advice from people who care about him, including the baby's mother. The message was that he didn't need to be somewhere else right now and that they were fully behind him on this journey.",
+   "Joshua said the decision to stay away wasn't only his. He said the problem wasn't cost or distance. The advice was to “stay locked in” because he had a big night ahead.",
+   "Why it matters: it shows the support behind Joshua's focus going into the biggest night of his year, and he gives it direct credit for the win."
+  ],
+  "id": "joshua-dedicates-win-to-baby-girl-credits-her-mother-s-advic-_nj9lv",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=_nJ9Lv0vX48&t=45s",
+  "clip": "https://www.youtube.com/watch?v=_nJ9Lv0vX48",
+  "vid": "_nJ9Lv0vX48",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Davison Says Joshua Stuck To The Plan And Racked Up Rounds",
+  "sum": "Ben Davison says Joshua committed to the camp plan, starting fast and banking rounds instead of hunting a knockout. It was the most convinced he'd been in a fighter.",
+  "tags": [
+   "Ben Davison",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "the most convinced I had been that he was going to go out there and commit to exactly what he'd worked on",
+  "who": "Ben Davison",
+  "ctx": "Post-fight press conference",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Ben Davison said a fast start was the key to Joshua's win, and it was something the team kept going over in camp. He said he told people before the fight that he was more convinced than ever that Joshua would carry out the plan.",
+   "Davison said there were many moments in camp when Joshua looked him in the eye and said he knew what he needed to do. He contrasted that with earlier camps, where he felt there were times Joshua was a little aware of other things or focused on something else.",
+   "He said Joshua “boxed out of his skin” and called it probably the peak moment of his career. He also said that while plenty of people thought Joshua had to knock his opponent out, he and Lee Wylie told Joshua in camp that if he fought this way, “he will rack rounds up as well at the same time.”",
+   "Why it matters: Davison's account backs up the idea that Joshua won by following a plan built on discipline, not by chasing a stoppage. It also credits the camp's preparation for the win."
+  ],
+  "id": "davison-says-joshua-stuck-to-the-plan-and-racked-up-rounds-icyrcu",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=icyrcUD-r5I&t=284s",
+  "clip": "https://www.youtube.com/watch?v=icyrcUD-r5I",
+  "vid": "icyrcUD-r5I",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Hearn Won't Rush Joshua's Next Fight, Points To Mandatories",
+  "sum": "Hearn says Joshua's next move could wait until January or February, with mandatories in the mix. He also wants a judge who scored the fight a draw looked at.",
+  "tags": [
+   "Eddie Hearn",
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "q": "if we fight again, it's got to be something that appeals to him.",
+  "who": "Eddie Hearn",
+  "ctx": "Post-fight interview after Joshua vs Fury",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Asked what he wants for Joshua next, Hearn said he doesn't know yet. He said Joshua wants to carry on, and that it may be something they look at in January or February.",
+   "Hearn pointed out that Joshua is world heavyweight champion, which brings obligations. “we got mandatories and all sorts,” he said, adding that the team has to take its time and think it through.",
+   "He also had a pointed word on the scoring. Hearn said Michael Alexander needs to be looked at, and asked “how can you score that fight a draw?”",
+   "Why it matters: Joshua's next opponent is far from settled. Mandatory obligations could shape it, and Hearn says any fight has to appeal to his man."
+  ],
+  "id": "hearn-won-t-rush-joshua-s-next-fight-points-to-mandatories-tqslmm",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=TqSlMmOZZJI&t=110s",
+  "clip": "https://www.youtube.com/watch?v=TqSlMmOZZJI",
+  "vid": "TqSlMmOZZJI",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Joshua Borrowed From Mike Tyson's Book To Beat Fury",
+  "sum": "Joshua says he studied Mike Tyson in camp and defends the clinching that drew boos, saying he had no way around it.",
+  "tags": [
+   "Anthony Joshua",
+   "Tyson Fury",
+   "Mike Tyson"
+  ],
+  "q": "I took a lot of inspiration from Mike Tyson in that one.",
+  "who": "Anthony Joshua",
+  "ctx": "Post-fight press conference",
+  "ev": "JOSHUA VS FURY",
+  "body": [
+   "Joshua said he took a page from a throwback fighter's book for the Fury fight and chose Mike Tyson. He watched Mike during camp. He pointed to the type of fighter Fury is, rangy, slipping and countering, as part of the reason.",
+   "He also addressed the booing during the fight and thanked the crowd for its patience. Joshua called the clinching a “catch 22”. He said he had been watching Mike Tyson, and “if you actually watch Mike, he did clinch a lot.”",
+   "His answer was to stay in the clinch, let the referee break it, then fight on the outside and wrestle when tied up. He said that was the route to the win. If he could have done it without the clinching, he said, maybe he would have, but there was nothing he could do to change it.",
+   "Why it matters: Joshua is putting a name on the plan behind a fight many fans found scrappy, and he is answering the booing head on."
+  ],
+  "id": "joshua-borrowed-from-mike-tyson-s-book-to-beat-fury-hhkddz",
+  "src": "Seconds Out",
+  "url": "https://www.youtube.com/watch?v=hHkDdza6F8k&t=949s",
+  "clip": "https://www.youtube.com/watch?v=hHkDdza6F8k",
+  "vid": "hHkDdza6F8k",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Defiant",
+  "h": "Joshua Says He Doesn't Have To Fight Gassiev Next",
+  "sum": "Asked if the WBC situation means Murat Gassiev is next, Joshua said he doesn't feel he has to do anything and will talk it over with his team.",
+  "tags": [
+   "Anthony Joshua",
+   "Murat Gassiev",
+   "Tyson Fury"
+  ],
+  "q": "we'll sit down together and discuss, but I don't feel like I have to do anything.",
+  "who": "Anthony Joshua",
+  "ctx": "Post-fight interview session after beating Fury",
+  "ev": "FURY VS JOSHUA",
+  "body": [
+   "Straight after beating Tyson Fury, Joshua was asked about the WBC situation and whether he has to fight Murat Gassiev next. He didn't commit to anything.",
+   "Joshua said that, respectfully, he doesn't feel he has to do anything. He said he has a team around him and they will sit down and talk it through before deciding on his next move.",
+   "He kept the door open elsewhere. Later he said there are “a lot of um decisions to make leading into 2027,” including whether to fight again at all.",
+   "Why it matters: With a WBC mandatory in the conversation, Joshua is saying he'll choose his own path rather than be forced into a fight. Any next-fight announcement now depends on his team's talks."
+  ],
+  "id": "joshua-says-he-doesn-t-have-to-fight-gassiev-next-tkigr9",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=TKIgR9vzxb0&t=156s",
+  "clip": "https://www.youtube.com/watch?v=TKIgR9vzxb0",
+  "vid": "TKIgR9vzxb0",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Davison Says Referee Let Fury And Joshua Clinch Too Long",
+  "sum": "Davison says Fury felt Joshua's power, speed and feints, then found safety up close while the referee let the clinching run on.",
+  "tags": [
+   "Ben Davison",
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "I think the referee allowing them to be in the clinch for so long meant that there was so much time spent tied up in the clinches.",
+  "who": "Ben Davison",
+  "ctx": "Post-fight media questions after Joshua vs Fury in Cardiff",
+  "ev": "JOSHUA VS FURY",
+  "body": [
+   "Asked why there was so much holding, especially from Fury, Ben Davison gave a few reasons. He thinks Fury felt the weight of Joshua's shots, along with their variety and speed.",
+   "Davison also praised Joshua's feinting. He said “I thought AJ done a great job with his faints tonight as well”, which made it hard for Fury to anticipate what was coming, even though anticipation is one of Fury's strengths.",
+   "That left Fury feeling safer up close, Davison believes. He pointed at the referee for letting the pair stay tied up for so long, which meant a lot of the fight was spent in clinches.",
+   "Why it matters: The holding was one of the biggest talking points after the fight. Davison puts part of it on the referee as well as on Fury's reaction to Joshua's work."
+  ],
+  "id": "davison-says-referee-let-fury-and-joshua-clinch-too-long-qlrgew",
+  "src": "FightHype",
+  "url": "https://www.youtube.com/watch?v=QLrgEWLgIhI&t=158s",
+  "clip": "https://www.youtube.com/watch?v=QLrgEWLgIhI",
+  "vid": "QLrgEWLgIhI",
+  "published": "2026-12-13T06:24:25.773055Z"
+ },
+ {
   "fid": "2026-12-20-jarrell-miller-vs-tony-yoka",
   "c": "boxing",
   "mood": "Calm before the storm",
