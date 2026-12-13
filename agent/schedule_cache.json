@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-13T19:39:04.307876+00:00",
+ "_last_full_run": "2026-12-13T21:24:14.226520+00:00",
  "wiki-ufc": {
   "fp": "0fd2a786a2618f94",
   "events": [
@@ -411,40 +411,9 @@
   "checked": "2026-12-13T19:39:04.307876+00:00"
  },
  "pbc": {
-  "fp": "7a9ed6dfd0865ede",
-  "events": [
-   {
-    "name": "Fight Night",
-    "date": "2026-12-12",
-    "start_utc": "2026-12-13T02:00:00Z",
-    "venue": "Cbus Super Stadium, Gold Coast, Queensland, Australia",
-    "broadcaster": "DAZN",
-    "price": null,
-    "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Erislandy Lara",
-      "b": "Tim Tszyu",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Jermell Charlo",
-      "b": "Brock Jarvis",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Elnur Samedov",
-      "b": "Liam Wilson",
-      "weight": null,
-      "title": false
-     }
-    ],
-    "c": "boxing"
-   }
-  ],
-  "checked": "2026-12-07T19:51:50.444150+00:00"
+  "fp": "3ab146ae9c83ea38",
+  "events": [],
+  "checked": "2026-12-13T21:24:14.226520+00:00"
  },
  "goldenboy": {
   "fp": "d81bd3d977967175",
