@@ -1,7 +1,7 @@
 {
- "_last_full_run": "2026-12-13T16:27:41.065708+00:00",
+ "_last_full_run": "2026-12-13T18:17:20.970494+00:00",
  "wiki-ufc": {
-  "fp": "82834410431c86bd",
+  "fp": "0fd2a786a2618f94",
   "events": [
    {
     "name": "UFC Fight Night 302",
@@ -103,7 +103,7 @@
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-13T16:27:41.065708+00:00"
+  "checked": "2026-12-13T18:17:20.970494+00:00"
  },
  "wiki-bkfc-year": {
   "fp": "d4f1919d00ba4ea2",
@@ -308,31 +308,24 @@
   "checked": "2026-12-13T10:47:18.066165+00:00"
  },
  "bkfc": {
-  "fp": "69313ddebd0862af",
+  "fp": "ef6b4b589c7bec0e",
   "events": [
    {
     "name": "BKFSEA BRUISE CRUISE STEWART vs DURAN",
     "date": "2027-01-23",
     "start_utc": null,
-    "venue": "NORWEGIAN JEWEL - BAHAMAS",
+    "venue": "Norwegian Jewel - Bahamas",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Alvarez Famez",
-      "b": "Josh Marer",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "bkfc"
    },
    {
     "name": "BKFC FIGHT NIGHT PALM DESERT KURDANOV vs PERALTA",
     "date": "2027-02-05",
     "start_utc": null,
-    "venue": "ACRIURE ARENA - PALM DESERT, CA",
+    "venue": "Acriure Arena - Palm Desert, CA",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -343,7 +336,7 @@
     "name": "BKFC 99 SHEFFIELD BONNER vs FRANCO",
     "date": "2027-02-13",
     "start_utc": null,
-    "venue": "UTILITA ARENA - SHEFFIELD, UK",
+    "venue": "Utilita Arena - Sheffield, UK",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -354,7 +347,7 @@
     "name": "BKFC KNUCKLEMANIA VII",
     "date": "2027-02-27",
     "start_utc": null,
-    "venue": "KASEYA CENTER - MIAMI, FL",
+    "venue": "Kaseya Center - Miami, FL",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -365,7 +358,7 @@
     "name": "BKFC 100",
     "date": "2027-03-20",
     "start_utc": null,
-    "venue": "XFINITY MOBILE ARENA - PHILLY, PA",
+    "venue": "Xfinity Mobile Arena - Philly, PA",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -373,10 +366,10 @@
     "c": "bkfc"
    }
   ],
-  "checked": "2026-12-13T10:47:18.066165+00:00"
+  "checked": "2026-12-13T18:17:20.970494+00:00"
  },
  "matchroom": {
-  "fp": "494f8cc0bd51d75c",
+  "fp": "db4f827f3bbe0132",
   "events": [
    {
     "name": "Miller VS Yoka",
@@ -415,7 +408,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-13T16:27:41.065708+00:00"
+  "checked": "2026-12-13T18:17:20.970494+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
@@ -581,9 +574,9 @@
   "checked": "2026-12-12T23:21:44.270267+00:00"
  },
  "card:Tim Tszyu vs. Erislandy Lara": {
-  "fp": "56811df425aa2f4b",
+  "fp": "8ab1e04d0537c38b",
   "bouts": [],
-  "checked": "2026-12-13T16:27:41.065708+00:00"
+  "checked": "2026-12-13T18:17:20.970494+00:00"
  },
  "card:Chase DeMoor": {
   "fp": "d3129f1300e730b1",
