@@ -2294,6 +2294,31 @@
   ]
  },
  {
+  "id": "2027-02-20-strickland-imavov",
+  "c": "ufc",
+  "d": "2027-02-20",
+  "day": "Sat",
+  "f": "UFC 337: Strickland vs. Imavov 2",
+  "t": "",
+  "v": "Kia Center, Orlando, Florida, U.S.",
+  "w": "TBA",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "Strickland",
+      "",
+      "Imavov",
+      "",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "2027-02-27-ennis-kelly",
   "c": "boxing",
   "d": "2027-02-27",
