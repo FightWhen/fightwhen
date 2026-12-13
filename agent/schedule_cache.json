@@ -1,10 +1,10 @@
 {
- "_last_full_run": "2026-12-13T14:38:55.960466+00:00",
+ "_last_full_run": "2026-12-13T16:27:41.065708+00:00",
  "wiki-ufc": {
-  "fp": "800809f2a9da309c",
+  "fp": "82834410431c86bd",
   "events": [
    {
-    "name": "UFC Fight Night",
+    "name": "UFC Fight Night 302",
     "date": "2027-03-27",
     "start_utc": null,
     "venue": "IG Arena, Nagoya, Japan",
@@ -37,7 +37,7 @@
     "c": "ufc"
    },
    {
-    "name": "UFC 337",
+    "name": "UFC 337: Strickland vs. Imavov 2",
     "date": "2027-02-20",
     "start_utc": null,
     "venue": "Kia Center, Orlando, Florida, U.S.",
@@ -103,7 +103,7 @@
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-13T14:38:55.960466+00:00"
+  "checked": "2026-12-13T16:27:41.065708+00:00"
  },
  "wiki-bkfc-year": {
   "fp": "d4f1919d00ba4ea2",
@@ -376,13 +376,13 @@
   "checked": "2026-12-13T10:47:18.066165+00:00"
  },
  "matchroom": {
-  "fp": "72c483de86036651",
+  "fp": "494f8cc0bd51d75c",
   "events": [
    {
     "name": "Miller VS Yoka",
     "date": "2026-12-20",
     "start_utc": null,
-    "venue": "StateHouse Forecourt (Opposite Conference Centre), Accra, Ghana",
+    "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -415,7 +415,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-13T14:38:55.960466+00:00"
+  "checked": "2026-12-13T16:27:41.065708+00:00"
  },
  "pbc": {
   "fp": "7a9ed6dfd0865ede",
@@ -581,9 +581,9 @@
   "checked": "2026-12-12T23:21:44.270267+00:00"
  },
  "card:Tim Tszyu vs. Erislandy Lara": {
-  "fp": "04da5642fde0e281",
+  "fp": "56811df425aa2f4b",
   "bouts": [],
-  "checked": "2026-12-01T16:24:56.728461+00:00"
+  "checked": "2026-12-13T16:27:41.065708+00:00"
  },
  "card:Chase DeMoor": {
   "fp": "d3129f1300e730b1",
