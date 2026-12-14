@@ -131,6 +131,47 @@ def search_official(query, official, a, b, start):
     return best_video(videos, a, b, start)
 
 
+from zoneinfo import ZoneInfo
+CHICAGO = ZoneInfo("America/Chicago")
+SPORT_OF = {"UFC": "ufc", "PFL MMA": "pfl", "BKFC Bare Knuckle Fighting Championship": "bkfc", "ONE Championship": "one",
+            "RIZIN FIGHTING FEDERATION": "rizin", "Misfits Boxing": "misfits"}
+SKIP = re.compile(r"(#shorts?\b|\bfree fight\b|\bclassic\b|\bthrowback\b|\bon this day\b|\bbest of\b|\btop \d+\b|"
+                  r"\bcompilation\b|\bevery (knockout|ko)\b|\byears? ago\b|\bretro\b|\bvault\b|\bfull event\b)", re.I)
+FILLER = re.compile(r"\b(full card|fight|highlights?|recap|full|stoppage|knock ?out|ko|tko|official|hd|4k|"
+                    r"main event|co-main|undercard|prelims?|round \d+|\d{1,2}(st|nd|rd|th)? round|best moments|"
+                    r"january|february|march|april|may|june|july|august|september|october|november|december|\d{4}|\d{1,2})\b", re.I)
+
+
+def clean_name(text):
+    text = re.sub(r"[!?|•#\[\]()\"“”]+", " ", text)
+    text = FILLER.sub(" ", text)
+    text = re.sub(r"^\s*(ufc|pfl|bkfc|one championship|one|rizin|dazn|pbc)\b\W*", " ", text, flags=re.I)
+    words = [w for w in text.replace(",", " ").split() if re.search(r"[A-Za-zÀ-ž]", w)][-3:]
+    name = " ".join(words).strip(" .-:")
+    return name.title() if name.isupper() else name
+
+
+def fight_in_title(title):
+    """'Fighter A vs Fighter B' from an official highlight title, or None if it isn't one."""
+    if SKIP.search(title) or NOT_IT.search(title) or not WORDS.search(title):
+        return None
+    part = next((p for p in re.split(r"\s[|•:–—-]\s|\s\|\s?|\|", title) if re.search(r"\bvs?\.?\s", p, re.I)), None)
+    if not part:
+        return None
+    if re.search(r"\band\b.*\bvs\b", part, re.I) and part.lower().count(" vs") > 1:
+        part = re.split(r"\band\b", part, flags=re.I)[0]
+    sides = re.split(r"\s+vs?\.?\s+", part, maxsplit=1, flags=re.I)
+    if len(sides) != 2:
+        return None
+    a = clean_name(sides[0])
+    b = clean_name(sides[1].split(" at ")[0])
+    a = " ".join(a.split()[-3:])
+    b = " ".join(b.split()[:3])
+    if not (2 <= len(a) <= 40 and 2 <= len(b) <= 40) or surname(a) == surname(b):
+        return None
+    return a, b
+
+
 def main():
     if not KEY:
         sys.exit("Set YOUTUBE_API_KEY.")
@@ -155,8 +196,8 @@ def main():
     story_wait = [s for s in stories if s.get("kind") == "result" and not s.get("clip") and s.get("fid")]
 
     added = 0
-    if wanted:
-        videos = []
+    videos = []
+    if True:
         for name, cid in channel_ids():
             try:
                 for it in uploads(cid, pages=4 if full else 1):
@@ -167,6 +208,7 @@ def main():
                 print(f"- {name}: {e.__class__.__name__}")
         official = {cid: name for name, cid in channel_ids()}
         tried = set(out.get("searched", []))
+        wanted = wanted or []
         for f, start, a, b, res in wanted:
             v = best_video(videos, surname(a), surname(b), start)
             if not v and f["id"] not in tried and len(tried) < 400:
@@ -180,8 +222,30 @@ def main():
                               "posted": v["published"].isoformat().replace("+00:00", "Z")}
             added += 1
             print(f"HIGHLIGHTS: {a} vs {b} <- {v['channel']}: {v['title']}")
-    else:
-        print("No fights waiting for highlights.")
+
+    # Every other official fight video from the last 30 days, scheduled by us or not (undercards, prelims, other shows).
+    used = {x["vid"] for x in found.values()}
+    more = 0
+    for v in videos:
+        if v["id"] in used or not v["published"] or NOW - v["published"] > dt.timedelta(days=KEEP_DAYS):
+            continue
+        pair = fight_in_title(v["title"])
+        if not pair:
+            continue
+        a, b = pair
+        key = "v:" + v["id"]
+        same = next((k for k, x in found.items() if {surname(x["a"]), surname(x["b"])} == {surname(a), surname(b)}
+                     and abs((when(x["posted"]) or NOW) - v["published"]) < dt.timedelta(days=3)), None)
+        if same:
+            continue
+        found[key] = {"fid": "", "a": a, "b": b, "c": SPORT_OF.get(v["channel"], "boxing"),
+                      "d": v["published"].astimezone(CHICAGO).date().isoformat(), "res": None, "vid": v["id"],
+                      "title": v["title"], "channel": v["channel"],
+                      "posted": v["published"].isoformat().replace("+00:00", "Z")}
+        used.add(v["id"])
+        more += 1
+    added += more
+    print(f"Other official fight videos added: {more}")
 
     # Result stories get the video too.
     tagged = 0
