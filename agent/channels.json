@@ -1,177 +1,181 @@
 {
- "normal_hours_between_runs": 1,
- "max_video_age_days": 2,
- "draft_expiry_hours": 48,
- "max_transcripts_per_run": 40,
- "screen_model": "claude-haiku-5-5",
- "write_model": "claude-sonnet-5-5",
- "search_fight_week": true,
- "search_every_hours": 4,
- "max_fighters_to_search": 6,
- "search_results_per_fighter": 8,
- "too_common_names": [
-  "smith",
-  "garcia",
-  "lopez",
-  "davis",
-  "jones",
-  "johnson",
-  "moreno",
-  "rodriguez",
-  "perry",
-  "taylor",
-  "price",
-  "miller",
-  "james",
-  "ramirez",
-  "cruz",
-  "martinez",
-  "gonzalez",
-  "haney"
- ],
- "channels": [
-  {
-   "name": "Fight Hub TV",
-   "handle": "@fighthub"
-  },
-  {
-   "name": "EsNews Boxing (Elie Seckbach)"
-  },
-  {
-   "name": "iFL TV"
-  },
-  {
-   "name": "Seconds Out"
-  },
-  {
-   "name": "Boxing Social"
-  },
-  {
-   "name": "FightHype"
-  },
-  {
-   "name": "Little Giant Boxing"
-  },
-  {
-   "name": "Boxing King Media"
-  },
-  {
-   "name": "The Ring Magazine"
-  },
-  {
-   "name": "Pro Box TV"
-  },
-  {
-   "name": "THE FIGHT with Teddy Atlas"
-  },
-  {
-   "name": "DAZN Boxing",
-   "handle": "@DAZNBoxing"
-  },
-  {
-   "name": "Matchroom Boxing",
-   "handle": "@MatchroomBoxing"
-  },
-  {
-   "name": "Top Rank Boxing"
-  },
-  {
-   "name": "Queensberry Promotions"
-  },
-  {
-   "name": "Golden Boy Boxing"
-  },
-  {
-   "name": "Premier Boxing Champions"
-  },
-  {
-   "name": "Misfits Boxing"
-  },
-  {
-   "name": "UFC",
-   "handle": "@ufc"
-  },
-  {
-   "name": "MMA Junkie"
-  },
-  {
-   "name": "MMA Fighting"
-  },
-  {
-   "name": "The MMA Hour"
-  },
-  {
-   "name": "BKFC Bare Knuckle Fighting Championship"
-  },
-  {
-   "name": "ONE Championship"
-  },
-  {
-   "name": "PFL MMA"
-  },
-  {
-   "name": "RIZIN FIGHTING FEDERATION"
-  },
-  {
-   "name": "Radio Rahim",
-   "handle": "@RadioRahimHere"
-  },
-  {
-   "name": "Sean Zittel",
-   "handle": "@SeanZittel"
-  },
-  {
-   "name": "Built Different",
-   "handle": "@Builtdifferentboxing"
-  },
-  {
-   "name": "First Round TV",
-   "handle": "@FirstRoundTV"
-  },
-  {
-   "name": "Weighing In with Travis Hartman",
-   "handle": "@WeighingInWithTravisHartman"
-  },
-  {
-   "name": "One On One MMA",
-   "handle": "@oneononemma"
+  "normal_hours_between_runs": 1,
+  "max_video_age_days": 2,
+  "draft_expiry_hours": 48,
+  "max_transcripts_per_run": 40,
+  "screen_model": "claude-haiku-5-5",
+  "write_model": "claude-sonnet-5-5",
+  "search_fight_week": true,
+  "search_every_hours": 4,
+  "max_fighters_to_search": 6,
+  "search_results_per_fighter": 8,
+  "too_common_names": [
+    "smith",
+    "garcia",
+    "lopez",
+    "davis",
+    "jones",
+    "johnson",
+    "moreno",
+    "rodriguez",
+    "perry",
+    "taylor",
+    "price",
+    "miller",
+    "james",
+    "ramirez",
+    "cruz",
+    "martinez",
+    "gonzalez",
+    "haney"
+  ],
+  "channels": [
+    {
+      "name": "Fight Hub TV",
+      "handle": "@fighthub"
+    },
+    {
+      "name": "EsNews Boxing (Elie Seckbach)"
+    },
+    {
+      "name": "iFL TV"
+    },
+    {
+      "name": "Seconds Out"
+    },
+    {
+      "name": "Boxing Social"
+    },
+    {
+      "name": "FightHype"
+    },
+    {
+      "name": "Little Giant Boxing"
+    },
+    {
+      "name": "Boxing King Media"
+    },
+    {
+      "name": "The Ring Magazine"
+    },
+    {
+      "name": "Pro Box TV"
+    },
+    {
+      "name": "THE FIGHT with Teddy Atlas"
+    },
+    {
+      "name": "DAZN Boxing",
+      "handle": "@DAZNBoxing"
+    },
+    {
+      "name": "Matchroom Boxing",
+      "handle": "@MatchroomBoxing"
+    },
+    {
+      "name": "Top Rank Boxing"
+    },
+    {
+      "name": "Queensberry Promotions"
+    },
+    {
+      "name": "Golden Boy Boxing"
+    },
+    {
+      "name": "Premier Boxing Champions"
+    },
+    {
+      "name": "Misfits Boxing"
+    },
+    {
+      "name": "UFC",
+      "handle": "@ufc"
+    },
+    {
+      "name": "MMA Junkie"
+    },
+    {
+      "name": "MMA Fighting"
+    },
+    {
+      "name": "The MMA Hour"
+    },
+    {
+      "name": "BKFC Bare Knuckle Fighting Championship"
+    },
+    {
+      "name": "ONE Championship"
+    },
+    {
+      "name": "PFL MMA"
+    },
+    {
+      "name": "RIZIN FIGHTING FEDERATION"
+    },
+    {
+      "name": "Radio Rahim",
+      "handle": "@RadioRahimHere"
+    },
+    {
+      "name": "Sean Zittel",
+      "handle": "@SeanZittel"
+    },
+    {
+      "name": "Built Different",
+      "handle": "@Builtdifferentboxing"
+    },
+    {
+      "name": "First Round TV",
+      "handle": "@FirstRoundTV"
+    },
+    {
+      "name": "Weighing In with Travis Hartman",
+      "handle": "@WeighingInWithTravisHartman"
+    },
+    {
+      "name": "One On One MMA",
+      "handle": "@oneononemma"
+    }
+  ],
+  "extra_keywords": [
+    "press conference",
+    "weigh-in",
+    "face off",
+    "face-off",
+    "post fight",
+    "post-fight",
+    "replaces",
+    "injury",
+    "injured",
+    "withdraws",
+    "pulls out",
+    "callout",
+    "calls out",
+    "knockout",
+    "results",
+    "trainer",
+    "sparring"
+  ],
+  "news_per_day": 12,
+  "news_fight_window_days": 30,
+  "_news_focus": "News is limited to main stories: main-event fighters in the next 30 days, recent results, and the big names in fighters.json. news_per_day caps written stories per Chicago day; results, previews and roundups don't count.",
+  "highlight_channels": [
+    "DAZN Boxing",
+    "Matchroom Boxing",
+    "Top Rank Boxing",
+    "Queensberry Promotions",
+    "Golden Boy Boxing",
+    "Premier Boxing Champions",
+    "Misfits Boxing",
+    "UFC",
+    "UFC on Paramount+",
+    "BKFC Bare Knuckle Fighting Championship",
+    "ONE Championship",
+    "PFL MMA",
+    "RIZIN FIGHTING FEDERATION"
+  ],
+  "_highlight_channels": "Only these official promoter/broadcaster channels are used for fight highlights on result stories. Videos are linked, never copied.",
+  "highlight_channel_ids": {
+    "UFC on Paramount+": "UCS-uZIRjDlmyYHw2jUyCxzQ"
   }
- ],
- "extra_keywords": [
-  "press conference",
-  "weigh-in",
-  "face off",
-  "face-off",
-  "post fight",
-  "post-fight",
-  "replaces",
-  "injury",
-  "injured",
-  "withdraws",
-  "pulls out",
-  "callout",
-  "calls out",
-  "knockout",
-  "results",
-  "trainer",
-  "sparring"
- ],
- "news_per_day": 12,
- "news_fight_window_days": 30,
- "_news_focus": "News is limited to main stories: main-event fighters in the next 30 days, recent results, and the big names in fighters.json. news_per_day caps written stories per Chicago day; results, previews and roundups don't count.",
- "highlight_channels": [
-  "DAZN Boxing",
-  "Matchroom Boxing",
-  "Top Rank Boxing",
-  "Queensberry Promotions",
-  "Golden Boy Boxing",
-  "Premier Boxing Champions",
-  "Misfits Boxing",
-  "UFC",
-  "BKFC Bare Knuckle Fighting Championship",
-  "ONE Championship",
-  "PFL MMA",
-  "RIZIN FIGHTING FEDERATION"
- ],
- "_highlight_channels": "Only these official promoter/broadcaster channels are used for fight highlights on result stories. Videos are linked, never copied."
 }

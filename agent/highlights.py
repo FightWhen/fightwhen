@@ -69,13 +69,14 @@ def channel_ids():
     out = []
     for name in CONFIG.get("highlight_channels", []):
         ch = next((c for c in CONFIG["channels"] if c["name"] == name), {"name": name})
-        cid = known.get(ch.get("handle") or ch["name"])
+        cid = CONFIG.get("highlight_channel_ids", {}).get(name) or known.get(ch.get("handle") or ch["name"])
         if cid:
             out.append((name, cid))
     return out
 
 
-def uploads(cid, pages=1):
+def uploads(cid, pages=1, since=None):
+    """A channel's newest uploads, newest first; stops early once it reaches videos older than `since`."""
     items, token = [], None
     for _ in range(pages):
         params = {"part": "snippet,contentDetails", "playlistId": "UU" + cid[2:], "maxResults": 50, "key": KEY}
@@ -86,6 +87,9 @@ def uploads(cid, pages=1):
         data = r.json()
         items += data.get("items", [])
         token = data.get("nextPageToken")
+        last = data.get("items", [])[-1:] or [None]
+        if since and last[0] and (when(last[0]["contentDetails"].get("videoPublishedAt") or last[0]["snippet"]["publishedAt"]) or NOW) < since:
+            break
         if not token:
             break
     return items
@@ -133,7 +137,7 @@ def search_official(query, official, a, b, start):
 
 from zoneinfo import ZoneInfo
 CHICAGO = ZoneInfo("America/Chicago")
-SPORT_OF = {"UFC": "ufc", "PFL MMA": "pfl", "BKFC Bare Knuckle Fighting Championship": "bkfc", "ONE Championship": "one",
+SPORT_OF = {"UFC": "ufc", "UFC on Paramount+": "ufc", "PFL MMA": "pfl", "BKFC Bare Knuckle Fighting Championship": "bkfc", "ONE Championship": "one",
             "RIZIN FIGHTING FEDERATION": "rizin", "Misfits Boxing": "misfits"}
 SKIP = re.compile(r"(#shorts?\b|\bfree fight\b|\bclassic\b|\bthrowback\b|\bon this day\b|\bbest of\b|\btop \d+\b|"
                   r"\bcompilation\b|\bevery (knockout|ko)\b|\byears? ago\b|\bretro\b|\bvault\b|\bfull event\b)", re.I)
@@ -153,7 +157,7 @@ def clean_name(text):
 
 REPOST = re.compile(r"(\bfull fight\b|\breplay\b|\bmarathon\b|\bnever seen\b|\bcinematic\b|\bfull event\b|"
                     r"\brewind\b|\bremember\b|\blegendary\b)", re.I)
-NOT_NAME = re.compile(r"\b(the|and|of|from|like|with|king|queen|beast|champ|champion|legend|usa|japan|russia|australia|"
+NOT_NAME = re.compile(r"\b(the|and|of|from|like|with|beast|champ|champion|legend|usa|japan|russia|australia|"
                       r"brazil|mexico|england|china|team|world|vs)\b", re.I)
 EMOJI = "[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B50\u2B55]+"
 
@@ -207,7 +211,7 @@ def main():
     if True:
         for name, cid in channel_ids():
             try:
-                for it in uploads(cid, pages=4 if full else 1):
+                for it in uploads(cid, pages=12 if full else 1, since=NOW - dt.timedelta(days=KEEP_DAYS)):
                     published = when(it["contentDetails"].get("videoPublishedAt") or it["snippet"]["publishedAt"])
                     videos.append({"id": it["contentDetails"]["videoId"], "title": it["snippet"]["title"],
                                    "channel": name, "published": published})
