@@ -154,6 +154,39 @@ def card_html(f):
     return f'<section><h2>Full card</h2>{"".join(out)}{note}</section>'
 
 
+def highlight_for(f, a, b):
+    """The official highlight video for this fight (agent/highlights.py), if one was posted."""
+    try:
+        items = json.loads((SITE / "data" / "highlights.json").read_text()).get("items", [])
+    except Exception:
+        return None
+    last = lambda n: re.sub(r"\W", "", str(n or "").split()[-1].lower()) if n else ""
+    pair = {last(a), last(b)}
+    return next((h for h in items if h.get("fid") == f.get("id")), None) or \
+        next((h for h in items if {last(h.get("a")), last(h.get("b"))} == pair and abs(
+            (dt.date.fromisoformat(h["d"]) - dt.date.fromisoformat(f["d"])).days) <= 3), None)
+
+
+def result_box(f, b, res):
+    """After the fight: who won, how, and the official highlights, at the top of the page."""
+    if res.get("w") in ("a", "b"):
+        win, lose = (b[0], b[2]) if res["w"] == "a" else (b[2], b[0])
+        head = f"{win.split()[-1]} wins"
+        how = res.get("m") or "decision"
+        line = f"{win} beat {lose} by {how}" + (f" in round {res['r']}" if res.get("r") else "") + "."
+    else:
+        head = "Draw" if res.get("w") == "d" else "No contest"
+        line = f"{b[0]} vs {b[2]}: {head.lower()}."
+    when_txt = nice_date(f['d'])
+    h = highlight_for(f, b[0], b[2])
+    video = (f'<a class="rvid" href="https://www.youtube.com/watch?v={e(h["vid"])}" target="_blank" rel="noopener">'
+             f'<img src="https://i.ytimg.com/vi/{e(h["vid"])}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">'
+             f'<span>▶ Watch the official highlights · {e(h["channel"])}</span></a>') if h else ""
+    return (f'<section class="rbox"><p class="rlab">Result</p><p class="rwin">{e(head)}</p>'
+            f'<p class="rhow">{e(line)}</p><p class="muted">{e(when_txt)}</p>'
+            f'{video}</section>')
+
+
 def page(f, stories, bars, others, image=None):
     import cal
     name = short_name(f)
@@ -264,12 +297,12 @@ def page(f, stories, bars, others, image=None):
 <p class="kick">{e(sport)}{' · ' + e(f['t']) if f.get('t') else ''}</p>
 <h1>{e(h1)}</h1>
 <p class="dek">{e(answer)}.</p>
-<div class="ticket"><div class="in">{title_tag}{big_time}{cd}</div></div>
+{result_box(f, main_b, res) if result else f'<div class="ticket"><div class="in">{title_tag}{big_time}{cd}</div></div>'}
 {"" if result else cal.buttons(f)}
 <p class="where">{e(f.get('v') or 'Venue TBA')}</p>
 {sched_html}
-<section class="box" id="watch"><h2>Where to watch</h2>{watch_html(f)}
-{'<a class="btn" href="#bars">Watch it at a bar near you</a>' if bars_for(f, bars) else ''}</section>
+{"" if result else f"""<section class="box" id="watch"><h2>Where to watch</h2>{watch_html(f)}
+{'<a class="btn" href="#bars">Watch it at a bar near you</a>' if bars_for(f, bars) else ''}</section>"""}
 {card_html(f)}
 {bars_html(f, bars)}
 {news_html}
@@ -447,6 +480,13 @@ details[open] summary::after{content:"−"}
 details p{color:#C8BFAE;margin:8px 0 0}
 .sitenav{display:flex;flex-wrap:wrap;gap:6px 14px;margin:30px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:14px}.foot{margin:40px 0 30px;padding-top:16px;border-top:1px solid var(--line);font-size:13px}
 """
+CSS += (".rbox{background:var(--card,#1A1815);border:1px solid var(--line,#2A261D);border-left:6px solid var(--red,#E23B3B);border-radius:14px;padding:18px 20px;margin:18px 0}"
+        ".rlab{margin:0;font:700 12px 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--red,#E23B3B)}"
+        ".rwin{margin:6px 0 0;font:400 44px/1 Anton,Impact,sans-serif;text-transform:uppercase}"
+        ".rhow{margin:10px 0 4px;font-size:18px;font-weight:600}"
+        ".rvid{display:block;margin-top:14px;border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;border:1px solid var(--line,#2A261D)}"
+        ".rvid img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#121110}"
+        ".rvid span{display:block;padding:10px 12px;font-weight:600;color:var(--gold,#C9A24A)}")
 CSS += (".calbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}"
         ".cbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:8px;"
         "border:1px solid var(--gold);color:var(--ink);font-weight:600;font-size:14px;text-decoration:none}"
