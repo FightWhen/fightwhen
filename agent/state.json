@@ -1,12 +1,5 @@
 {
  "seen": [
-  "Tx40Cp3x1WE",
-  "lPHEs5aKTo4",
-  "KKvWFfWXq2M",
-  "ZCJ_PdDJwaQ",
-  "78qUcJavT7Y",
-  "Sqd52UkUg4c",
-  "fbQ7C2PMwko",
   "kKyqoY7oA7Y",
   "nDjf8zhHt-g",
   "aGJ4i__gJcY",
@@ -2999,7 +2992,14 @@
   "f6Aw8ZrVZBc",
   "wRh6nY8ug1A",
   "tjm4R6C7h34",
-  "wBpP1hKxClk"
+  "wBpP1hKxClk",
+  "6DFinmcBtnk",
+  "2jfWZBopDdQ",
+  "EdYCjYPAzGI",
+  "DgaxJGWSyBY",
+  "M5_ifsxv7CI",
+  "i3SWW3azBRU",
+  "owUhvFnfrd4"
  ],
  "pending": [],
  "channel_ids": {
@@ -3036,8 +3036,8 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-14T20:48:18.888926Z",
- "last_search": "2026-12-14T17:47:17.300753Z",
+ "last_full_run": "2026-12-14T21:55:13.578211Z",
+ "last_search": "2026-12-14T21:55:13.578211Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
   "adesanya-bets-experience-beats-magomedov-after-four-straight-i7gin6",
