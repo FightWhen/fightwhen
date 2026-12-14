@@ -710,9 +710,9 @@
     "b": [
      [
       "Dmitry Bivol",
-      "25-1",
+      "26-1",
       "Callum Smith",
-      "31-2",
+      "31-3",
       "Light heavyweight · WBA, IBF and WBO titles · 12 rounds",
       {
        "ca": "RUS",
@@ -730,6 +730,10 @@
          "78″",
          "Orthodox"
         ]
+       },
+       "res": {
+        "w": "a",
+        "m": "unanimous decision"
        }
       }
      ]
