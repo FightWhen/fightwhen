@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-14T08:58:26.056884+00:00",
+ "_last_full_run": "2026-12-14T11:20:22.982165+00:00",
  "wiki-ufc": {
   "fp": "29fbb64543127bc9",
   "events": [
@@ -388,13 +388,13 @@
   "checked": "2026-12-13T18:17:20.970494+00:00"
  },
  "matchroom": {
-  "fp": "494f8cc0bd51d75c",
+  "fp": "72c483de86036651",
   "events": [
    {
     "name": "Miller VS Yoka",
     "date": "2026-12-20",
     "start_utc": null,
-    "venue": "StateHouse Forecourt (Opposite Conference Centre), Accra, Ghana",
+    "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -427,7 +427,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-14T08:58:26.056884+00:00"
+  "checked": "2026-12-14T11:20:22.982165+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -459,7 +459,7 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "queensberry": {
-  "fp": "302aa2dc7414d486",
+  "fp": "297a91e085116f22",
   "events": [
    {
     "name": "New Year's Retribution",
@@ -473,28 +473,39 @@
      {
       "a": "Daniel Dubois",
       "b": "Joseph Parker",
-      "weight": null,
+      "weight": "heavyweight",
       "title": true
      }
     ],
     "c": "boxing"
    },
    {
-    "name": "Finally",
-    "date": "2026-12-11",
+    "name": "Itauma vs Makhmudov",
+    "date": "2027-01-30",
     "start_utc": null,
-    "venue": "Principality Stadium, Cardiff, UK",
+    "venue": "O2 Arena, London, UK",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
     "bouts": [
      {
-      "a": "Tyson Fury",
-      "b": "Anthony Joshua",
+      "a": "Moses Itauma",
+      "b": "Arslanbek Makhmudov",
       "weight": null,
       "title": false
      }
     ],
+    "c": "boxing"
+   },
+   {
+    "name": "Magnificent 7",
+    "date": "2027-02-06",
+    "start_utc": null,
+    "venue": "O2 Arena, London, UK",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
     "c": "boxing"
    },
    {
@@ -509,14 +520,14 @@
      {
       "a": "Anthony Cacace",
       "b": "Nick Ball",
-      "weight": "Super-Featherweight",
+      "weight": "super-featherweight",
       "title": true
      }
     ],
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-04T12:26:53.119725+00:00"
+  "checked": "2026-12-14T11:20:22.982165+00:00"
  },
  "card:Mike Richman": {
   "fp": "7c8c648861ea76c7",
