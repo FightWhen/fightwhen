@@ -234,6 +234,7 @@ def fighter_page(slug, apps, stories, now):
                 'This page updates as soon as one is confirmed by two sources.</p></section>')
         qa.append((f"When is {name}'s next fight?", f"{name} has no fight announced right now. FightWhen adds it as soon as it is confirmed."))
         lede = f"{name} has no fight announced right now. This page updates automatically when one is confirmed."
+    last_title = ""
     if past:
         lf, lb, lside = past[-1]
         lres = lb[5].get("res") if len(lb) > 5 and isinstance(lb[5], dict) else None
@@ -243,6 +244,7 @@ def fighter_page(slug, apps, stories, now):
             how = f"by {lres.get('m', 'decision')}" + (f" in round {lres['r']}" if lres.get("r") else "")
             last_txt = (f"{name} {'beat' if won else 'lost to'} {lopp} {how} on {P.nice_date(lf['d'])}.")
             qa.insert(0, (f"Did {name} win his last fight?", last_txt))
+            last_title = f"{'Beat' if won else 'Lost to'} {lopp.split()[-1]} {lf['d'][5:] and P.short_day(lf['d'])[4:]}"
             if not upcoming:
                 lede = f"{last_txt} {name} has no next fight announced yet."
     if rec:
@@ -282,7 +284,12 @@ def fighter_page(slug, apps, stories, now):
              + (f'<section><h2>Highlights</h2><ul class="hvl">{vids}</ul></section>' if vids else "")
              + (f'<section><h2>In the news</h2><ul class="news">{news}</ul></section>' if news else "")
              + faq_html(qa))
-    title = f"{name} Next Fight: Date, Time, Opponent & Record | FightWhen"
+    if upcoming:
+        title = f"{name} Next Fight: vs {opp}, {P.short_day(f['d'])} | FightWhen"
+    elif last_title:
+        title = f"{name} Next Fight: Not Announced Yet ({last_title}) | FightWhen"
+    else:
+        title = f"{name} Next Fight: Not Announced Yet{' · Record ' + rec if rec else ''} | FightWhen"
     desc = f"{lede} Record{' ' + rec if rec else ''}, age, height, reach and the latest news."[:300]
     return shell(title, desc, url, inner, (person, faq_ld(qa), bc_ld))
 
