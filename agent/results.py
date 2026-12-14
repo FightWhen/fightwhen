@@ -22,7 +22,7 @@ import sys
 
 import requests
 
-from common import (AGENT, FIGHTS_PATH, NOW, ask_json, domain, fetch_page, fight_start, in_source,
+from common import (AGENT, allowed, http, FIGHTS_PATH, NOW, ask_json, domain, fetch_page, fight_start, in_source,
                     load_json, main_event, norm, same_fighter, save_json, stamp, surname, wiki_clean,
                     wiki_search, wiki_wikitext)
 
@@ -31,12 +31,12 @@ CACHE_PATH = AGENT / "results_cache.json"
 REVIEW_PATH = AGENT / "results_review.json"
 REPORT_PATH = AGENT / "results_report.md"
 WINDOW_HOURS = 9
-SWEEP_DAYS = 4
+SWEEP_DAYS = 10
 FORCE = os.environ.get("FORCE_RUN", "").lower() == "true"
 TITLE = re.compile(r"title|\bWBA\b|\bWBC\b|\bIBF\b|\bWBO\b|belt|championship|unification|BMF", re.I)
 
 METHODS = {  # what the page may say -> (family, label shown on the site)
-    "ko": ("KO", "KO"), "tko": ("KO", "TKO"), "rtd": ("KO", "TKO (corner stoppage)"),
+    "ko": ("KO", "KO"), "ko/tko": ("KO", "KO/TKO"), "tko": ("KO", "TKO"), "rtd": ("KO", "TKO (corner stoppage)"),
     "ud": ("DEC", "unanimous decision"), "sd": ("DEC", "split decision"), "md": ("DEC", "majority decision"),
     "dec": ("DEC", "decision"), "sub": ("SUB", "submission"), "dq": ("DQ", "disqualification"),
     "draw": ("DRAW", "draw"), "nc": ("NC", "no contest"),
@@ -60,7 +60,7 @@ def needs_result(fight):
 def cards_to_check(fights, cache):
     live, sweep = [], []
     last_sweep = cache.get("_last_sweep")
-    do_sweep = FORCE or not last_sweep or (NOW - dt.datetime.fromisoformat(last_sweep)).total_seconds() > 20 * 3600
+    do_sweep = FORCE or not last_sweep or (NOW - dt.datetime.fromisoformat(last_sweep)).total_seconds() > 6 * 3600
     for f in fights:
         if not needs_result(f):
             continue
@@ -96,8 +96,95 @@ def wiki_pages(fight):
             continue
         if a and b and surname(a) in norm(text) and surname(b) in norm(text):
             i = norm(text).find(surname(a))
-            out.append(("en.wikipedia.org/wiki/" + t.replace(" ", "_"), text[max(0, i - 6000):i + 14000]))
+            out.append(("en.wikipedia.org/wiki/" + t.replace(" ", "_"), text[max(0, i - 6000):i + 40000]))
     return out[:2]
+
+
+MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september",
+          "october", "november", "december"]
+
+
+def event_urls(fight):
+    """The event's own results page, where the promotion has one per event (UFC does)."""
+    if fight["c"] != "ufc":
+        return []
+    m = re.search(r"\bUFC (\d{3})\b", fight.get("f", ""))
+    if m:
+        return [f"https://www.ufc.com/event/ufc-{m.group(1)}"]
+    urls = []
+    for shift in (0, -1, 1):          # the card's date can differ by a day across time zones
+        d = dt.date.fromisoformat(fight["d"]) + dt.timedelta(days=shift)
+        for day in (f"{d.day:02d}", str(d.day)):
+            u = f"https://www.ufc.com/event/ufc-fight-night-{MONTHS[d.month - 1]}-{day}-{d.year}"
+            if u not in urls:
+                urls.append(u)
+    return urls
+
+
+UFC_METHODS = [("ko/tko", "ko/tko"), ("decision - unanimous", "ud"), ("decision - split", "sd"),
+               ("decision - majority", "md"), ("submission", "sub"), ("dq", "dq"), ("disqualification", "dq")]
+
+
+def strip_tags(html):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
+
+
+def ufc_event_results(html):
+    """Results from a ufc.com event page, read from its structure: each corner carries its own
+    Win/Loss tag, so the winner is never guessed. Yields (red, blue, side, method, round, words)."""
+    for block in html.split('class="c-listing-fight__corner--red"')[1:]:
+        red_part, _, blue_part = block.partition('class="c-listing-fight__corner--blue"')
+        names = [strip_tags(m) for m in re.findall(
+            r'c-listing-fight__corner-name--(?:red|blue)">(.*?)</div>', red_part, re.S)]
+        out_red = re.search(r"c-listing-fight__outcome--([\w-]+)", red_part)
+        out_blue = re.search(r"c-listing-fight__outcome--([\w-]+)", blue_part.split("c-listing-fight__corner--red")[0])
+        method = re.search(r'result-text method">([^<]*)<', red_part)
+        rnd = re.search(r'result-text round">\s*(\d+)\s*<', red_part)
+        if len(names) != 2 or not out_red or not out_blue or not method:
+            continue
+        o_red, o_blue, m = out_red.group(1).lower(), out_blue.group(1).lower(), method.group(1).strip().lower()
+        if o_red == "win" and o_blue == "loss":
+            side = "a"
+        elif o_blue == "win" and o_red == "loss":
+            side = "b"
+        elif o_red == o_blue == "draw":
+            side = "d"
+        elif o_red == o_blue and o_red in ("nc", "no-contest"):
+            side = "nc"
+        else:
+            continue
+        code = "draw" if side == "d" else "nc" if side == "nc" else next((c for k, c in UFC_METHODS if m.startswith(k)), None)
+        if not code:
+            continue
+        words = f"{names[0]} {o_red} vs {names[1]} {o_blue}, {method.group(1).strip()}" + (f", round {rnd.group(1)}" if rnd else "")
+        yield names[0], names[1], side, code, int(rnd.group(1)) if rnd else None, words
+
+
+def ufc_readings(fight, bouts):
+    """Readings from the event's own ufc.com page, keyed like read_results' output."""
+    out = []
+    for url in event_urls(fight):
+        if not allowed(url):
+            continue
+        try:
+            r = http.get(url, timeout=25)
+        except requests.RequestException:
+            continue
+        if not r.ok or "c-listing-fight__outcome" not in r.text:
+            continue
+        for red, blue, side, code, rnd, words in ufc_event_results(r.text):
+            bout = next((b for b in bouts if same_fighter(b[0], red) and same_fighter(b[2], blue)
+                         or same_fighter(b[0], blue) and same_fighter(b[2], red)), None)
+            if not bout:
+                continue
+            if side in ("a", "b") and not same_fighter(bout[0], red):
+                side = "b" if side == "a" else "a"          # our card lists the corners the other way round
+            fam, label = METHODS[code]
+            out.append({"key": (bout[0], bout[2]), "w": side, "family": fam, "label": label,
+                        "r": None if fam == "DEC" else rnd, "words": words})
+        log(f"- Read {url}: {len(out)} results.")
+        break
+    return out
 
 
 def promo_pages(fight):
@@ -123,7 +210,7 @@ Bouts:
 For each bout with a result, give:
 {{"a": fighter name as listed above, "b": the other fighter as listed above,
  "winner": the winner's name as listed above, or "draw" or "no contest",
- "method": one of KO, TKO, RTD, UD, SD, MD, DEC, SUB, DQ, DRAW, NC,
+ "method": one of KO, TKO, KO/TKO (when the page only says KO/TKO), RTD, UD, SD, MD, DEC, SUB, DQ, DRAW, NC,
  "round": the round it ended as a number, or null for a decision or if not stated,
  "words": the exact words from the page that give this result, copied character for character}}
 
@@ -233,6 +320,8 @@ def main():
                     readings.setdefault(r["key"], []).append((domain("https://" + where if "://" not in where else where), r))
             except Exception as e:
                 log(f"- Couldn't read results from {where}: {e.__class__.__name__}")
+        for r in ufc_readings(fight, bouts):
+            readings.setdefault(r["key"], []).append(("ufc.com", r))
         log(f"- {fight['f']}: read {len(pages)} pages, results for {len(readings)} of {len(bouts)} bouts.")
         pfight = next(f for f in proposed if f["id"] == fight["id"])
         for key, rs in readings.items():
