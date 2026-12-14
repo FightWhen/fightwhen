@@ -2063,6 +2063,31 @@
   "lab": "Main card"
  },
  {
+  "id": "2027-02-06-moses-itauma-arslanbek-makhmudov",
+  "c": "boxing",
+  "d": "2027-02-06",
+  "day": "Sat",
+  "f": "Moses Itauma vs Arslanbek Makhmudov: Magnificent 7",
+  "t": "",
+  "v": "O2 Arena, London, UK",
+  "w": "TBA",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "Moses Itauma",
+      "",
+      "Arslanbek Makhmudov",
+      "",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "2027-02-13-pyfer-nickal",
   "c": "ufc",
   "d": "2027-02-13",
