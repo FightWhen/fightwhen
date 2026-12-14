@@ -41,6 +41,14 @@ jobs:
           CLAUDE_FAST_MODEL: ${{ vars.CLAUDE_FAST_MODEL }}
           FORCE_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.force }}
 
+      - name: Pre-fight time check (no guessed times on fight day)
+        working-directory: agent
+        run: python timecheck.py
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_FAST_MODEL: ${{ vars.CLAUDE_FAST_MODEL }}
+
       - name: Publish safe changes
         run: |
           git config user.name "fightwhen-agent"
