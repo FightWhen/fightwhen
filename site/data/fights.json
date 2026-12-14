@@ -2301,7 +2301,7 @@
   "f": "UFC 337: Strickland vs. Imavov 2",
   "t": "",
   "v": "Kia Center, Orlando, Florida, U.S.",
-  "w": "TBA",
+  "w": "Paramount+",
   "auto": 1,
   "card": [
    {
@@ -2316,7 +2316,9 @@
      ]
     ]
    }
-  ]
+  ],
+  "utc": "2027-02-21T01:00:00Z",
+  "lab": "Main card"
  },
  {
   "id": "2027-02-27-ennis-kelly",
