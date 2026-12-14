@@ -1,5 +1,32 @@
 [
  {
+  "fid": "fj",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Joshua Edges Fury",
+  "sum": "Anthony Joshua beat Tyson Fury by majority decision.",
+  "tags": [
+   "Tyson Fury",
+   "Anthony Joshua"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "TYSON FURY VS ANTHONY JOSHUA",
+  "body": [
+   "Anthony Joshua beat Tyson Fury by majority decision on Friday, December 11 at Principality Stadium, Cardiff.",
+   "The bout: Heavyweight, 12 rounds.",
+   "More undercard bouts may be added."
+  ],
+  "id": "result-fj-tyson-fury-anthony-joshua",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "https://www.youtube.com/watch?v=4gP_hs_BpTw",
+  "kind": "result",
+  "published": "2026-12-14T02:54:10Z",
+  "clipsrc": "DAZN Boxing"
+ },
+ {
   "fid": "2026-12-13-erislandy-lara-vs-tim-tszyu",
   "c": "boxing",
   "mood": "Result",
