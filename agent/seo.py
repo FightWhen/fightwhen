@@ -102,6 +102,11 @@ def shell(title, desc, url, inner, ld=(), image=None, nav=("All fights", "/")):
 
 
 EXTRA_CSS = """
+.hvl{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.hvl a{display:block;background:var(--card,#1A1815);border:1px solid var(--line,#2A261D);border-radius:12px;overflow:hidden;color:inherit;text-decoration:none}
+.hvl img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#121110}
+.hvl b{display:block;padding:10px 12px 0;font-size:15px}.hvl small{display:block;padding:2px 12px 0;color:var(--soft)}
+.hvl em{display:block;padding:6px 12px 12px;font-style:normal;font-weight:600;font-size:12px;color:var(--gold,#C9A24A)}
 .list{list-style:none;margin:0;padding:0}
 .list li{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
 .list .dt{flex:0 0 74px;text-align:center;font:600 12px 'IBM Plex Mono',monospace;color:var(--gold);line-height:1.3}
@@ -158,6 +163,30 @@ def collect_fighters(fights):
     return out
 
 
+def load_highlights():
+    try:
+        return json.loads((P.SITE / "data" / "highlights.json").read_text()).get("items", [])
+    except Exception:
+        return []
+
+
+HIGHLIGHTS = []
+
+
+def video_html(h):
+    """An official highlight card: YouTube thumbnail that opens the video on YouTube."""
+    res = h.get("res") or {}
+    if res.get("w") in ("a", "b"):
+        win = (h["a"] if res["w"] == "a" else h["b"]).split()[-1]
+        res_txt = f"{win} wins · {res.get('m', 'decision')}" + (f", round {res['r']}" if res.get("r") else "")
+    else:
+        res_txt = ""
+    return (f'<li class="hv"><a href="https://www.youtube.com/watch?v={e(h["vid"])}" target="_blank" rel="noopener">'
+            f'<img src="https://i.ytimg.com/vi/{e(h["vid"])}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">'
+            f'<b>{e(h["a"])} vs {e(h["b"])}</b><small>{e(res_txt + " · " if res_txt else "")}{e(P.nice_date(h["d"]))}</small>'
+            f'<em>▶ Official highlights · {e(h["channel"])}</em></a></li>')
+
+
 def fighter_page(slug, apps, stories, now):
     apps = sorted(apps, key=lambda x: start(x[0]))
     name = max((b[0] if side == "a" else b[2] for _, b, side in apps), key=len)
@@ -205,6 +234,17 @@ def fighter_page(slug, apps, stories, now):
                 'This page updates as soon as one is confirmed by two sources.</p></section>')
         qa.append((f"When is {name}'s next fight?", f"{name} has no fight announced right now. FightWhen adds it as soon as it is confirmed."))
         lede = f"{name} has no fight announced right now. This page updates automatically when one is confirmed."
+    if past:
+        lf, lb, lside = past[-1]
+        lres = lb[5].get("res") if len(lb) > 5 and isinstance(lb[5], dict) else None
+        lopp = lb[2] if lside == "a" else lb[0]
+        if lres and lres.get("w") in ("a", "b"):
+            won = lres["w"] == lside
+            how = f"by {lres.get('m', 'decision')}" + (f" in round {lres['r']}" if lres.get("r") else "")
+            last_txt = (f"{name} {'beat' if won else 'lost to'} {lopp} {how} on {P.nice_date(lf['d'])}.")
+            qa.insert(0, (f"Did {name} win his last fight?", last_txt))
+            if not upcoming:
+                lede = f"{last_txt} {name} has no next fight announced yet."
     if rec:
         qa.append((f"What is {name}'s record?", f"{name}'s professional {sport.lower() if sport != 'UFC' else 'MMA'} record is {rec}."))
     if tape[1] or tape[2]:
@@ -221,6 +261,16 @@ def fighter_page(slug, apps, stories, now):
     mine = [n for n in stories if any(P.re.sub(r"\W", "", t.lower()) == P.re.sub(r"\W", "", name.lower()) for t in n.get("tags", []))
             or (last.lower() in n["h"].lower() and n.get("fid") in {x[0]["id"] for x in apps})][:8]
     news = "".join(f'<li><a href="/news/{e(n["id"])}/">{e(n["h"])}</a></li>' for n in mine)
+    last_of = lambda n: fslug(n).split("-")[-1]
+    opps = {last_of(b[2] if side == "a" else b[0]) for _, b, side in apps}
+
+    def mine_video(h):
+        sides = (fslug(h["a"]), fslug(h["b"]))
+        if slug in sides:
+            return True                      # full name matches
+        lasts = (last_of(h["a"]), last_of(h["b"]))
+        return last_of(name) in lasts and bool(opps & set(lasts) - {last_of(name)})   # surname + a known opponent
+    vids = "".join(video_html(h) for h in HIGHLIGHTS if mine_video(h))
     bc_html, bc_ld = crumbs(("FightWhen", "/"), (SPORT_PAGES.get(apps[-1][0]["c"], ("", "Schedule"))[1], f"/{SPORT_PAGES.get(apps[-1][0]['c'], ('', ''))[0]}/"), (name, f"/fighter/{slug}/"))
     person = {"@context": "https://schema.org", "@type": "Person", "name": name, "url": url,
               "jobTitle": "Professional fighter", **({"nationality": COUNTRY.get(country, country)} if country else {}),
@@ -229,6 +279,7 @@ def fighter_page(slug, apps, stories, now):
              f'<p class="dek">{e(lede)}</p>{hero}'
              f'<section><h2>Fighter facts</h2>{facts_html}</section>'
              + (f'<section><h2>Fights</h2><ul class="list">{results}</ul></section>' if results else "")
+             + (f'<section><h2>Highlights</h2><ul class="hvl">{vids}</ul></section>' if vids else "")
              + (f'<section><h2>In the news</h2><ul class="news">{news}</ul></section>' if news else "")
              + faq_html(qa))
     title = f"{name} Next Fight: Date, Time, Opponent & Record | FightWhen"
@@ -332,6 +383,8 @@ def build(fights, stories, now=None):
     fdir = P.SITE / "fighter"
     if fdir.exists():
         P.shutil.rmtree(fdir)
+    global HIGHLIGHTS
+    HIGHLIGHTS = load_highlights()
     fighters = collect_fighters(fights)
     for slug, apps in fighters.items():
         if not slug:
