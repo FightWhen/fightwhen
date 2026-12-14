@@ -151,25 +151,32 @@ def clean_name(text):
     return name.title() if name.isupper() else name
 
 
+REPOST = re.compile(r"(\bfull fight\b|\breplay\b|\bmarathon\b|\bnever seen\b|\bcinematic\b|\bfull event\b|"
+                    r"\brewind\b|\bremember\b|\blegendary\b)", re.I)
+NOT_NAME = re.compile(r"\b(the|and|of|from|like|with|king|queen|beast|champ|champion|legend|usa|japan|russia|australia|"
+                      r"brazil|mexico|england|china|team|world|vs)\b", re.I)
+EMOJI = "[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B50\u2B55]+"
+
+
 def fight_in_title(title):
-    """'Fighter A vs Fighter B' from an official highlight title, or None if it isn't one."""
-    if SKIP.search(title) or NOT_IT.search(title) or not WORDS.search(title):
+    """'Fighter A vs Fighter B' from an official highlight title, or None if it isn't one.
+    Only highlight videos count here: 'Full Fight' and replay uploads are often years-old fights re-posted."""
+    if SKIP.search(title) or NOT_IT.search(title) or REPOST.search(title) or not WORDS.search(title):
         return None
-    part = next((p for p in re.split(r"\s[|•:–—-]\s|\s\|\s?|\|", title) if re.search(r"\bvs?\.?\s", p, re.I)), None)
-    if not part:
-        return None
-    if re.search(r"\band\b.*\bvs\b", part, re.I) and part.lower().count(" vs") > 1:
-        part = re.split(r"\band\b", part, flags=re.I)[0]
-    sides = re.split(r"\s+vs?\.?\s+", part, maxsplit=1, flags=re.I)
-    if len(sides) != 2:
-        return None
-    a = clean_name(sides[0])
-    b = clean_name(sides[1].split(" at ")[0])
-    a = " ".join(a.split()[-3:])
-    b = " ".join(b.split()[:3])
-    if not (2 <= len(a) <= 40 and 2 <= len(b) <= 40) or surname(a) == surname(b):
-        return None
-    return a, b
+    parts = re.split(r"\s[|•:–—-]\s|\||[!?]+|" + EMOJI, title)
+    for part in parts:
+        if not re.search(r"\bvs?\.?\s", part, re.I):
+            continue
+        if part.lower().count(" vs") > 1:
+            part = re.split(r"\band\b|,", part, flags=re.I)[0]
+        sides = re.split(r"\s+vs?\.?\s+", part, maxsplit=1, flags=re.I)
+        if len(sides) != 2 or NOT_NAME.search(sides[0] + " " + sides[1].split(" at ")[0]):
+            continue
+        a = " ".join(clean_name(sides[0]).split()[-3:])
+        b = " ".join(clean_name(sides[1].split(" at ")[0]).split()[:3])
+        if 2 <= len(a) <= 40 and 2 <= len(b) <= 40 and surname(a) != surname(b):
+            return a, b
+    return None
 
 
 def main():
@@ -224,6 +231,12 @@ def main():
             print(f"HIGHLIGHTS: {a} vs {b} <- {v['channel']}: {v['title']}")
 
     # Every other official fight video from the last 30 days, scheduled by us or not (undercards, prelims, other shows).
+    for k in [k for k in found if k.startswith("v:")]:
+        pair = fight_in_title(found[k]["title"])
+        if not pair:
+            del found[k]
+        else:
+            found[k]["a"], found[k]["b"] = pair
     used = {x["vid"] for x in found.values()}
     more = 0
     for v in videos:
