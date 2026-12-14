@@ -30,6 +30,12 @@ def fecha(d):
     return f"{DAYS[day.weekday()]} {day.day} de {MONTHS[day.month - 1]} de {day.year}"
 
 
+def corta(d):
+    """'2026-12-05' -> 'sáb 5 dic' (for page titles)."""
+    day = dt.date.fromisoformat(d)
+    return f"{DAYS[day.weekday()][:3]} {day.day} {MONTHS[day.month - 1][:3]}"
+
+
 def hora(utc, zone, with_day=False):
     t = dt.datetime.fromisoformat(utc.replace("Z", "+00:00")).astimezone(ZoneInfo(zone))
     h = t.strftime("%H:%M")
@@ -163,12 +169,13 @@ def fight_page(f, others, image):
         big = f'<p class="big">Hora por anunciar</p><p class="lab2">{P.e(fecha(f["d"]))}</p>'
         zones = '<p class="muted">Agregamos la hora en cuanto dos fuentes la confirman.</p>'
         cd = ""
-    title = f"¿A qué hora es {name}? Horario, cartelera y dónde ver | FightWhen"
+    title = (f"¿A qué hora es {name}? {hora(utc, 'America/Mexico_City')} CDMX / {hora(utc, 'America/New_York')} ET, {corta(f['d'])} | FightWhen"
+             if utc else f"¿A qué hora es {name}? {corta(f['d'])}, horario y dónde ver | FightWhen")
     h1 = f"¿A qué hora es {name}?"
     desc = f"{answer}{', en ' + watch if watch else ''}. Cartelera completa y dónde ver, en tu zona horaria."
     qa = []
     if result:
-        title = f"Resultado de {name}: ¿quién ganó? | FightWhen"
+        title = f"Resultado de {name}: {result} | FightWhen"
         h1 = f"Resultado de {name}"
         answer = f"{result}. {f['f']} fue el {fecha(f['d'])}"
         desc = f"{answer}. Resultados de toda la cartelera."

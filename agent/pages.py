@@ -65,6 +65,28 @@ def nice_date(d):
     return f"{day.strftime('%A, %B')} {day.day}, {day.year}"
 
 
+def short_day(d):
+    """'2026-12-05' -> 'Sat Dec 5' (for page titles)."""
+    day = dt.date.fromisoformat(d)
+    return f"{day.strftime('%a %b')} {day.day}"
+
+
+def result_title(b, res):
+    """'Benavidez Wins by TKO in Round 3' for page titles, or '' if there is no clear result."""
+    if not b or not res:
+        return ""
+    if res.get("w") == "d":
+        return "Draw"
+    if res.get("w") == "nc":
+        return "No Contest"
+    if res.get("w") not in ("a", "b"):
+        return ""
+    win = (b[0] if res["w"] == "a" else b[2]).split()[-1]
+    m = res.get("m") or "decision"
+    m = m if m.isupper() else m.title()
+    return f"{win} Wins by {m}" + (f" in Round {res['r']}" if res.get("r") else "")
+
+
 def short_name(f):
     """'UFC 335: Charles Oliveira vs Diego Lopes' -> 'UFC 335: Oliveira vs Lopes'."""
     name = f["f"]
@@ -218,10 +240,16 @@ def page(f, stories, bars, others, image=None):
     import seo
     result = seo.result_text(main_b, res) if res else ""
     desc = f"{answer}{', live on ' + watch_plain if watch_plain else ''}. Full card and where to watch, in your time zone."
-    title = f"What time is {name}? Start time, full card & where to watch | FightWhen"
+    if utc:
+        word = "Ringwalks" if "ringwalk" in (f.get("lab") or "").lower() else "Start"
+        title = (f"{name} Time: {word} {when(utc, 'America/New_York', False)} ET / "
+                 f"{when(utc, 'America/Los_Angeles', False)} PT, {when(utc, 'America/New_York').split(',')[0]} | FightWhen")
+    else:
+        title = f"{name}: {short_day(f['d'])}, Start Time & Where to Watch | FightWhen"
     h1 = f"What time is {name}?"
     if result:
-        title = f"{name} Result: Who Won? Full Card Results | FightWhen"
+        rt = result_title(main_b, res)
+        title = f"{name} Result: {rt} | FightWhen" if rt else f"{name} Result: Who Won? Full Card Results | FightWhen"
         h1 = f"{name} result"
         answer = f"{result}. {f['f']} took place on {date_txt}"
         desc = f"{answer}. Full card results, records and fight-week news."
