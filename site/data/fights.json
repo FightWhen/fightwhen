@@ -506,7 +506,13 @@
       "",
       "Kopylov",
       "",
-      ""
+      "",
+      {
+       "res": {
+        "w": "b",
+        "m": "unanimous decision"
+       }
+      }
      ]
     ]
    }
@@ -772,9 +778,9 @@
     "b": [
      [
       "Charles Oliveira",
-      "37-11",
+      "37-12",
       "Diego Lopes",
-      "28-8",
+      "29-8",
       "BMF title · lightweight · 5 rounds",
       {
        "ca": "BRA",
@@ -792,14 +798,19 @@
          "72.5″",
          "Orthodox"
         ]
+       },
+       "res": {
+        "w": "b",
+        "m": "KO/TKO",
+        "r": 1
        }
       }
      ],
      [
       "Alex Pereira",
-      "13-4",
+      "14-4",
       "Sergei Pavlovich",
-      "21-3",
+      "21-4",
       "Heavyweight · 5 rounds",
       {
        "ca": "BRA",
@@ -817,6 +828,11 @@
          "84″",
          "Orthodox"
         ]
+       },
+       "res": {
+        "w": "a",
+        "m": "KO/TKO",
+        "r": 2
        }
       }
      ],
@@ -847,9 +863,9 @@
      ],
      [
       "Brandon Moreno",
-      "24-10-2",
+      "25-10-2",
       "Charles Johnson",
-      "20-9",
+      "20-10",
       "Flyweight",
       {
        "ca": "MEX",
@@ -867,14 +883,18 @@
          "70″",
          "Switch"
         ]
+       },
+       "res": {
+        "w": "a",
+        "m": "unanimous decision"
        }
       }
      ],
      [
       "Damian Pinas",
-      "11-1",
+      "12-1",
       "Christopher Ewert",
-      "7-1",
+      "7-2",
       "Middleweight",
       {
        "tape": {
@@ -892,14 +912,19 @@
         ]
        },
        "cb": "CHL",
-       "ca": "ABW"
+       "ca": "ABW",
+       "res": {
+        "w": "a",
+        "m": "KO/TKO",
+        "r": 1
+       }
       }
      ],
      [
       "Kyler Phillips",
-      "12-5",
+      "12-6",
       "Ethyn Ewing",
-      "10-2",
+      "11-2",
       "Bantamweight",
       {
        "tape": {
@@ -917,14 +942,18 @@
         ]
        },
        "ca": "USA",
-       "cb": "USA"
+       "cb": "USA",
+       "res": {
+        "w": "b",
+        "m": "unanimous decision"
+       }
       }
      ],
      [
       "King Green",
-      "36-18-1",
+      "36-19-1",
       "Jared Gordon",
-      "21-10",
+      "22-10",
       "Catchweight (165 lbs)",
       {
        "tape": {
@@ -942,7 +971,11 @@
         ]
        },
        "ca": "USA",
-       "cb": "USA"
+       "cb": "USA",
+       "res": {
+        "w": "b",
+        "m": "unanimous decision"
+       }
       }
      ]
     ],
@@ -979,9 +1012,9 @@
      ],
      [
       "Jacqueline Cavalcanti",
-      "10-2",
+      "10-3",
       "Michelle Montague",
-      "8-0",
+      "9-0",
       "Women's Bantamweight",
       {
        "tape": {
@@ -998,14 +1031,19 @@
          ""
         ]
        },
-       "cb": "NZL"
+       "cb": "NZL",
+       "res": {
+        "w": "b",
+        "m": "submission",
+        "r": 2
+       }
       }
      ],
      [
       "Quentin Pasley",
-      "1-0",
+      "1-1",
       "Junior Tafa",
-      "7-6",
+      "8-6",
       "Light Heavyweight",
       {
        "tape": {
@@ -1022,14 +1060,19 @@
          "Orthodox"
         ]
        },
-       "ca": "USA"
+       "ca": "USA",
+       "res": {
+        "w": "b",
+        "m": "KO/TKO",
+        "r": 1
+       }
       }
      ],
      [
       "Roque Conceição Jr.",
       "",
       "Nilson Rojas",
-      "9-1",
+      "9-2",
       "Flyweight",
       {
        "tape": {
@@ -1046,7 +1089,11 @@
          ""
         ]
        },
-       "cb": "PER"
+       "cb": "PER",
+       "res": {
+        "w": "a",
+        "m": "unanimous decision"
+       }
       }
      ],
      [
@@ -1080,7 +1127,7 @@
      ],
      [
       "Chris Gutiérrez",
-      "22-7-2",
+      "22-8-2",
       "Cody Haddon",
       "",
       "Bantamweight",
@@ -1100,7 +1147,12 @@
         ]
        },
        "ca": "USA",
-       "cb": "AUS"
+       "cb": "AUS",
+       "res": {
+        "w": "b",
+        "m": "submission",
+        "r": 2
+       }
       }
      ]
     ],
@@ -1112,7 +1164,7 @@
     "b": [
      [
       "Malcolm Wellmaker",
-      "10-3",
+      "10-4",
       "John Yannis",
       "",
       "Featherweight",
@@ -1132,14 +1184,18 @@
         ]
        },
        "ca": "USA",
-       "cb": "USA"
+       "cb": "USA",
+       "res": {
+        "w": "b",
+        "m": "split decision"
+       }
       }
      ],
      [
       "Angela Hill",
-      "19-16",
+      "20-16",
       "Shanelle Dyer",
-      "8-1",
+      "8-2",
       "Women's Strawweight",
       {
        "tape": {
@@ -1157,7 +1213,11 @@
         ]
        },
        "ca": "USA",
-       "cb": "GBR"
+       "cb": "GBR",
+       "res": {
+        "w": "a",
+        "m": "unanimous decision"
+       }
       }
      ]
     ],
