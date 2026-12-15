@@ -1,5 +1,35 @@
 [
  {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Hype",
+  "h": "Ciryl Gane Faces Cain Velasquez in RAF Debut on Feb. 13",
+  "sum": "Ciryl Gane will make his RAF wrestling debut against former UFC champion Cain Velasquez on Feb. 13 in Fresno, Calif.",
+  "tags": [
+   "Ciryl Gane",
+   "Cain Velasquez",
+   "RAF",
+   "RAF 18",
+   "Merab Dvalishvili",
+   "Demetrious Johnson"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "MMA Fighting reports that the promotion announced on Sunday that UFC heavyweight champion Ciryl Gane will make his wrestling debut in RAF against former UFC champion Cain Velasquez on Feb. 13. The bout is set as the co-main event of RAF 18 in Fresno, Calif.",
+   "The card's top bout is a previously announced lightweight matchup between Merab Dvalishvili and Demetrious Johnson, both former UFC champions. Gane is 15-2 in MMA and has a muay Thai background.",
+   "Velasquez has not fought since retiring in 2019, and he finished his MMA career at 14-3. He also had success in wrestling before MMA, winning a junior college national title and earning two-time NCAA Division-I All-American status at Arizona State."
+  ],
+  "id": "brief-ciryl-gane-faces-cain-velasquez-in-raf-debut-on-feb-13-505a35",
+  "src": "MMA Fighting",
+  "url": "https://www.mmafighting.com/raf-wrestling/526404/ciryl-gane-draws-ex-ufc-champion-cain-velasquez-in-raf-debut",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-15T09:35:47Z"
+ },
+ {
   "fid": "2026-12-12-dmitry-bivol-vs-callum-smith",
   "c": "boxing",
   "mood": "Result",
