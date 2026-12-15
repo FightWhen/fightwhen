@@ -374,11 +374,18 @@ a.clip:hover .play{background:var(--red)}
 .hvp{right:6px;bottom:6px;width:24px;height:24px}.hvp::after{left:9px;top:6px;border-width:6px 0 6px 9px}
 .hvd{display:none}
 .hvb{padding:0}.hvb b{font-size:15px;line-height:1.25}.hvb em{margin-top:4px;font-size:11.5px}
-#news .q:not(.lead) .qa{display:flow-root}
-#news .q:not(.lead) .clip{float:right;width:116px;margin:16px 16px 8px 12px;border-radius:8px}
-#news .q:not(.lead) .clip .play,#news .q:not(.lead) .clip .ytsrc{display:none}
-#news .q:not(.lead) h3{font-size:22px;line-height:1.1}
-#news .q:not(.lead) .sum{font-size:14px}
+#news .q .qa{display:flow-root}
+#news .q .clip{float:right;width:116px;margin:16px 16px 8px 12px;border-radius:8px}
+#news .q .clip .play,#news .q .clip .ytsrc{display:none}
+#news .q h3{font-size:22px;line-height:1.1}
+#news .q .sum{font-size:14px}
+/* the newest highlight is the one big picture on the page */
+.hlist article.hv:first-of-type .hva{display:block;padding:0}
+.hlist article.hv:first-of-type .hvt{border-radius:0}
+.hlist article.hv:first-of-type .hvp{right:10px;bottom:10px;width:40px;height:40px}
+.hlist article.hv:first-of-type .hvp::after{left:16px;top:12px;border-width:8px 0 8px 13px}
+.hlist article.hv:first-of-type .hvd{display:block}
+.hlist article.hv:first-of-type .hvb{padding:10px 12px 12px}.hlist article.hv:first-of-type .hvb b{font-size:17px}
 .hempty{color:var(--soft);font-size:14px;line-height:1.5;margin:14px 0}
 </style>
 </head>
