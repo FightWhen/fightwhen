@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-15T15:56:19.775749+00:00",
+ "_last_full_run": "2026-12-15T17:48:21.293034+00:00",
  "wiki-ufc": {
   "fp": "63d5ab4969f77442",
   "events": [
@@ -327,7 +327,7 @@
   "checked": "2026-12-15T07:02:46.255687+00:00"
  },
  "bkfc": {
-  "fp": "69313ddebd0862af",
+  "fp": "c0e624304e6ed7c9",
   "events": [
    {
     "name": "BKFSEA BRUISE CRUISE STEWART vs DURAN",
@@ -385,10 +385,10 @@
     "c": "bkfc"
    }
   ],
-  "checked": "2026-12-15T14:07:52.682770+00:00"
+  "checked": "2026-12-15T17:48:21.293034+00:00"
  },
  "matchroom": {
-  "fp": "f2aca77f54643217",
+  "fp": "ef8a31ea70299605",
   "events": [
    {
     "name": "Miller VS Yoka",
@@ -427,7 +427,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-15T15:56:19.775749+00:00"
+  "checked": "2026-12-15T17:48:21.293034+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
