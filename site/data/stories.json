@@ -1,5 +1,32 @@
 [
  {
+  "fid": "2026-12-12-dmitry-bivol-vs-callum-smith",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Bivol Beats Smith",
+  "sum": "Dmitry Bivol beat Callum Smith by unanimous decision.",
+  "tags": [
+   "Dmitry Bivol",
+   "Callum Smith"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "DMITRY BIVOL VS CALLUM SMITH",
+  "body": [
+   "Dmitry Bivol beat Callum Smith by unanimous decision on Saturday, December 12 at UMMC Arena, Yekaterinburg, Russia.",
+   "The bout: Light heavyweight, WBA, IBF and WBO titles, 12 rounds.",
+   "Times from DAZN's published schedule."
+  ],
+  "id": "result-2026-12-12-dmitry-bivol-vs-callum-smith-dmitry-bivol-callum-smith",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "https://www.youtube.com/watch?v=Q8a1k1Wo8Yc",
+  "kind": "result",
+  "published": "2026-12-15T00:29:10Z",
+  "clipsrc": "Matchroom Boxing"
+ },
+ {
   "fid": null,
   "c": "boxing",
   "mood": "Result",
