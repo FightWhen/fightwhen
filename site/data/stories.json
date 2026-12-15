@@ -1,5 +1,30 @@
 [
  {
+  "fid": "2027-02-06-moses-itauma-arslanbek-makhmudov",
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Moses Itauma to Return Against Arslanbek Makhmudov on February 6",
+  "sum": "BoxingScene reports that Moses Itauma is set to return against Arslanbek Makhmudov on February 6.",
+  "tags": [
+   "Moses Itauma",
+   "Arslanbek Makhmudov"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that Moses Itauma will return to the ring against Arslanbek Makhmudov on February 6.",
+   "The item gives no further details about the bout, such as venue or promotion."
+  ],
+  "id": "brief-moses-itauma-to-return-against-arslanbek-makhmudov-on-februa-54717e",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/moses-itauma-to-return-against-arslanbek-makhmudov-on-february-6",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-15T22:03:42Z"
+ },
+ {
   "fid": null,
   "c": "ufc",
   "mood": "Hype",
