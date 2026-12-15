@@ -1,7 +1,7 @@
 {
- "_last_full_run": "2026-12-14T22:37:22.753891+00:00",
+ "_last_full_run": "2026-12-15T00:32:55.058341+00:00",
  "wiki-ufc": {
-  "fp": "e3a0a0c6779b4f81",
+  "fp": "63d5ab4969f77442",
   "events": [
    {
     "name": "UFC Fight Night 302",
@@ -44,7 +44,14 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Strickland",
+      "b": "Imavov",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -55,7 +62,14 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Pyfer",
+      "b": "Nickal",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -66,7 +80,14 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Salkilld",
+      "b": "Saint Denis",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -77,7 +98,14 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Van",
+      "b": "Kape",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -88,7 +116,14 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Bonfim",
+      "b": "Brady",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -99,11 +134,18 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Rodríguez",
+      "b": "Garcia",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-14T22:37:22.753891+00:00"
+  "checked": "2026-12-15T00:32:55.058341+00:00"
  },
  "wiki-bkfc-year": {
   "fp": "84b521c49c790a77",
@@ -346,7 +388,7 @@
   "checked": "2026-12-14T16:58:55.648507+00:00"
  },
  "matchroom": {
-  "fp": "2410b0fa6d03d861",
+  "fp": "f57d997d36381d48",
   "events": [
    {
     "name": "Miller VS Yoka",
@@ -385,7 +427,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-14T22:37:22.753891+00:00"
+  "checked": "2026-12-15T00:32:55.058341+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -528,7 +570,7 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "card:Jake Paul vs. Cédric Doumbé": {
-  "fp": "d54a13dcc35a4eba",
+  "fp": "96698b9e87ead451",
   "bouts": [
    {
     "a": "Jake Paul",
@@ -538,7 +580,7 @@
     "sec": "Main card"
    }
   ],
-  "checked": "2026-12-04T14:38:32.809249+00:00"
+  "checked": "2026-12-15T00:32:55.058341+00:00"
  },
  "card:Nelson Hysa": {
   "fp": "afda473a9444bdc1",
