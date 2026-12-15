@@ -360,7 +360,9 @@ def news_page(n, fight, more):
                   f'{e(short_name(fight))}? Start time, full card and where to watch</a></p></section>') if fight else ""
     others = "".join(f'<li><a href="/news/{e(o["id"])}/">{e(o["h"])}</a></li>' for o in more)
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": n["h"][:110], "description": n.get("sum", ""),
-          "image": [img], "datePublished": n.get("published"), "mainEntityOfPage": url,
+          # YouTube's thumbnail in two shapes: 16:9 (320x180) and 4:3 (480x360), both over Google's 50K-pixel minimum
+          "image": ([f"https://i.ytimg.com/vi/{n['vid']}/mqdefault.jpg", img] if n.get("vid") else [img]),
+          "datePublished": n.get("published"), "dateModified": n.get("updated") or n.get("published"), "mainEntityOfPage": url,
           "author": {"@type": "Organization", "name": "FightWhen", "url": BASE},
           "publisher": {"@type": "Organization", "name": "FightWhen", "logo": {"@type": "ImageObject", "url": f"{BASE}/apple-touch-icon.png"}},
           "isBasedOn": n.get("clip") or n.get("url") or None}
@@ -372,6 +374,7 @@ def news_page(n, fight, more):
 <title>{e(n["h"])} | FightWhen</title>
 <meta name="description" content="{e(n.get("sum", ""))}">
 <link rel="canonical" href="{e(url)}">
+<meta name="robots" content="max-image-preview:large">
 <meta name="theme-color" content="#0F0E0C">
 <meta property="og:type" content="article"><meta property="og:site_name" content="FightWhen"><meta property="og:url" content="{e(url)}">
 <meta property="og:title" content="{e(n["h"])}"><meta property="og:description" content="{e(n.get("sum", ""))}"><meta property="og:image" content="{e(img)}">
