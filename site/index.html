@@ -353,6 +353,8 @@ a.clip:hover .play{background:var(--red)}
 
 /* Three equal columns: Schedule, News, Highlights */
 @media(min-width:901px){.split{grid-template-columns:repeat(3,minmax(0,1fr))!important;max-width:1440px}}
+/* computer: Schedule in the middle so the two picture columns aren't side by side; phones keep Schedule as the first tab */
+@media(min-width:901px){#hlsec{order:1}#sched{order:2}#news{order:3}}
 .tabs,nav .tabs{grid-template-columns:repeat(3,1fr)!important}
 @media(min-width:901px){.tabs,nav .tabs{display:none!important}}
 #hlsec{background:var(--news,#15130F);border:1px solid var(--line,#2A261D);border-radius:18px;padding:18px}
