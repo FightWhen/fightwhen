@@ -353,8 +353,6 @@ a.clip:hover .play{background:var(--red)}
 
 /* Three equal columns: Schedule, News, Highlights */
 @media(min-width:901px){.split{grid-template-columns:repeat(3,minmax(0,1fr))!important;max-width:1440px}}
-/* computer: Schedule in the middle so the two picture columns aren't side by side; phones keep Schedule as the first tab */
-@media(min-width:901px){#hlsec{order:1}#sched{order:2}#news{order:3}}
 .tabs,nav .tabs{grid-template-columns:repeat(3,1fr)!important}
 @media(min-width:901px){.tabs,nav .tabs{display:none!important}}
 #hlsec{background:var(--news,#15130F);border:1px solid var(--line,#2A261D);border-radius:18px;padding:18px}
@@ -369,6 +367,18 @@ a.clip:hover .play{background:var(--red)}
 .hvb{display:block;padding:10px 12px 12px}.hvb b{display:block;font:600 16px Inter,sans-serif}
 .hvb small{display:block;margin-top:3px;color:var(--soft);font-size:13px}.hvb em{display:block;margin-top:6px;font:600 12px Inter,sans-serif;font-style:normal;color:var(--gold,#C9A24A)}
 .hva:hover b{text-decoration:underline}
+/* compact media: the schedule leads; pictures are small so the eye isn't pulled to the sides */
+.hlist{gap:8px}
+.hva{display:grid;grid-template-columns:128px minmax(0,1fr);gap:12px;align-items:center;padding:8px}
+.hvt{border-radius:8px}
+.hvp{right:6px;bottom:6px;width:24px;height:24px}.hvp::after{left:9px;top:6px;border-width:6px 0 6px 9px}
+.hvd{display:none}
+.hvb{padding:0}.hvb b{font-size:15px;line-height:1.25}.hvb em{margin-top:4px;font-size:11.5px}
+#news .q:not(.lead) .qa{display:flow-root}
+#news .q:not(.lead) .clip{float:right;width:116px;margin:16px 16px 8px 12px;border-radius:8px}
+#news .q:not(.lead) .clip .play,#news .q:not(.lead) .clip .ytsrc{display:none}
+#news .q:not(.lead) h3{font-size:22px;line-height:1.1}
+#news .q:not(.lead) .sum{font-size:14px}
 .hempty{color:var(--soft);font-size:14px;line-height:1.5;margin:14px 0}
 </style>
 </head>
