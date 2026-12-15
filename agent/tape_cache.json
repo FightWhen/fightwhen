@@ -1803,5 +1803,37 @@
   "values": {},
   "conflicts": [],
   "sources": []
+ },
+ "moses-itauma": {
+  "v": 2,
+  "checked": "2026-12-15",
+  "values": {
+   "dob": "2004-12-28",
+   "height_in": 76.5,
+   "reach_in": 79.0,
+   "stance": "Southpaw",
+   "record": "14-1"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Moses Itauma"
+  ]
+ },
+ "arslanbek-makhmudov": {
+  "v": 2,
+  "checked": "2026-12-15",
+  "values": {
+   "dob": "1989-06-07",
+   "height_in": 77.5,
+   "reach_in": 76.5,
+   "stance": "Orthodox",
+   "record": "21-3"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Arslanbek Makhmudov"
+  ]
  }
 }
