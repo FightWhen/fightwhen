@@ -1,0 +1,10 @@
+name = "fightwhen-picks"
+main = "src/index.js"
+compatibility_date = "2025-07-01"
+account_id = "d365aa3656f720713c02da8a7e364b87"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fightwhen-picks"
+database_id = "REPLACED_BY_DEPLOY_WORKFLOW"

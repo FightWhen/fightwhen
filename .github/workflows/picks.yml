@@ -1,0 +1,79 @@
+name: Fan picks counter
+
+# Puts the "Who wins?" vote counter online as a Cloudflare Worker with a D1 database.
+# Needs one GitHub secret: CLOUDFLARE_API_TOKEN (permissions: Workers Scripts Edit, D1 Edit).
+# Until that secret exists this does nothing, and the site simply hides "Who wins?".
+
+on:
+  push:
+    branches: [main]
+    paths: ["worker/**", ".github/workflows/picks.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: picks
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - name: Check for the Cloudflare key
+        id: key
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "No CLOUDFLARE_API_TOKEN secret yet, so nothing to do. 'Who wins?' stays hidden on the site."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.key.outputs.ok == 'true'
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        if: steps.key.outputs.ok == 'true'
+        with:
+          node-version: 22
+
+      - name: Find or create the picks database
+        if: steps.key.outputs.ok == 'true'
+        working-directory: worker
+        run: |
+          npm install -g wrangler@3 >/dev/null
+          id=$(wrangler d1 list --json | jq -r '.[] | select(.name=="fightwhen-picks") | .uuid')
+          if [ -z "$id" ]; then
+            wrangler d1 create fightwhen-picks
+            id=$(wrangler d1 list --json | jq -r '.[] | select(.name=="fightwhen-picks") | .uuid')
+          fi
+          sed -i "s/REPLACED_BY_DEPLOY_WORKFLOW/$id/" wrangler.toml
+          wrangler d1 execute fightwhen-picks --remote --file schema.sql -y
+
+      - name: Put the counter online
+        if: steps.key.outputs.ok == 'true'
+        working-directory: worker
+        run: |
+          wrangler deploy 2>&1 | tee deploy.txt
+          url=$(grep -oE 'https://fightwhen-picks\.[a-z0-9-]+\.workers\.dev' deploy.txt | head -1)
+          if [ -z "$url" ]; then
+            echo "::error::Deployed, but no workers.dev address came back. In Cloudflare, open Workers & Pages once to set up your workers.dev subdomain, then run this again."
+            exit 1
+          fi
+          printf '{"api": "%s"}\n' "$url" > ../site/data/picks_api.json
+
+      - name: Tell the site where the counter is
+        if: steps.key.outputs.ok == 'true'
+        run: |
+          git config user.name "fightwhen-agent"
+          git config user.email "fightwhen-agent@users.noreply.github.com"
+          git add site/data/picks_api.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Fan picks: counter address"
+          git push
