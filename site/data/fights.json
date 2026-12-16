@@ -1399,7 +1399,21 @@
       "Welterweight · WBO and IBF titles",
       {
        "ca": "USA",
-       "cb": "AUS"
+       "cb": "AUS",
+       "tape": {
+        "a": [
+         "",
+         "",
+         "72″",
+         "Orthodox"
+        ],
+        "b": [
+         "30",
+         "5′8½″",
+         "71″",
+         "Southpaw"
+        ]
+       }
       }
      ]
     ]
