@@ -8,8 +8,8 @@ Only boxing and UFC fights can take the poster. Each one gets a score from two t
   Stage : pay-per-view, a Netflix event, a stadium, a numbered UFC event,
           Riyadh Season, or a headline spot on DAZN / Paramount+ / ESPN / Prime.
 
-The poster shows the highest score in the next 7 days. If nothing that week is big
-(score under BIG), it shows the highest score coming up instead.
+The poster shows the highest score in the next 14 days (stars count: +3 for a main-event
+fighter in agent/fighters.json). Only if nothing is on in that time does it look further ahead.
 
 To override the robots, put a fight id in agent/poster_pin.json, e.g. {"id": "fj"}.
 The pin holds until that fight is over, then the robots take back over.
@@ -21,6 +21,7 @@ import re
 
 SPORTS = {"boxing", "ufc"}
 BIG = 5
+WINDOW = 14     # the poster only looks this many days ahead, unless nothing is on in that time
 PIN = pathlib.Path(__file__).with_name("poster_pin.json")
 BODIES = re.compile(r"\b(WBA|WBC|IBF|WBO)\b")
 TITLE = re.compile(r"\b(title|championship|belt)\b", re.I)
@@ -75,8 +76,23 @@ def stage(f):
     return s
 
 
+STARS = None
+
+
+def stars(f):
+    """+3 when a main-event fighter is one of the sport's stars (agent/fighters.json)."""
+    global STARS
+    if STARS is None:
+        try:
+            STARS = {n.lower() for n in json.loads(pathlib.Path(__file__).with_name("fighters.json").read_text())}
+        except Exception:
+            STARS = set()
+    a, b = main_bout(f)
+    return 3 if any(n and n.strip().lower() in STARS for n in (a, b)) else 0
+
+
 def score(f):
-    return belts(f) + stage(f)
+    return belts(f) + stage(f) + stars(f)
 
 
 def build(fights, out):
@@ -89,7 +105,7 @@ def build(fights, out):
         pin = json.loads(PIN.read_text()).get("id")
     except Exception:
         pin = None
-    out.write_text(json.dumps({"pin": pin, "big": BIG, "ranks": ranked}, separators=(",", ":")))
+    out.write_text(json.dumps({"pin": pin, "big": BIG, "window": WINDOW, "ranks": ranked}, separators=(",", ":")))
     return {r["id"]: r["s"] for r in ranked}, pin
 
 
@@ -107,6 +123,6 @@ def pick(fights, scores, pin=None, now=None):
     alive = [f for f in fights if f.get("id") in scores and start(f) > now - dt.timedelta(hours=6)]
     if not alive:
         return None
-    week = [f for f in alive if start(f) <= now + dt.timedelta(days=7)]
-    pool = week if week and max(scores[f["id"]] for f in week) >= BIG else alive
+    soon = [f for f in alive if start(f) <= now + dt.timedelta(days=WINDOW)]
+    pool = soon or alive
     return max(pool, key=lambda f: (scores[f["id"]], -start(f).timestamp()))

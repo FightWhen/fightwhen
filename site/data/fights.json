@@ -1378,6 +1378,35 @@
   "id": "2026-12-18-one-fight-night-50-kade-ruoto"
  },
  {
+  "id": "2026-12-19-devin-haney-vs-liam-paro",
+  "c": "boxing",
+  "d": "2026-12-19",
+  "day": "Sat",
+  "f": "Devin Haney vs Liam Paro",
+  "t": "Welterweight unification · WBO and IBF titles",
+  "v": "Chase Center, San Francisco, USA",
+  "w": "DAZN PPV",
+  "cn": "Announced by Top Rank (toprank.com). Start time not announced yet.",
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "Devin Haney",
+      "",
+      "Liam Paro",
+      "",
+      "Welterweight · WBO and IBF titles",
+      {
+       "ca": "USA",
+       "cb": "AUS"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "c": "pfl",
   "d": "2026-12-19",
   "day": "Sat",
