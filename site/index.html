@@ -375,6 +375,11 @@ a.clip:hover .play{background:var(--red)}
 .nbpick .pick .pb:hover,.nbpick .pick .pb:focus-visible{background:#F6EFE2;color:#1A0F0E}
 .nbpick .pick .pn{color:#1A0F0E;opacity:.75}
 .nbpick .pick.done .pq,.nbpick .pick.done .pq b{color:#1A0F0E}
+.pick .pb small{font-weight:500;font-size:.8em;opacity:.7;margin-left:4px}
+@keyframes pbpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.nbpick.pulse .pick:not(.done) .pb{animation:pbpulse 1.1s ease-in-out 3}
+.nbpick.pulse .pick:not(.done) .pb+.pb{animation-delay:.15s}
+@media(prefers-reduced-motion:reduce){.nbpick.pulse .pb{animation:none}}
 .nbpick .pbar span:first-child{background:#1A0F0E;color:#F6EFE2}.nbpick .pbar span:last-child{background:rgba(246,239,226,.85);color:#1A0F0E}
 .pick{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 14px 14px calc(4em + 28px);padding-top:10px;border-top:1px dashed var(--line)}
 .pick .pq{border-left:0;padding:0;margin:0 4px 0 0;font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#F2EBDD}
@@ -580,10 +585,10 @@ const mainBout=x=>{const b=((x.card||[]).find(c=>c&&c.b&&c.b.length)||{b:[]}).b[
 const m=String(x.f||"").replace(/^[^:]*(UFC|PFL|ONE|RIZIN|BKFC)[^:]*:\s*/i,"").match(/^(.+?)\s+vs\.?\s+(.+?)(?::|$)/i);return m?[m[1].trim(),"",m[2].trim()]:null};
 const lastName=n=>{const w=String(n).trim().split(/\s+/).pop();return w===w.toUpperCase()&&w.length>2?w[0]+w.slice(1).toLowerCase():w};
 const pickOpen=x=>{const m=mainBout(x);return PAPI&&m&&m[0]&&m[2]&&Date.now()<+new Date(x.utc||x.d+"T12:00:00Z")};
-const pickHtml=x=>{const m=mainBout(x),A=esc(lastName(m[0])),B=esc(lastName(m[2])),mine=myPicks()[x.id],c=PCOUNTS[x.id];
-if(!mine)return `<div class="pick" data-pf="${esc(x.id)}"><p class="pq">Who wins?</p><button type="button" class="pb" data-side="a">${A}</button><button type="button" class="pb" data-side="b">${B}</button><span class="pn">${c&&c.a+c.b>=PMIN?"See what fans picked":"Pick to see the fan split"}</span></div>`;
-const tot=c?c.a+c.b:0,pa=tot?Math.round(100*c.a/tot):50;
-return `<div class="pick done" data-pf="${esc(x.id)}"><p class="pq">Your pick: <b>${mine==="a"?A:B}</b></p>${tot>=PMIN?`<div class="pbar"><span style="width:${Math.max(pa,18)}%"><b>${A}</b> ${pa}%</span><span><b>${B}</b> ${100-pa}%</span></div><p class="pn">${tot.toLocaleString()} fan picks · we'll show if you called it after the fight</p>`:`<p class="pn">Be one of the first: the fan split shows once ${PMIN} fans have picked${tot?` (${tot} so far)`:""}.</p>`}</div>`};
+const pickHtml=x=>{const m=mainBout(x),A=esc(lastName(m[0])),B=esc(lastName(m[2])),rec=r=>r&&/^\d+-\d+/.test(r)?` <small>${esc(r)}</small>`:"",mine=myPicks()[x.id],c=PCOUNTS[x.id],tot=c?c.a+c.b:0;
+if(!mine)return `<div class="pick" data-pf="${esc(x.id)}"><p class="pq">Who wins?</p><button type="button" class="pb" data-side="a">${A}${rec(m[1])}</button><button type="button" class="pb" data-side="b">${B}${rec(m[3])}</button>${tot>=PMIN?`<span class="pn">Join ${tot.toLocaleString()} fans who picked</span>`:""}</div>`;
+const pa=tot?Math.round(100*c.a/tot):50;
+return `<div class="pick done" data-pf="${esc(x.id)}"><p class="pq">Your pick: <b>${mine==="a"?A:B}</b></p>${tot>=PMIN?`<div class="pbar"><span style="width:${Math.max(pa,18)}%"><b>${A}</b> ${pa}%</span><span><b>${B}</b> ${100-pa}%</span></div><p class="pn">${tot.toLocaleString()} fan picks · we'll show if you called it after the fight</p>`:`<p class="pn">Pick saved. The fan split shows closer to fight night.</p>`}</div>`};
 const loadCounts=fids=>{if(!PAPI||!fids.length)return;fetch(`${PAPI}/counts?fids=${fids.map(encodeURIComponent).join(",")}`).then(r=>r.ok?r.json():{}).then(j=>{Object.assign(PCOUNTS,j);fids.forEach(refreshPick)}).catch(()=>{})};
 const refreshPick=fid=>{const x=fights.find(f=>f.id===fid);if(x)document.querySelectorAll(`.pick[data-pf="${CSS.escape(fid)}"]`).forEach(el=>{el.outerHTML=pickHtml(x)})};
 const sendPick=(fid,side)=>{const p=myPicks();p[fid]=side;ls("fw-picks",p);refreshPick(fid);
@@ -619,7 +624,7 @@ const nb=NB,nbT=nb.utc||new Date().toISOString(),mb=((nb.card||[]).find(c=>c&&c.
 const pair=mb&&mb[0]&&mb[2]?[mb[0],mb[2]]:(nb.f.split(":").pop().match(/(.+?)\s+vs\.?\s+(.+)/i)||[]).slice(1);
 document.getElementById("nb-bout").classList.toggle("long",(pair.length===2?last(pair[0])+last(pair[1]):nb.f).length>15);document.getElementById("nb-bout").innerHTML=pair.length===2?`${esc(last(pair[0]))} <span>vs</span> ${esc(last(pair[1]))}`:esc(nb.f);
 const city=(nb.v||"").includes(",")?nb.v.split(",").slice(1).join(",").trim():nb.v;
-document.getElementById("nb-when").textContent=[nb.utc?`${fmt(nb.utc,{weekday:"short"})} ${fmt(nb.utc,{hour:"numeric",minute:"2-digit"})} ${abbr(nb.utc)}`:`${fdate(nb)} · Time TBA`,nb.w&&nb.w!=="TBA"?nb.w:""].filter(Boolean).join(" · ");document.getElementById("nb-more").href=`/fight/${encodeURIComponent(nb.id)}/`;{const el=document.getElementById("nb-pick");if(el&&pickOpen(nb)){el.innerHTML=pickHtml(nb);PWANT.includes(nb.id)||loadCounts([nb.id])}else if(el)el.remove()}void city;
+document.getElementById("nb-when").textContent=[nb.utc?`${fmt(nb.utc,{weekday:"short"})} ${fmt(nb.utc,{hour:"numeric",minute:"2-digit"})} ${abbr(nb.utc)}`:`${fdate(nb)} · Time TBA`,nb.w&&nb.w!=="TBA"?nb.w:""].filter(Boolean).join(" · ");document.getElementById("nb-more").href=`/fight/${encodeURIComponent(nb.id)}/`;{const el=document.getElementById("nb-pick");if(el&&pickOpen(nb)){el.innerHTML=pickHtml(nb);if(!ls("fw-pick-seen")){el.classList.add("pulse");ls("fw-pick-seen",1)}PWANT.includes(nb.id)||loadCounts([nb.id])}else if(el)el.remove()}void city;
 document.getElementById("tzname").textContent=place?abbr(nbT):`${abbr(nbT)} (auto)`;
 tick();
 };
