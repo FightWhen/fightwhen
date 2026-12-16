@@ -2,6 +2,32 @@
  {
   "fid": null,
   "c": "ufc",
+  "mood": "Respect",
+  "h": "Jon Jones Praises Alex Pereira After First Heavyweight Win at UFC 335",
+  "sum": "Bloody Elbow reports that Jon Jones praised Alex Pereira after Pereira's first heavyweight win at UFC 335.",
+  "tags": [
+   "Jon Jones",
+   "Alex Pereira",
+   "UFC 335"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bloody Elbow reports that Jon Jones has praised Alex Pereira following Pereira's first win as a heavyweight at UFC 335.",
+   "Jones's comments describe Pereira in positive terms. The item does not give the opponent, the method of victory or other details of the fight."
+  ],
+  "id": "brief-jon-jones-praises-alex-pereira-after-first-heavyweight-win-a-80d51c",
+  "src": "Bloody Elbow",
+  "url": "https://bloodyelbow.com/2026/12/16/jon-jones-praises-class-example-alex-pereira-in-reaction-to-his-first-heavyweight-win-at-ufc-335/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-16T16:33:12Z"
+ },
+ {
+  "fid": null,
+  "c": "ufc",
   "mood": "Bad blood",
   "h": "Usman Blames Fan Criticism for Oliveira's UFC 335 Approach",
   "sum": "Bloody Elbow reports that Kamaru Usman has linked Charles Oliveira's UFC 335 approach to fan criticism of Usman's BMF title win.",
