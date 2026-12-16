@@ -1,5 +1,32 @@
 [
  {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Bad blood",
+  "h": "Usman Blames Fan Criticism for Oliveira's UFC 335 Approach",
+  "sum": "Bloody Elbow reports that Kamaru Usman has linked Charles Oliveira's UFC 335 approach to fan criticism of Usman's BMF title win.",
+  "tags": [
+   "Kamaru Usman",
+   "Charles Oliveira",
+   "UFC 335",
+   "BMF title"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bloody Elbow reports that Kamaru Usman has blamed fan criticism of his BMF title win for Charles Oliveira's approach at UFC 335.",
+   "The item gives no further detail on Oliveira's approach or on the criticism Usman refers to."
+  ],
+  "id": "brief-usman-blames-fan-criticism-for-oliveiras-ufc-335-approach-060c32",
+  "src": "Bloody Elbow",
+  "url": "https://bloodyelbow.com/2026/12/16/kamaru-usman-blames-charles-oliveiras-ufc-335-approach-on-fan-criticism-of-his-bmf-title-win/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-16T09:35:41Z"
+ },
+ {
   "fid": "2026-12-19-devin-haney-vs-liam-paro",
   "c": "boxing",
   "mood": "Calm before the storm",
