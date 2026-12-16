@@ -367,8 +367,17 @@ a.clip:hover .play{background:var(--red)}
 .hvb{display:block;padding:10px 12px 12px}.hvb b{display:block;font:600 16px Inter,sans-serif}
 .hvb small{display:block;margin-top:3px;color:var(--soft);font-size:13px}.hvb em{display:block;margin-top:6px;font:600 12px Inter,sans-serif;font-style:normal;color:var(--gold,#C9A24A)}
 .hva:hover b{text-decoration:underline}
+/* "Who wins?" inside the Next Big Fight banner */
+.nbpick{flex-basis:100%}
+.nbpick .pick{margin:2px 0 0;padding-top:12px;border-top:1px solid rgba(26,15,14,.25)}
+.nbpick .pick .pq{color:#1A0F0E;font-size:13px}
+.nbpick .pick .pb{background:#1A0F0E;border-color:#1A0F0E;color:#F6EFE2;font-size:15px;padding:8px 22px}
+.nbpick .pick .pb:hover,.nbpick .pick .pb:focus-visible{background:#F6EFE2;color:#1A0F0E}
+.nbpick .pick .pn{color:#1A0F0E;opacity:.75}
+.nbpick .pick.done .pq,.nbpick .pick.done .pq b{color:#1A0F0E}
+.nbpick .pbar span:first-child{background:#1A0F0E;color:#F6EFE2}.nbpick .pbar span:last-child{background:rgba(246,239,226,.85);color:#1A0F0E}
 .pick{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 14px 14px calc(4em + 28px);padding-top:10px;border-top:1px dashed var(--line)}
-.pick .pq{margin:0 4px 0 0;font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#F2EBDD}
+.pick .pq{border-left:0;padding:0;margin:0 4px 0 0;font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#F2EBDD}
 .pick .pb{all:unset;cursor:pointer;padding:7px 16px;border-radius:99px;border:1px solid var(--gold,#C9A24A);color:#F2EBDD;font:600 14px Inter,sans-serif}
 .pick .pb:hover,.pick .pb:focus-visible{background:var(--gold,#C9A24A);color:#0F0E0C}
 .pick .pn{color:var(--soft);font-size:12px;margin:0 0 0 auto}
@@ -417,7 +426,7 @@ a.clip:hover .play{background:var(--red)}
 <button id="tab-hl" role="tab" aria-selected="false" aria-controls="hlsec">Highlights</button>
 </div></nav>
 
-<section data-home class="hero pad" id="top"><div class="wrap"><div class="nextcard slim"><span class="lab">Next big fight</span><h1 class="bout" id="nb-bout">Fury <span>vs</span> Joshua</h1><p class="when" id="nb-when"></p><span class="cd" id="nb-cd" title="Until ringwalks"></span><a class="nbmore" id="nb-more" href="/fight/fj/">Fight details →</a></div></div></section>
+<section data-home class="hero pad" id="top"><div class="wrap"><div class="nextcard slim"><span class="lab">Next big fight</span><h1 class="bout" id="nb-bout">Fury <span>vs</span> Joshua</h1><p class="when" id="nb-when"></p><span class="cd" id="nb-cd" title="Until ringwalks"></span><a class="nbmore" id="nb-more" href="/fight/fj/">Fight details →</a><div id="nb-pick" class="nbpick"></div></div></div></section>
 
 <div data-home class="filters pad"><div class="wrap"><p class="promise">Start times in your time zone, where to watch, and results.</p><div class="pills" id="chips" role="group" aria-label="Choose which sports to show"></div></div></div>
 
@@ -576,7 +585,7 @@ if(!mine)return `<div class="pick" data-pf="${esc(x.id)}"><p class="pq">Who wins
 const tot=c?c.a+c.b:0,pa=tot?Math.round(100*c.a/tot):50;
 return `<div class="pick done" data-pf="${esc(x.id)}"><p class="pq">Your pick: <b>${mine==="a"?A:B}</b></p>${tot>=PMIN?`<div class="pbar"><span style="width:${Math.max(pa,18)}%"><b>${A}</b> ${pa}%</span><span><b>${B}</b> ${100-pa}%</span></div><p class="pn">${tot.toLocaleString()} fan picks · we'll show if you called it after the fight</p>`:`<p class="pn">Be one of the first: the fan split shows once ${PMIN} fans have picked${tot?` (${tot} so far)`:""}.</p>`}</div>`};
 const loadCounts=fids=>{if(!PAPI||!fids.length)return;fetch(`${PAPI}/counts?fids=${fids.map(encodeURIComponent).join(",")}`).then(r=>r.ok?r.json():{}).then(j=>{Object.assign(PCOUNTS,j);fids.forEach(refreshPick)}).catch(()=>{})};
-const refreshPick=fid=>{const el=document.querySelector(`.pick[data-pf="${CSS.escape(fid)}"]`),x=fights.find(f=>f.id===fid);if(el&&x)el.outerHTML=pickHtml(x)};
+const refreshPick=fid=>{const x=fights.find(f=>f.id===fid);if(x)document.querySelectorAll(`.pick[data-pf="${CSS.escape(fid)}"]`).forEach(el=>{el.outerHTML=pickHtml(x)})};
 const sendPick=(fid,side)=>{const p=myPicks();p[fid]=side;ls("fw-picks",p);refreshPick(fid);
 fetch(`${PAPI}/pick`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({fid,side,device:deviceId()})}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.counts){PCOUNTS[fid]=j.counts;refreshPick(fid)}}).catch(()=>{})};
 /* After the fight: did the fan's pick win? (Shown on that fight's result story in the news.) */
@@ -610,7 +619,7 @@ const nb=NB,nbT=nb.utc||new Date().toISOString(),mb=((nb.card||[]).find(c=>c&&c.
 const pair=mb&&mb[0]&&mb[2]?[mb[0],mb[2]]:(nb.f.split(":").pop().match(/(.+?)\s+vs\.?\s+(.+)/i)||[]).slice(1);
 document.getElementById("nb-bout").classList.toggle("long",(pair.length===2?last(pair[0])+last(pair[1]):nb.f).length>15);document.getElementById("nb-bout").innerHTML=pair.length===2?`${esc(last(pair[0]))} <span>vs</span> ${esc(last(pair[1]))}`:esc(nb.f);
 const city=(nb.v||"").includes(",")?nb.v.split(",").slice(1).join(",").trim():nb.v;
-document.getElementById("nb-when").textContent=[nb.utc?`${fmt(nb.utc,{weekday:"short"})} ${fmt(nb.utc,{hour:"numeric",minute:"2-digit"})} ${abbr(nb.utc)}`:`${fdate(nb)} · Time TBA`,nb.w&&nb.w!=="TBA"?nb.w:""].filter(Boolean).join(" · ");document.getElementById("nb-more").href=`/fight/${encodeURIComponent(nb.id)}/`;void city;
+document.getElementById("nb-when").textContent=[nb.utc?`${fmt(nb.utc,{weekday:"short"})} ${fmt(nb.utc,{hour:"numeric",minute:"2-digit"})} ${abbr(nb.utc)}`:`${fdate(nb)} · Time TBA`,nb.w&&nb.w!=="TBA"?nb.w:""].filter(Boolean).join(" · ");document.getElementById("nb-more").href=`/fight/${encodeURIComponent(nb.id)}/`;{const el=document.getElementById("nb-pick");if(el&&pickOpen(nb)){el.innerHTML=pickHtml(nb);PWANT.includes(nb.id)||loadCounts([nb.id])}else if(el)el.remove()}void city;
 document.getElementById("tzname").textContent=place?abbr(nbT):`${abbr(nbT)} (auto)`;
 tick();
 };
@@ -640,6 +649,7 @@ inp.addEventListener("blur",()=>{setTimeout(()=>{if(!box.hidden){inp.value=place
 inp.value=place?place.n:"";
 inp.placeholder=place?"Country, state or city":"Where are you? e.g. IL, UK";
 render();
+document.getElementById("nb-pick")?.addEventListener("click",e=>{const pb=e.target.closest(".pb"),box=pb&&pb.closest(".pick");if(box)sendPick(box.dataset.pf,pb.dataset.side)});
 document.getElementById("rows").addEventListener("click",e=>{const pb=e.target.closest(".pb");if(pb){const box=pb.closest(".pick");if(box)sendPick(box.dataset.pf,pb.dataset.side);return}if(e.target.closest("#pastfold")){showPast=!showPast;render();return}if(e.target.closest("#laterbtn")){showLater=true;render();return}const b=e.target.closest(".rowbtn");if(!b)return;const id=b.dataset.fid,p=document.getElementById("card-"+id),o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));p.hidden=o;if(o)openF.delete(id);else openF.add(id)});
 const sv=document.getElementById("story");
 const openStory=id=>{const i=quotes.findIndex(x=>x.id===id);const x=quotes[i];if(!x){home();return}
