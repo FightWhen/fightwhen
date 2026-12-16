@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-16T17:01:54.273972+00:00",
+ "_last_full_run": "2026-12-16T19:04:39.358120+00:00",
  "wiki-ufc": {
   "fp": "831767ec4db3da09",
   "events": [
@@ -191,7 +191,7 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "ufc": {
-  "fp": "a5680267505f4852",
+  "fp": "1f83bb7d98e51e54",
   "events": [
    {
     "name": "Rodriguez vs Garcia",
@@ -233,7 +233,7 @@
     "name": "Van vs Kape",
     "date": "2027-01-30",
     "start_utc": "2027-01-31T01:00:00Z",
-    "venue": "Scotiabank Arena, Toronto ON, Canada",
+    "venue": "Scotiabank Arena, Toronto ON",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
@@ -251,7 +251,7 @@
     "name": "Salkilld vs Saint Denis",
     "date": "2027-02-06",
     "start_utc": "2027-02-07T01:00:00Z",
-    "venue": "Afterpay Arena, Sydney Olympic Park NSW, Australia",
+    "venue": "Afterpay Arena, Sydney Olympic Park NSW",
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
@@ -284,7 +284,7 @@
     "c": "ufc"
    },
    {
-    "name": "Strickland vs Imavov",
+    "name": "Strickland vs Imavov 2",
     "date": "2027-02-20",
     "start_utc": "2027-02-21T01:00:00Z",
     "venue": "Kia Center, Orlando, FL",
@@ -324,7 +324,7 @@
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-16T17:01:54.273972+00:00"
+  "checked": "2026-12-16T19:04:39.358120+00:00"
  },
  "pfl": {
   "fp": "40e9aee1ca3dc2a1",
@@ -410,7 +410,7 @@
   "checked": "2026-12-15T19:51:22.712791+00:00"
  },
  "matchroom": {
-  "fp": "72c483de86036651",
+  "fp": "ef8a31ea70299605",
   "events": [
    {
     "name": "Miller VS Yoka",
@@ -449,7 +449,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-16T17:01:54.273972+00:00"
+  "checked": "2026-12-16T19:04:39.358120+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -457,20 +457,31 @@
   "checked": "2026-12-13T21:24:14.226520+00:00"
  },
  "goldenboy": {
-  "fp": "d81bd3d977967175",
+  "fp": "94af0ecf567b87c0",
   "events": [
    {
-    "name": "Golden Boy Promotions Presents: Barboza vs. Duarte",
+    "name": "Barboza vs. Duarte",
     "date": "2027-01-23",
     "start_utc": null,
     "venue": "Honda Center, Anaheim, CA",
     "broadcaster": "DAZN",
     "price": null,
     "status": "scheduled",
+    "bouts": [],
+    "c": "boxing"
+   },
+   {
+    "name": "Ryan Garcia vs. Teofimo Lopez",
+    "date": "2027-02-06",
+    "start_utc": null,
+    "venue": "MGM Grand Arena, Las Vegas, NV",
+    "broadcaster": "DAZN",
+    "price": null,
+    "status": "scheduled",
     "bouts": [
      {
-      "a": "Barboza",
-      "b": "Duarte",
+      "a": "Ryan Garcia",
+      "b": "Teofimo Lopez",
       "weight": null,
       "title": false
      }
@@ -478,7 +489,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-11-28T04:47:48.187159+00:00"
+  "checked": "2026-12-16T19:04:39.358120+00:00"
  },
  "queensberry": {
   "fp": "eff48a4d5da0ec14",
