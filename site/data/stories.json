@@ -2,6 +2,90 @@
  {
   "fid": null,
   "c": "ufc",
+  "mood": "Hype",
+  "h": "UFC Returns to London With Fight Night on March 20",
+  "sum": "MMA Fighting reports the UFC will hold a Fight Night event at London's O2 Arena on March 20, with no bouts announced yet.",
+  "tags": [
+   "UFC",
+   "UFC London",
+   "O2 Arena",
+   "Movsar Evloev",
+   "Lerone Murphy",
+   "Alexander Volkanovski"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "MMA Fighting reports that the UFC has announced a return to London for a Fight Night event on March 20 at the O2 Arena.",
+   "The item says the 2027 card will be the third straight year the promotion has held a March event in London, and the 18th UFC trip to the English capital overall. No fights have been announced for the event so far.",
+   "The item recalls the 2026 London main event, a featherweight bout in which Movsar Evloev won a majority decision over Lerone Murphy. Evloev later lost a title fight to Alexander Volkanovski by TKO. The 2025 headliner saw Sean Brady submit Leon Edwards with a guillotine choke in round four."
+  ],
+  "id": "brief-ufc-returns-to-london-with-fight-night-on-march-20-e7b72c",
+  "src": "MMA Fighting",
+  "url": "https://www.mmafighting.com/ufc/526730/ufc-returns-to-london-for-fight-night-event-in-march",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-16T18:55:23Z"
+ },
+ {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Result",
+  "h": "Jacqueline Cavalcanti Avoids Injury After UFC 335 Loss",
+  "sum": "MMA Fighting reports that Jacqueline Cavalcanti's arm tests after her UFC 335 loss showed no fracture or tear.",
+  "tags": [
+   "Jacqueline Cavalcanti",
+   "Michelle Montague",
+   "Kayla Harrison",
+   "UFC 335"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "MMA Fighting reports that Jacqueline Cavalcanti left UFC 335 fearing a broken arm or torn ligament after losing to Michelle Montague by kimura on Dec. 12. Further exams found no damage to her right arm.",
+   "Cavalcanti said test results came back Tuesday night after a Monday doctor appointment in Las Vegas. She expects to return to training next week, still without using her right arm.",
+   "She also criticized Michelle Montague and teammate Kayla Harrison on social media for mocking her injury during the UFC 335 broadcast. Harrison has denied that either fighter takes joy in another's pain."
+  ],
+  "id": "brief-jacqueline-cavalcanti-avoids-injury-after-ufc-335-loss-de01a4",
+  "src": "MMA Fighting",
+  "url": "https://www.mmafighting.com/ufc/526700/jacqueline-cavalcanti-avoids-injury-in-ufc-335-loss-blasts-kayla-harrison-michelle-montague-for-absolutely-ridiculous-post-fight-mocking",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-16T18:55:23Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Card change",
+  "h": "Harry Powell vs Jake Goodwin Added to Dubois-Parker Undercard",
+  "sum": "Fight Magazine reports that Harry Powell vs Jake Goodwin has been added to the Dubois-Parker undercard.",
+  "tags": [
+   "Harry Powell",
+   "Jake Goodwin",
+   "Dubois-Parker"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Fight Magazine reports that Harry Powell vs Jake Goodwin has been added to the Dubois-Parker undercard.",
+   "The item does not give further details about the bout, such as date, venue or weight classes."
+  ],
+  "id": "brief-harry-powell-vs-jake-goodwin-added-to-dubois-parker-undercar-19427d",
+  "src": "Fight Magazine",
+  "url": "https://www.fightmag.com/harry-powell-vs-jake-goodwin-added-to-dubois-parker-undercard/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-16T18:55:23Z"
+ },
+ {
+  "fid": null,
+  "c": "ufc",
   "mood": "Respect",
   "h": "Jon Jones Praises Alex Pereira After First Heavyweight Win at UFC 335",
   "sum": "Bloody Elbow reports that Jon Jones praised Alex Pereira after Pereira's first heavyweight win at UFC 335.",
