@@ -1,13 +1,24 @@
 {
- "_last_full_run": "2026-12-16T13:23:12.162884+00:00",
+ "_last_full_run": "2026-12-16T15:07:38.090989+00:00",
  "wiki-ufc": {
-  "fp": "63d5ab4969f77442",
+  "fp": "6fe8625d3c800018",
   "events": [
    {
-    "name": "UFC Fight Night 302",
+    "name": "UFC Fight Night 303",
     "date": "2027-03-28",
     "start_utc": null,
     "venue": "IG Arena, Nagoya, Japan",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "ufc"
+   },
+   {
+    "name": "UFC Fight Night 302",
+    "date": "2027-03-20",
+    "start_utc": null,
+    "venue": "The O2 Arena, London, England",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -44,14 +55,7 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Strickland",
-      "b": "Imavov",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "ufc"
    },
    {
@@ -62,14 +66,7 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Pyfer",
-      "b": "Nickal",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "ufc"
    },
    {
@@ -80,14 +77,7 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Salkilld",
-      "b": "Saint Denis",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "ufc"
    },
    {
@@ -98,14 +88,7 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Van",
-      "b": "Kape",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "ufc"
    },
    {
@@ -116,14 +99,7 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Bonfim",
-      "b": "Brady",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "ufc"
    },
    {
@@ -134,18 +110,11 @@
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Rodríguez",
-      "b": "Garcia",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-15T00:32:55.058341+00:00"
+  "checked": "2026-12-16T15:07:38.090989+00:00"
  },
  "wiki-bkfc-year": {
   "fp": "84b521c49c790a77",
@@ -388,7 +357,7 @@
   "checked": "2026-12-15T19:51:22.712791+00:00"
  },
  "matchroom": {
-  "fp": "db4f827f3bbe0132",
+  "fp": "494f8cc0bd51d75c",
   "events": [
    {
     "name": "Miller VS Yoka",
@@ -427,7 +396,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-16T13:23:12.162884+00:00"
+  "checked": "2026-12-16T15:07:38.090989+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
