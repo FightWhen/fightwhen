@@ -1,7 +1,7 @@
 {
- "_last_full_run": "2026-12-16T15:07:38.090989+00:00",
+ "_last_full_run": "2026-12-16T17:01:54.273972+00:00",
  "wiki-ufc": {
-  "fp": "6fe8625d3c800018",
+  "fp": "831767ec4db3da09",
   "events": [
    {
     "name": "UFC Fight Night 303",
@@ -19,6 +19,17 @@
     "date": "2027-03-20",
     "start_utc": null,
     "venue": "The O2 Arena, London, England",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "ufc"
+   },
+   {
+    "name": "UFC 338",
+    "date": "2027-03-13",
+    "start_utc": null,
+    "venue": "Honda Center, Anaheim, California, U.S.",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -114,7 +125,7 @@
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-16T15:07:38.090989+00:00"
+  "checked": "2026-12-16T17:01:54.273972+00:00"
  },
  "wiki-bkfc-year": {
   "fp": "84b521c49c790a77",
@@ -180,7 +191,7 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "ufc": {
-  "fp": "af8177a0580bc460",
+  "fp": "a5680267505f4852",
   "events": [
    {
     "name": "Rodriguez vs Garcia",
@@ -190,7 +201,14 @@
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Rodriguez",
+      "b": "Garcia",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -201,7 +219,14 @@
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Brady",
+      "b": "Bonfim",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -212,7 +237,14 @@
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Van",
+      "b": "Kape",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -223,7 +255,14 @@
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Salkilld",
+      "b": "Saint Denis",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -234,7 +273,14 @@
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Pyfer",
+      "b": "Nickal",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -245,7 +291,14 @@
     "broadcaster": "Paramount+",
     "price": null,
     "status": "scheduled",
-    "bouts": [],
+    "bouts": [
+     {
+      "a": "Strickland",
+      "b": "Imavov",
+      "weight": null,
+      "title": false
+     }
+    ],
     "c": "ufc"
    },
    {
@@ -262,7 +315,7 @@
    {
     "name": "TBD vs TBD",
     "date": "2027-03-06",
-    "start_utc": null,
+    "start_utc": "2027-03-07T01:00:00Z",
     "venue": "Meta APEX, Las Vegas, NV",
     "broadcaster": null,
     "price": null,
@@ -271,7 +324,7 @@
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-13T19:39:04.307876+00:00"
+  "checked": "2026-12-16T17:01:54.273972+00:00"
  },
  "pfl": {
   "fp": "40e9aee1ca3dc2a1",
@@ -357,7 +410,7 @@
   "checked": "2026-12-15T19:51:22.712791+00:00"
  },
  "matchroom": {
-  "fp": "494f8cc0bd51d75c",
+  "fp": "72c483de86036651",
   "events": [
    {
     "name": "Miller VS Yoka",
@@ -396,7 +449,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-16T15:07:38.090989+00:00"
+  "checked": "2026-12-16T17:01:54.273972+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -746,7 +799,7 @@
   "checked": "2026-11-29T03:12:04.654226+00:00"
  },
  "mvp": {
-  "fp": "9f4dad8b323bc71d",
+  "fp": "75fc8c5e1f91f505",
   "events": [
    {
     "name": "Paul vs. Doumbé",
@@ -785,6 +838,24 @@
     "c": "boxing"
    },
    {
+    "name": "MVPW 08 - Jones vs Hermans",
+    "date": "2027-02-05",
+    "start_utc": null,
+    "venue": "AVA Amphitheater at Casino del Sol, Tucson, AZ",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [
+     {
+      "a": "Jones",
+      "b": "Hermans",
+      "weight": null,
+      "title": false
+     }
+    ],
+    "c": "boxing"
+   },
+   {
     "name": "MVPW 09 - Dubois vs Han",
     "date": "2027-02-20",
     "start_utc": null,
@@ -803,7 +874,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-08T16:30:05.586392+00:00"
+  "checked": "2026-12-16T17:01:54.273972+00:00"
  },
  "boxxer": {
   "fp": "54957d26944a9ae5",
