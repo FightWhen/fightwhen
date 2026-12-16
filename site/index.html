@@ -466,7 +466,7 @@ const cats=[
 const load=p=>fetch(p,{cache:"no-store"}).then(r=>r.json());
 const [fights,quotes,bars,ranks,hls,papi]=await Promise.all([load("data/fights.json"),load("data/stories.json"),load("data/bars.json").catch(()=>[]),load("data/poster.json").catch(()=>({})),load("data/highlights.json").catch(()=>({items:[]})),load("data/picks_api.json").catch(()=>({}))]);
 /* The poster: a pinned fight if set, else the biggest boxing/UFC fight in the next 7 days, or the biggest coming up if nothing that week is big. Scores (belts + stage) come from agent/poster.py. */
-const pickNb=()=>{const P=ranks||{},sc=Object.fromEntries((P.ranks||[]).map(r=>[r.id,r.s])),st=x=>+new Date(x.utc||x.d+"T23:59:59Z"),now=Date.now(),alive=x=>st(x)>now-6*36e5;const pin=fights.find(x=>x.id===P.pin&&alive(x));if(pin)return pin;const up=fights.filter(x=>sc[x.id]!=null&&alive(x));if(!up.length)return fights.find(x=>x.big)||fights[0];const wk=up.filter(x=>st(x)<=now+7*864e5),pool=wk.length&&Math.max(...wk.map(x=>sc[x.id]))>=(P.big||5)?wk:up;return pool.reduce((a,x)=>sc[x.id]>sc[a.id]||(sc[x.id]===sc[a.id]&&st(x)<st(a))?x:a)};
+const pickNb=()=>{const P=ranks||{},sc=Object.fromEntries((P.ranks||[]).map(r=>[r.id,r.s])),st=x=>+new Date(x.utc||x.d+"T23:59:59Z"),now=Date.now(),alive=x=>st(x)>now-6*36e5;const pin=fights.find(x=>x.id===P.pin&&alive(x));if(pin)return pin;const up=fights.filter(x=>sc[x.id]!=null&&alive(x));if(!up.length)return fights.find(x=>x.big)||fights[0];const soon=up.filter(x=>st(x)<=now+(P.window||14)*864e5),pool=soon.length?soon:up;return pool.reduce((a,x)=>sc[x.id]>sc[a.id]||(sc[x.id]===sc[a.id]&&st(x)<st(a))?x:a)};
 const NB=pickNb();
 /* Color strip on schedule cards: red = big fight (poster score 7+ or the poster fight), gold = other title fights. */
 const SC=Object.fromEntries(((ranks||{}).ranks||[]).map(r=>[r.id,r.s])),TITLE_RX=/\b(WBA|WBC|IBF|WBO|title|unification|championship)\b/i;
@@ -567,8 +567,9 @@ const PAPI=(papi&&typeof papi.api==="string"&&/^https:\/\/[\w.-]+$/.test(papi.ap
 const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||"null");localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
 const myPicks=()=>ls("fw-picks")||{};
 const deviceId=()=>{let d=ls("fw-dev");if(!d){d=(crypto.randomUUID?crypto.randomUUID():String(Math.random()).slice(2)+Date.now()).replace(/[^\w-]/g,"");ls("fw-dev",d)}return d};
-const mainBout=x=>((x.card||[]).find(c=>c&&c.b&&c.b.length)||{b:[]}).b[0];
-const lastName=n=>String(n).trim().split(/\s+/).pop();
+const mainBout=x=>{const b=((x.card||[]).find(c=>c&&c.b&&c.b.length)||{b:[]}).b[0];if(b)return b;
+const m=String(x.f||"").replace(/^[^:]*(UFC|PFL|ONE|RIZIN|BKFC)[^:]*:\s*/i,"").match(/^(.+?)\s+vs\.?\s+(.+?)(?::|$)/i);return m?[m[1].trim(),"",m[2].trim()]:null};
+const lastName=n=>{const w=String(n).trim().split(/\s+/).pop();return w===w.toUpperCase()&&w.length>2?w[0]+w.slice(1).toLowerCase():w};
 const pickOpen=x=>{const m=mainBout(x);return PAPI&&m&&m[0]&&m[2]&&Date.now()<+new Date(x.utc||x.d+"T12:00:00Z")};
 const pickHtml=x=>{const m=mainBout(x),A=esc(lastName(m[0])),B=esc(lastName(m[2])),mine=myPicks()[x.id],c=PCOUNTS[x.id];
 if(!mine)return `<div class="pick" data-pf="${esc(x.id)}"><p class="pq">Who wins?</p><button type="button" class="pb" data-side="a">${A}</button><button type="button" class="pb" data-side="b">${B}</button><span class="pn">${c&&c.a+c.b>=PMIN?"See what fans picked":"Pick to see the fan split"}</span></div>`;
@@ -583,7 +584,7 @@ const calledIt=fid=>{const p=myPicks()[fid],x=fights.find(f=>f.id===fid),m=x&&ma
 let PWANT=[];
 const schedRows=(L,now)=>{PWANT=[];const toSun=(7-now.getDay())%7,grp=d=>d<=toSun?"This week":d<=toSun+7?"Next week":"Coming up";let g="";
 return L.map(x=>{const d=dayDiff(x,now),G=grp(d),h=G!==g?`<li class="grp">${G}</li>`:"";g=G;
-const ph=d>=0&&d<=14&&pickOpen(x)?pickHtml(x):"";if(ph)PWANT.push(x.id);
+const ph=pickOpen(x)?pickHtml(x):"";if(ph)PWANT.push(x.id);
 return h+rowHtml(x).replace('</button><div class="fcard"','</button>'+ph+'<div class="fcard"').replace('<p class="fight">',`<p class="rel${d<=0?" now":d===1?" soon":""}">${relLabel(d,x)}</p><p class="fight">`)}).join("")};
 const render=()=>{
 const now=new Date();
