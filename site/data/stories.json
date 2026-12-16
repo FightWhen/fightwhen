@@ -1,5 +1,30 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Naoya Inoue-Bruce Carrington Set for March 9 at Tokyo Dome",
+  "sum": "Naoya Inoue and Bruce Carrington are set to fight on March 9 at Tokyo Dome, according to BoxingScene.",
+  "tags": [
+   "Naoya Inoue",
+   "Bruce Carrington"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that Naoya Inoue and Bruce Carrington are set to fight on March 9 at Tokyo Dome.",
+   "The item available gives no further details about the bout, so this brief covers only the date and venue named in the report."
+  ],
+  "id": "brief-naoya-inoue-bruce-carrington-set-for-march-9-at-tokyo-dome-0832b8",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/naoya-inoue-bruce-carrington-set-for-march-9-at-tokyo-dome",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-16T00:36:57Z"
+ },
+ {
   "fid": "2027-02-06-moses-itauma-arslanbek-makhmudov",
   "c": "boxing",
   "mood": "Hype",
