@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-17T21:55:23.766099+00:00",
+ "_last_full_run": "2026-12-17T22:51:30.606227+00:00",
  "wiki-ufc": {
   "fp": "831767ec4db3da09",
   "events": [
@@ -599,13 +599,13 @@
   "checked": "2026-12-17T19:08:05.683498+00:00"
  },
  "matchroom": {
-  "fp": "2410b0fa6d03d861",
+  "fp": "0adb4bbed7db8bb8",
   "events": [
    {
     "name": "Miller VS Yoka",
     "date": "2026-12-20",
     "start_utc": null,
-    "venue": "StateHouse Forecourt (Opposite Conference Centre), Accra, Ghana",
+    "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -638,7 +638,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-17T21:55:23.766099+00:00"
+  "checked": "2026-12-17T22:51:30.606227+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
