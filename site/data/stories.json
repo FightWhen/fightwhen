@@ -1,5 +1,63 @@
 [
  {
+  "fid": "2026-12-24-jake-paul-vs-cedric-doumbe",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Paul vs Doumbé",
+  "sum": "Jake Paul and Cédric Doumbé headline Thursday, December 24. Times, card and where to watch.",
+  "tags": [
+   "Jake Paul",
+   "Cédric Doumbé"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "JAKE PAUL VS CÉDRIC DOUMBÉ",
+  "body": [
+   "Jake Paul (12-2) and Cédric Doumbé (1-0) meet on Thursday, December 24 at Coca-Cola Arena, Dubai.",
+   "The bout: Cruiserweight.",
+   "Open the fight card below for the start time where you are."
+  ],
+  "id": "preview-2026-12-24-jake-paul-vs-cedric-doumbe",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2026-12-17T00:13:29Z"
+ },
+ {
+  "fid": null,
+  "c": "misfits",
+  "mood": "Hype",
+  "h": "This Weekend's Fights: Haney-Paro, DeMoor-Arlovski, Cacace-Ball",
+  "sum": "6 cards from Friday to Sunday, with times and where to watch.",
+  "tags": [
+   "Chase DeMoor",
+   "Kade Ruotolo",
+   "Devin Haney",
+   "Anthony Cacace",
+   "Jarrell Miller"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "THIS WEEKEND",
+  "body": [
+   "Every card this weekend, in order. Open any fight for start times in your time zone.",
+   "Friday: Chase DeMoor vs Andrei Arlovski (Misfits on DAZN).",
+   "Friday: ONE Fight Night 50: Kade Ruotolo vs Ok Rae Yoon (ONE on Prime Video).",
+   "Saturday: Devin Haney vs Liam Paro (Boxing on DAZN PPV).",
+   "Saturday: Anthony Cacace vs Nick Ball: Weight For It (Boxing).",
+   "Saturday: PFL Lyon (PFL on ESPN+). Plus 1 more on the schedule."
+  ],
+  "id": "weekend-2026-12-18",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "roundup",
+  "published": "2026-12-17T00:13:29Z"
+ },
+ {
   "fid": null,
   "c": "ufc",
   "mood": "Hype",
