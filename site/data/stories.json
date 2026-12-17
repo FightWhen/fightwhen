@@ -1,6 +1,31 @@
 [
  {
   "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Martin Bakole Signs Multi-Fight Deal With Zuffa Boxing",
+  "sum": "BoxingScene reports that Martin Bakole has signed a multi-fight deal with Zuffa Boxing.",
+  "tags": [
+   "Martin Bakole",
+   "Zuffa Boxing"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that Martin Bakole has signed a multi-fight deal with Zuffa Boxing.",
+   "The report does not give the terms of the agreement or any fight dates."
+  ],
+  "id": "brief-martin-bakole-signs-multi-fight-deal-with-zuffa-boxing-bd1c1a",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/martin-bakole-signs-multi-fight-deal-with-zuffa-boxing",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-17T18:55:27Z"
+ },
+ {
+  "fid": null,
   "c": "ufc",
   "mood": "Card change",
   "h": "Overeem vs. Manuwa Is Off Jake Paul's Fight Card",
