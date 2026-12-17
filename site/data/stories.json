@@ -1,5 +1,32 @@
 [
  {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Bad blood",
+  "h": "Roy Jones Jr. Criticizes Diego Lopes' UFC 335 KO Finish",
+  "sum": "Bloody Elbow reports that Roy Jones Jr. has criticized the finish of Diego Lopes' KO win at UFC 335.",
+  "tags": [
+   "Roy Jones Jr.",
+   "Diego Lopes",
+   "UFC 335"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bloody Elbow reports that boxing legend Roy Jones Jr. has criticized how Diego Lopes' knockout win at UFC 335 ended.",
+   "The headline frames Jones's reaction as a question, asking whether the finish was acceptable.",
+   "The item is brief and does not describe the finish in detail or give further remarks from Jones."
+  ],
+  "id": "brief-roy-jones-jr-criticizes-diego-lopes-ufc-335-ko-finish-1a66f1",
+  "src": "Bloody Elbow",
+  "url": "https://bloodyelbow.com/2026/12/16/boxing-legend-roy-jones-jr-criticizes-the-finish-of-diego-lopes-ufc-335-ko-win-thats-okay/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-17T01:20:51Z"
+ },
+ {
   "fid": "2026-12-24-jake-paul-vs-cedric-doumbe",
   "c": "boxing",
   "mood": "Calm before the storm",
