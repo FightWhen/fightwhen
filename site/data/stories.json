@@ -1,6 +1,32 @@
 [
  {
   "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Inoue to Face Carrington Live on Netflix from Tokyo in March",
+  "sum": "Inoue is set to face Carrington, with the fight streaming live on Netflix from Tokyo in March.",
+  "tags": [
+   "Inoue",
+   "Carrington",
+   "Netflix"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Fight Magazine reports that Inoue will face Carrington live on Netflix from Tokyo in March.",
+   "The item gives no further details on the date, card or weight class."
+  ],
+  "id": "brief-inoue-to-face-carrington-live-on-netflix-from-tokyo-in-march-185391",
+  "src": "Fight Magazine",
+  "url": "https://www.fightmag.com/inoue-to-face-carrington-live-on-netflix-from-tokyo-in-march/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-17T08:43:11Z"
+ },
+ {
+  "fid": null,
   "c": "ufc",
   "mood": "Bad blood",
   "h": "Roy Jones Jr. Criticizes Diego Lopes' UFC 335 KO Finish",
