@@ -1,6 +1,33 @@
 [
  {
   "fid": null,
+  "c": "ufc",
+  "mood": "Result",
+  "h": "Topuria Says He Was Throwing Punches Blind in Gaethje Loss",
+  "sum": "MMA Fighting reports that Ilia Topuria says he could not see well during his UFC White House loss to Justin Gaethje.",
+  "tags": [
+   "Ilia Topuria",
+   "Justin Gaethje",
+   "UFC White House"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "MMA Fighting reports that Ilia Topuria is still struggling to accept how he lost to Justin Gaethje at UFC White House. He said he was throwing punches blind during the fight.",
+   "Gaethje won by knockout when Topuria's corner stopped the bout at the end of Round 4 because of accumulated injuries. Topuria's team later said he had suffered multiple facial fractures. Before this fight, Topuria had not lost.",
+   "Topuria made the comments at a live conference in Miami hosted by American Business Forum. He described his training camp as the best he had ever had, but said the fight ended worse than ever."
+  ],
+  "id": "brief-topuria-says-he-was-throwing-punches-blind-in-gaethje-loss-0c3080",
+  "src": "MMA Fighting",
+  "url": "https://www.mmafighting.com/ufc/526810/ilia-topuria-admits-he-was-throwing-punches-blind-during-ufc-white-house-loss-to-justin-gaethje",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-17T23:34:32Z"
+ },
+ {
+  "fid": null,
   "c": "boxing",
   "mood": "Hype",
   "h": "Martin Bakole Signs Multi-Fight Deal With Zuffa Boxing",
