@@ -1835,5 +1835,39 @@
    "Wikidata",
    "Wikipedia: Arslanbek Makhmudov"
   ]
+ },
+ "devin-haney": {
+  "v": 2,
+  "checked": "2026-12-16",
+  "values": {
+   "reach_in": 72.0,
+   "stance": "Orthodox",
+   "country": "USA"
+  },
+  "conflicts": [
+   "dob: 1997-11-17 (Wikidata), 1998-11-17 (Wikipedia: Devin Haney)",
+   "height: 69.0 (Wikidata), 68.0 (Wikipedia: Devin Haney)"
+  ],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Devin Haney"
+  ]
+ },
+ "liam-paro": {
+  "v": 2,
+  "checked": "2026-12-16",
+  "values": {
+   "dob": "1996-04-16",
+   "height_in": 68.5,
+   "reach_in": 71.0,
+   "stance": "Southpaw",
+   "country": "AUS",
+   "record": "28-1"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Liam Paro"
+  ]
  }
 }
