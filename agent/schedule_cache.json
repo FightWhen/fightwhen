@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-17T17:00:26.510370+00:00",
+ "_last_full_run": "2026-12-17T17:54:36.910536+00:00",
  "wiki-ufc": {
   "fp": "831767ec4db3da09",
   "events": [
@@ -410,10 +410,10 @@
   "checked": "2026-12-16T21:57:28.958095+00:00"
  },
  "matchroom": {
-  "fp": "3be043541016d714",
+  "fp": "ef8a31ea70299605",
   "events": [
    {
-    "name": "Miller VS Yoka",
+    "name": "Miller vs Yoka",
     "date": "2026-12-20",
     "start_utc": null,
     "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
@@ -431,7 +431,7 @@
     "c": "boxing"
    },
    {
-    "name": "Ennis VS Kelly",
+    "name": "Ennis vs Kelly",
     "date": "2027-02-27",
     "start_utc": null,
     "venue": "State Farm Arena, Atlanta, Georgia, USA",
@@ -449,7 +449,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-17T15:03:53.714629+00:00"
+  "checked": "2026-12-17T17:54:36.910536+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -656,14 +656,14 @@
   "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "zuffa": {
-  "fp": "54adecb42c8b86d8",
+  "fp": "312ac62aa4f443ab",
   "events": [],
-  "checked": "2026-12-15T19:51:22.712791+00:00"
+  "checked": "2026-12-17T17:54:36.910536+00:00"
  },
  "iba": {
-  "fp": "58e3143954137a55",
+  "fp": "ec31caf342926547",
   "events": [],
-  "checked": "2026-12-17T15:03:53.714629+00:00"
+  "checked": "2026-12-17T17:54:36.910536+00:00"
  },
  "card:Zuffa Boxing": {
   "fp": "0809bf6763ae9d1a",
