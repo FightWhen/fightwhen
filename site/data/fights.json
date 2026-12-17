@@ -2126,6 +2126,31 @@
   ]
  },
  {
+  "id": "2027-02-05-jones-hermans",
+  "c": "boxing",
+  "d": "2027-02-05",
+  "day": "Fri",
+  "f": "MVPW 08 - Jones vs Hermans",
+  "t": "",
+  "v": "AVA Amphitheater at Casino del Sol, Tucson, AZ",
+  "w": "TBA",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "Jones",
+      "",
+      "Hermans",
+      "",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "2027-02-06-salkilld-saint-denis",
   "c": "ufc",
   "d": "2027-02-06",
@@ -2191,6 +2216,31 @@
         ]
        }
       }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-02-06-ryan-garcia-teofimo-lopez",
+  "c": "boxing",
+  "d": "2027-02-06",
+  "day": "Sat",
+  "f": "Ryan Garcia vs. Teofimo Lopez",
+  "t": "",
+  "v": "MGM Grand Arena, Las Vegas, NV",
+  "w": "DAZN",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "Ryan Garcia",
+      "",
+      "Teofimo Lopez",
+      "",
+      ""
      ]
     ]
    }
