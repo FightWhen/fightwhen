@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:30:11.427987Z",
+ "updated": "2026-12-17T15:20:25.849989Z",
  "full": "2026-12-17T12:39:46.022372Z",
  "items": [
   {
@@ -27,18 +27,6 @@
    "posted": "2026-12-13T12:43:10Z"
   },
   {
-   "fid": "",
-   "a": "Jermell Charlo",
-   "b": "Brock Jarvis",
-   "c": "boxing",
-   "d": "2026-12-13",
-   "res": null,
-   "vid": "tXWRuwzh37k",
-   "title": "HIGHLIGHTS | Jermell Charlo vs. Brock Jarvis",
-   "channel": "DAZN Boxing",
-   "posted": "2026-12-13T06:39:22Z"
-  },
-  {
    "fid": "2026-12-13-erislandy-lara-vs-tim-tszyu",
    "a": "Erislandy Lara",
    "b": "Tim Tszyu",
@@ -64,6 +52,18 @@
   },
   {
    "fid": "",
+   "a": "Jermell Charlo",
+   "b": "Brock Jarvis",
+   "c": "boxing",
+   "d": "2026-12-12",
+   "res": null,
+   "vid": "1RtvAZQa2pU",
+   "title": "PBC Fight Highlights: Jermell Charlo vs Brock Jarvis | December 12, 2026",
+   "channel": "Premier Boxing Champions",
+   "posted": "2026-12-13T05:06:43Z"
+  },
+  {
+   "fid": "",
    "a": "Callum Peters",
    "b": "Winston Hill",
    "c": "boxing",
@@ -85,18 +85,6 @@
    "title": "PBC Fight Highlights: Kirra Ruston vs Sanderson Diaz | December 12, 2026",
    "channel": "Premier Boxing Champions",
    "posted": "2026-12-13T05:00:00Z"
-  },
-  {
-   "fid": "",
-   "a": "Alex Pereira",
-   "b": "Sergei Pavlovich",
-   "c": "ufc",
-   "d": "2026-12-12",
-   "res": null,
-   "vid": "se0O4txrJ2I",
-   "title": "INSANE KO 🤯 | Alex Pereira vs. Sergei Pavlovich | UFC 335 Mini Fight Highlights",
-   "channel": "UFC on Paramount+",
-   "posted": "2026-12-13T04:47:46Z"
   },
   {
    "fid": "2026-12-12-soro-liddard",
