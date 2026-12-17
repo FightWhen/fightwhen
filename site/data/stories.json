@@ -1,6 +1,32 @@
 [
  {
   "fid": null,
+  "c": "ufc",
+  "mood": "Card change",
+  "h": "Overeem vs. Manuwa Is Off Jake Paul's Fight Card",
+  "sum": "Bloody Elbow reports that Alistair Overeem vs. Jimi Manuwa has been removed from Jake Paul's fight card.",
+  "tags": [
+   "Alistair Overeem",
+   "Jimi Manuwa",
+   "Jake Paul"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bloody Elbow reports that the fight between Alistair Overeem and Jimi Manuwa is no longer on Jake Paul's fight card.",
+   "The item does not give a reason for the change or name a replacement bout."
+  ],
+  "id": "brief-overeem-vs-manuwa-is-off-jake-pauls-fight-card-0a3e88",
+  "src": "Bloody Elbow",
+  "url": "https://bloodyelbow.com/2026/12/17/alistair-overeem-vs-jimi-manuwa-is-off-jake-pauls-fight-card/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-17T16:08:00Z"
+ },
+ {
+  "fid": null,
   "c": "boxing",
   "mood": "Hype",
   "h": "Inoue to Face Carrington Live on Netflix from Tokyo in March",
