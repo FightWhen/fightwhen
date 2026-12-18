@@ -1957,6 +1957,31 @@
   ]
  },
  {
+  "id": "2027-01-30-delgado-biyarslanov",
+  "c": "boxing",
+  "d": "2027-01-30",
+  "day": "Sat",
+  "f": "Delgado vs Biyarslanov",
+  "t": "",
+  "v": "BleauLive Theater, Las Vegas, Nevada",
+  "w": "DAZN",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "Delgado",
+      "",
+      "Biyarslanov",
+      "",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "2027-02-05-evgenii-kurdanov-robbie-peralta",
   "c": "bkfc",
   "d": "2027-02-05",
