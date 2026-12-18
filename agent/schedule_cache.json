@@ -1,13 +1,13 @@
 {
- "_last_full_run": "2026-12-18T03:03:51.310305+00:00",
+ "_last_full_run": "2026-12-18T04:07:00.326091+00:00",
  "wiki-ufc": {
-  "fp": "831767ec4db3da09",
+  "fp": "7bb82ab7d7e2262d",
   "events": [
    {
-    "name": "UFC Fight Night 303",
-    "date": "2027-03-28",
+    "name": "UFC Fight Night: Rodríguez vs. Garcia",
+    "date": "2027-01-16",
     "start_utc": null,
-    "venue": "IG Arena, Nagoya, Japan",
+    "venue": "American Airlines Center, Dallas, Texas, U.S.",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -15,76 +15,10 @@
     "c": "ufc"
    },
    {
-    "name": "UFC Fight Night 302",
-    "date": "2027-03-20",
-    "start_utc": null,
-    "venue": "The O2 Arena, London, England",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "ufc"
-   },
-   {
-    "name": "UFC 338",
-    "date": "2027-03-13",
-    "start_utc": null,
-    "venue": "Honda Center, Anaheim, California, U.S.",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "ufc"
-   },
-   {
-    "name": "UFC Fight Night 301",
-    "date": "2027-03-06",
+    "name": "UFC Fight Night: Brady vs. Bonfim",
+    "date": "2027-01-23",
     "start_utc": null,
     "venue": "Meta Apex, Las Vegas, Nevada, U.S.",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "ufc"
-   },
-   {
-    "name": "UFC Fight Night 300",
-    "date": "2027-02-27",
-    "start_utc": null,
-    "venue": "Meta Apex, Las Vegas, Nevada, U.S.",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "ufc"
-   },
-   {
-    "name": "UFC 337: Strickland vs. Imavov 2",
-    "date": "2027-02-20",
-    "start_utc": null,
-    "venue": "Kia Center, Orlando, Florida, U.S.",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "ufc"
-   },
-   {
-    "name": "UFC Fight Night: Pyfer vs. Nickal",
-    "date": "2027-02-13",
-    "start_utc": null,
-    "venue": "Rocket Arena, Cleveland, Ohio, U.S.",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [],
-    "c": "ufc"
-   },
-   {
-    "name": "UFC Fight Night: Salkilld vs. Saint Denis",
-    "date": "2027-02-07",
-    "start_utc": null,
-    "venue": "Afterpay Arena, Sydney, Australia",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -103,8 +37,41 @@
     "c": "ufc"
    },
    {
-    "name": "UFC Fight Night: Bonfim vs. Brady",
-    "date": "2027-01-23",
+    "name": "UFC Fight Night: Salkilld vs. Saint Denis",
+    "date": "2027-02-07",
+    "start_utc": null,
+    "venue": "Afterpay Arena, Sydney, Australia",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "ufc"
+   },
+   {
+    "name": "UFC Fight Night: Pyfer vs. Nickal",
+    "date": "2027-02-13",
+    "start_utc": null,
+    "venue": "Rocket Arena, Cleveland, Ohio, U.S.",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "ufc"
+   },
+   {
+    "name": "UFC 337: Strickland vs. Imavov 2",
+    "date": "2027-02-20",
+    "start_utc": null,
+    "venue": "Kia Center, Orlando, Florida, U.S.",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "ufc"
+   },
+   {
+    "name": "UFC Fight Night 300",
+    "date": "2027-02-27",
     "start_utc": null,
     "venue": "Meta Apex, Las Vegas, Nevada, U.S.",
     "broadcaster": null,
@@ -114,10 +81,43 @@
     "c": "ufc"
    },
    {
-    "name": "UFC Fight Night: Rodríguez vs. Garcia",
-    "date": "2027-01-16",
+    "name": "UFC Fight Night 301",
+    "date": "2027-03-06",
     "start_utc": null,
-    "venue": "American Airlines Center, Dallas, Texas, U.S.",
+    "venue": "Meta Apex, Las Vegas, Nevada, U.S.",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "ufc"
+   },
+   {
+    "name": "UFC 338",
+    "date": "2027-03-13",
+    "start_utc": null,
+    "venue": "Honda Center, Anaheim, California, U.S.",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "ufc"
+   },
+   {
+    "name": "UFC Fight Night 302",
+    "date": "2027-03-20",
+    "start_utc": null,
+    "venue": "The O2 Arena, London, England",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "ufc"
+   },
+   {
+    "name": "UFC Fight Night 303",
+    "date": "2027-03-28",
+    "start_utc": null,
+    "venue": "IG Arena, Nagoya, Japan",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -125,7 +125,7 @@
     "c": "ufc"
    }
   ],
-  "checked": "2026-12-16T17:01:54.273972+00:00"
+  "checked": "2026-12-18T04:07:00.326091+00:00"
  },
  "wiki-bkfc-year": {
   "fp": "84b521c49c790a77",
@@ -599,13 +599,13 @@
   "checked": "2026-12-17T19:08:05.683498+00:00"
  },
  "matchroom": {
-  "fp": "494f8cc0bd51d75c",
+  "fp": "2410b0fa6d03d861",
   "events": [
    {
     "name": "Miller VS Yoka",
     "date": "2026-12-20",
     "start_utc": null,
-    "venue": "StateHouse Forecourt (Opposite Conference Centre), Accra, Ghana",
+    "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -638,7 +638,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-18T03:03:51.310305+00:00"
+  "checked": "2026-12-18T04:07:00.326091+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -850,9 +850,9 @@
   "checked": "2026-12-17T17:54:36.910536+00:00"
  },
  "iba": {
-  "fp": "ec31caf342926547",
+  "fp": "58e3143954137a55",
   "events": [],
-  "checked": "2026-12-18T01:25:32.940222+00:00"
+  "checked": "2026-12-18T04:07:00.326091+00:00"
  },
  "card:Zuffa Boxing": {
   "fp": "0809bf6763ae9d1a",
