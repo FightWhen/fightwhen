@@ -1,5 +1,31 @@
 [
  {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Result",
+  "h": "Rogan: Pereira's UFC 335 KO of Pavlovich Aftermath Hard to Watch",
+  "sum": "Bloody Elbow reports that Joe Rogan described the aftermath of Alex Pereira's UFC 335 knockout of Sergei Pavlovich as hard to watch.",
+  "tags": [
+   "Alex Pereira",
+   "Sergei Pavlovich",
+   "UFC 335"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bloody Elbow reports that Joe Rogan said the aftermath of Alex Pereira's knockout win over Sergei Pavlovich at UFC 335 was hard to watch.",
+   "The item names the knockout as the result of the UFC 335 bout between Pereira and Pavlovich. It does not give further details of the finish or the fight's aftermath."
+  ],
+  "id": "brief-rogan-pereiras-ufc-335-ko-of-pavlovich-aftermath-hard-to-wat-936919",
+  "src": "Bloody Elbow",
+  "url": "https://bloodyelbow.com/2026/12/18/joe-rogan-says-it-was-hard-to-watch-aftermath-of-alex-pereiras-ufc-335-ko-over-sergei-pavlovich/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-18T14:20:43Z"
+ },
+ {
   "fid": "2026-12-18-chase-demoor-vs-andrei-arlovs",
   "c": "misfits",
   "mood": "Hype",
