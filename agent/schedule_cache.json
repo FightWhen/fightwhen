@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-18T10:04:48.408234+00:00",
+ "_last_full_run": "2026-12-18T11:03:45.207504+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -344,9 +344,9 @@
   "checked": "2026-12-13T00:28:07.683277+00:00"
  },
  "one": {
-  "fp": "9761081fae46f3d3",
+  "fp": "760efe356413f5e6",
   "events": [],
-  "checked": "2026-12-16T11:07:47.903558+00:00"
+  "checked": "2026-12-18T11:03:45.207504+00:00"
  },
  "bkfc": {
   "fp": "98d1c4feee0f1581",
@@ -599,13 +599,13 @@
   "checked": "2026-12-17T19:08:05.683498+00:00"
  },
  "matchroom": {
-  "fp": "db4f827f3bbe0132",
+  "fp": "ef8a31ea70299605",
   "events": [
    {
-    "name": "Miller VS Yoka",
+    "name": "Miller vs Yoka",
     "date": "2026-12-20",
     "start_utc": null,
-    "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
+    "venue": "StateHouse Forecourt (Opposite Conference Centre), Accra, Ghana",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -620,7 +620,7 @@
     "c": "boxing"
    },
    {
-    "name": "Ennis VS Kelly",
+    "name": "Ennis vs Kelly",
     "date": "2027-02-27",
     "start_utc": null,
     "venue": "State Farm Arena, Atlanta, Georgia, USA",
@@ -638,7 +638,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-18T10:04:48.408234+00:00"
+  "checked": "2026-12-18T11:03:45.207504+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -1137,5 +1137,10 @@
   "fp": "b6187dd3261fe456",
   "bouts": [],
   "checked": "2026-12-17T01:25:30.191283+00:00"
+ },
+ "card:Devin Haney vs. Liam Paro": {
+  "fp": "7ad61923136fd40f",
+  "bouts": [],
+  "checked": "2026-12-18T11:03:45.207504+00:00"
  }
 }
