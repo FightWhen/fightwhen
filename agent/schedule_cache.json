@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-18T04:07:00.326091+00:00",
+ "_last_full_run": "2026-12-18T05:04:52.199459+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -599,7 +599,7 @@
   "checked": "2026-12-17T19:08:05.683498+00:00"
  },
  "matchroom": {
-  "fp": "2410b0fa6d03d861",
+  "fp": "ef8a31ea70299605",
   "events": [
    {
     "name": "Miller VS Yoka",
@@ -638,7 +638,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-18T04:07:00.326091+00:00"
+  "checked": "2026-12-18T05:04:52.199459+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -1092,7 +1092,7 @@
   "checked": "2026-12-05T22:07:18.246834+00:00"
  },
  "toprank": {
-  "fp": "bc1b9004f9d9a10a",
+  "fp": "b3c6bb2fb8875da0",
   "events": [
    {
     "name": "Haney vs Paro",
@@ -1111,9 +1111,27 @@
      }
     ],
     "c": "boxing"
+   },
+   {
+    "name": "Delgado vs Biyarslanov",
+    "date": "2027-01-30",
+    "start_utc": null,
+    "venue": "BleauLive Theater, Las Vegas, Nevada",
+    "broadcaster": "DAZN",
+    "price": null,
+    "status": "scheduled",
+    "bouts": [
+     {
+      "a": "Delgado",
+      "b": "Biyarslanov",
+      "weight": null,
+      "title": false
+     }
+    ],
+    "c": "boxing"
    }
   ],
-  "checked": "2026-12-16T01:32:52.975254+00:00"
+  "checked": "2026-12-18T05:04:52.199459+00:00"
  },
  "card:UFC Fight Night: Rodríguez vs. Garcia": {
   "fp": "b6187dd3261fe456",
