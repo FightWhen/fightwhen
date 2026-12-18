@@ -1233,28 +1233,28 @@
  },
  "serrano": {
   "v": 2,
-  "checked": "2026-12-03",
+  "checked": "2026-12-17",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "falzon": {
   "v": 2,
-  "checked": "2026-12-03",
+  "checked": "2026-12-17",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "dubois": {
   "v": 2,
-  "checked": "2026-12-03",
+  "checked": "2026-12-17",
   "values": {},
   "conflicts": [],
   "sources": []
  },
  "han": {
   "v": 2,
-  "checked": "2026-12-03",
+  "checked": "2026-12-17",
   "values": {},
   "conflicts": [],
   "sources": []
@@ -1868,6 +1868,55 @@
   "sources": [
    "Wikidata",
    "Wikipedia: Liam Paro"
+  ]
+ },
+ "jones": {
+  "v": 2,
+  "checked": "2026-12-17",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "hermans": {
+  "v": 2,
+  "checked": "2026-12-17",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "ryan-garcia": {
+  "v": 2,
+  "checked": "2026-12-17",
+  "values": {
+   "dob": "1998-08-08",
+   "reach_in": 70.0,
+   "stance": "Orthodox",
+   "country": "USA",
+   "record": "26-2"
+  },
+  "conflicts": [
+   "height: 70.0 (Wikidata), 68.5 (Wikipedia: Ryan Garcia)"
+  ],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Ryan Garcia"
+  ]
+ },
+ "teofimo-lopez": {
+  "v": 2,
+  "checked": "2026-12-17",
+  "values": {
+   "dob": "1997-07-30",
+   "height_in": 68.0,
+   "reach_in": 68.5,
+   "stance": "Orthodox",
+   "country": "USA",
+   "record": "23-2"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Teofimo Lopez"
   ]
  }
 }
