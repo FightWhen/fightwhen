@@ -1,5 +1,30 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Card change",
+  "h": "Nakatani vs Cardenas Set for February in Tokyo",
+  "sum": "Fight Magazine reports that Nakatani and Cardenas are scheduled to meet in February in Tokyo.",
+  "tags": [
+   "Nakatani",
+   "Cardenas"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Fight Magazine reports that a bout between Nakatani and Cardenas is set for February in Tokyo.",
+   "The item gives no further details about the card, weight class or promotion."
+  ],
+  "id": "brief-nakatani-vs-cardenas-set-for-february-in-tokyo-a5c3cc",
+  "src": "Fight Magazine",
+  "url": "https://www.fightmag.com/nakatani-vs-cardenas-set-for-february-in-tokyo/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-18T04:29:36Z"
+ },
+ {
   "fid": "2027-02-20-strickland-imavov",
   "c": "ufc",
   "mood": "Hype",
