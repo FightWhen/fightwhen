@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-18T17:50:49.881967+00:00",
+ "_last_full_run": "2026-12-18T19:11:10.346927+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -344,9 +344,9 @@
   "checked": "2026-12-13T00:28:07.683277+00:00"
  },
  "one": {
-  "fp": "760efe356413f5e6",
+  "fp": "45dd93238fee1785",
   "events": [],
-  "checked": "2026-12-18T11:03:45.207504+00:00"
+  "checked": "2026-12-18T19:11:10.346927+00:00"
  },
  "bkfc": {
   "fp": "98d1c4feee0f1581",
@@ -599,7 +599,7 @@
   "checked": "2026-12-17T19:08:05.683498+00:00"
  },
  "matchroom": {
-  "fp": "0adb4bbed7db8bb8",
+  "fp": "db4f827f3bbe0132",
   "events": [
    {
     "name": "Miller VS Yoka",
@@ -638,7 +638,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-18T16:55:41.969148+00:00"
+  "checked": "2026-12-18T19:11:10.346927+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -845,9 +845,21 @@
   "checked": "2026-12-01T00:09:59.904889+00:00"
  },
  "zuffa": {
-  "fp": "bfc772ea4223ae3c",
-  "events": [],
-  "checked": "2026-12-18T17:50:49.881967+00:00"
+  "fp": "ad501025e58ff067",
+  "events": [
+   {
+    "name": "Heavyweights To Be Featured At Copper Box Arena On February 27, 2027",
+    "date": "2027-02-27",
+    "start_utc": null,
+    "venue": "Copper Box Arena",
+    "broadcaster": null,
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "boxing"
+   }
+  ],
+  "checked": "2026-12-18T19:11:10.346927+00:00"
  },
  "iba": {
   "fp": "ec31caf342926547",
@@ -1092,7 +1104,7 @@
   "checked": "2026-12-05T22:07:18.246834+00:00"
  },
  "toprank": {
-  "fp": "b3c6bb2fb8875da0",
+  "fp": "03e09baeb3707b95",
   "events": [
    {
     "name": "Haney vs Paro",
@@ -1131,7 +1143,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-18T05:04:52.199459+00:00"
+  "checked": "2026-12-18T19:11:10.346927+00:00"
  },
  "card:UFC Fight Night: Rodríguez vs. Garcia": {
   "fp": "b6187dd3261fe456",
