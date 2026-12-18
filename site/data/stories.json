@@ -2,6 +2,63 @@
  {
   "fid": null,
   "c": "ufc",
+  "mood": "Injury",
+  "h": "Police Report Says Tommy McMillen Had Suspected Cocaine at Overdose",
+  "sum": "MMA Fighting reports, citing TMZ, that police believe UFC fighter Tommy McMillen had two baggies of suspected cocaine when he was revived.",
+  "tags": [
+   "Tommy McMillen",
+   "Cake",
+   "Joe Rogan"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "MMA Fighting reports, citing TMZ, that a police report from McMillen's November overdose says officers believed he had two baggies of suspected cocaine on him when he was revived.",
+   "According to the report, McMillen was found unresponsive and not breathing at a club called Cake in Arizona. Officers gave him three doses of Narcan before taking him to a local hospital for treatment.",
+   "Following his release from the hospital, McMillen spoke about the overdose on Joe Rogan's podcast, saying he did not remember the night."
+  ],
+  "id": "brief-police-report-says-tommy-mcmillen-had-suspected-cocaine-at-o-252156",
+  "src": "MMA Fighting",
+  "url": "https://www.mmafighting.com/ufc/526871/report-police-think-tommy-mcmillen-had-2-baggies-of-suspected-cocaine-on-him-at-time-of-overdose",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-18T19:19:03Z"
+ },
+ {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Hype",
+  "h": "RAF Signs UFC Champion Islam Makhachev",
+  "sum": "MMA Fighting reports that UFC welterweight champion Islam Makhachev has signed with RAF, with no debut date or opponent set yet.",
+  "tags": [
+   "Islam Makhachev",
+   "Real American Freestyle",
+   "RAF",
+   "Ian Machado Garry",
+   "Umar Nurmagomedov",
+   "Michael Morales"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "MMA Fighting reports that Islam Makhachev has signed with Real American Freestyle (RAF), a freestyle wrestling promotion. RAF announced the signing on Friday and described him as the reigning UFC welterweight champion.",
+   "A date and opponent for Makhachev's RAF debut have not been determined. The item lists his MMA record as 29-1 and notes that he is coming off a welterweight title defense against Ian Machado Garry.",
+   "The item says it is not yet known who his next UFC opponent will be, though he presumably awaits the winner of the UFC 336 interim welterweight title fight on Jan. 30 in Toronto between Michael Morales and Carlos Prates. It also notes that his close friend and training partner, Umar Nurmagomedov, has also made the move to RAF."
+  ],
+  "id": "brief-raf-signs-ufc-champion-islam-makhachev-9d015f",
+  "src": "MMA Fighting",
+  "url": "https://www.mmafighting.com/raf-wrestling/526991/raf-signs-ufc-champion-islam-makhachev",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-18T19:19:03Z"
+ },
+ {
+  "fid": null,
+  "c": "ufc",
   "mood": "Result",
   "h": "Rogan: Pereira's UFC 335 KO of Pavlovich Aftermath Hard to Watch",
   "sum": "Bloody Elbow reports that Joe Rogan described the aftermath of Alex Pereira's UFC 335 knockout of Sergei Pavlovich as hard to watch.",
