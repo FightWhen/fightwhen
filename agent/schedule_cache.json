@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-18T23:49:49.551068+00:00",
+ "_last_full_run": "2026-12-19T01:24:17.434698+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -344,9 +344,9 @@
   "checked": "2026-12-13T00:28:07.683277+00:00"
  },
  "one": {
-  "fp": "45dd93238fee1785",
+  "fp": "5f884b937fcbacd1",
   "events": [],
-  "checked": "2026-12-18T19:11:10.346927+00:00"
+  "checked": "2026-12-19T01:24:17.434698+00:00"
  },
  "bkfc": {
   "fp": "98d1c4feee0f1581",
@@ -599,13 +599,13 @@
   "checked": "2026-12-17T19:08:05.683498+00:00"
  },
  "matchroom": {
-  "fp": "0adb4bbed7db8bb8",
+  "fp": "f57d997d36381d48",
   "events": [
    {
     "name": "Miller VS Yoka",
     "date": "2026-12-20",
     "start_utc": null,
-    "venue": "StateHouse Forecourt (Opposite Conference Centre), Accra, Ghana",
+    "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -638,7 +638,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-18T23:49:49.551068+00:00"
+  "checked": "2026-12-19T01:24:17.434698+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -862,9 +862,9 @@
   "checked": "2026-12-18T19:11:10.346927+00:00"
  },
  "iba": {
-  "fp": "ec31caf342926547",
+  "fp": "58e3143954137a55",
   "events": [],
-  "checked": "2026-12-18T23:49:49.551068+00:00"
+  "checked": "2026-12-19T01:24:17.434698+00:00"
  },
  "card:Zuffa Boxing": {
   "fp": "0809bf6763ae9d1a",
@@ -1151,8 +1151,8 @@
   "checked": "2026-12-17T01:25:30.191283+00:00"
  },
  "card:Devin Haney vs. Liam Paro": {
-  "fp": "7ad61923136fd40f",
+  "fp": "0803c4b263999bf5",
   "bouts": [],
-  "checked": "2026-12-18T11:03:45.207504+00:00"
+  "checked": "2026-12-19T01:24:17.434698+00:00"
  }
 }
