@@ -1,7 +1,7 @@
 """Pre-fight time check: no guessed start times on fight day.
 
-For every fight in the next 72 hours whose time is only an estimate (labelled
-"approx", "estimate" or "reported", or entered without a source), the robot looks
+For every fight in the next 72 hours that has no start time yet, or whose time is only an
+estimate (labelled "approx", "estimate" or "reported", or entered without a source), the robot looks
 up the published schedule (broadcaster, promoter, reputable boxing/MMA sites) and:
 
   - two different sites agree (within 20 minutes)  -> the time is corrected and marked confirmed
@@ -55,15 +55,15 @@ def start_of(f):
 def needs_check(f):
     if f.get("c") not in {"boxing", "ufc", "pfl", "bkfc", "one", "misfits", "rizin", "k1"}:
         return False
-    if not (f.get("utc") or f.get("utc_est")):
-        return False
     st = start_of(f)
     if not st or not (NOW - dt.timedelta(hours=2) < st <= NOW + SOON):
         return False
-    if not (f.get("utc_est") or f.get("noest") or GUESS.search(f.get("lab") or "") or GUESS.search(f.get("cn") or "")):
+    missing = not f.get("utc")             # no time at all yet: look it up too (Haney vs Paro had none on fight day)
+    if not (missing or f.get("noest") or GUESS.search(f.get("lab") or "") or GUESS.search(f.get("cn") or "")):
         return False
     last = when(f.get("tchk") or "")
-    return not last or NOW - last >= RECHECK
+    every = dt.timedelta(hours=1) if st - NOW <= dt.timedelta(hours=24) else RECHECK   # hourly on fight day
+    return not last or NOW - last >= every
 
 
 def is_guess(f):
