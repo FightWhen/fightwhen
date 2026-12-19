@@ -1,5 +1,30 @@
 [
  {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Result",
+  "h": "Paddy Pimblett Tapped Out at King of the Mat Tournament",
+  "sum": "Bloody Elbow reports that Paddy Pimblett was submitted in the King of the Mat tournament, which a teammate went on to win.",
+  "tags": [
+   "Paddy Pimblett",
+   "King of the Mat"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bloody Elbow reports that Paddy Pimblett was submitted in the King of the Mat tournament.",
+   "The item says his teammate went on to win the tournament."
+  ],
+  "id": "brief-paddy-pimblett-tapped-out-at-king-of-the-mat-tournament-5fae45",
+  "src": "Bloody Elbow",
+  "url": "https://bloodyelbow.com/2026/12/19/paddy-pimblett-gets-tapped-out-before-teammate-wins-king-of-the-mat-tournament/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-19T18:11:28Z"
+ },
+ {
   "fid": "2026-12-20-jarrell-miller-vs-tony-yoka",
   "c": "boxing",
   "mood": "Callout",
