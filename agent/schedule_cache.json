@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-19T04:57:25.787498+00:00",
+ "_last_full_run": "2026-12-19T05:54:12.651555+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -599,13 +599,13 @@
   "checked": "2026-12-17T19:08:05.683498+00:00"
  },
  "matchroom": {
-  "fp": "72c483de86036651",
+  "fp": "494f8cc0bd51d75c",
   "events": [
    {
     "name": "Miller VS Yoka",
     "date": "2026-12-20",
     "start_utc": null,
-    "venue": "StateHouse Forecourt (Opposite Conference Centre), Accra, Ghana",
+    "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -638,7 +638,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-19T04:57:25.787498+00:00"
+  "checked": "2026-12-19T05:54:12.651555+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -799,7 +799,7 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "card:Jake Paul vs. Cédric Doumbé": {
-  "fp": "96698b9e87ead451",
+  "fp": "cd3dadf58994ef93",
   "bouts": [
    {
     "a": "Jake Paul",
@@ -809,7 +809,7 @@
     "sec": "Main card"
    }
   ],
-  "checked": "2026-12-15T00:32:55.058341+00:00"
+  "checked": "2026-12-19T05:54:12.651555+00:00"
  },
  "card:Nelson Hysa": {
   "fp": "afda473a9444bdc1",
