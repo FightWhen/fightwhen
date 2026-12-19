@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-19T16:55:38.538592+00:00",
+ "_last_full_run": "2026-12-19T18:59:22.998112+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -150,28 +150,9 @@
   "checked": "2026-12-14T15:18:55.326938+00:00"
  },
  "wiki-pfl": {
-  "fp": "e2cb040b9938388d",
-  "events": [
-   {
-    "name": "PFL Lyon: Lapilus vs. McKee",
-    "date": "2026-12-19",
-    "start_utc": null,
-    "venue": "LDLC Arena, Décines-Charpieu, France",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Lapilus",
-      "b": "McKee",
-      "weight": null,
-      "title": false
-     }
-    ],
-    "c": "pfl"
-   }
-  ],
-  "checked": "2026-12-13T03:07:21.454341+00:00"
+  "fp": "f64968462f9d7a12",
+  "events": [],
+  "checked": "2026-12-19T18:59:22.998112+00:00"
  },
  "wiki-one": {
   "fp": "eacf1a9b0eb2a008",
@@ -599,7 +580,7 @@
   "checked": "2026-12-17T19:08:05.683498+00:00"
  },
  "matchroom": {
-  "fp": "ef8a31ea70299605",
+  "fp": "db4f827f3bbe0132",
   "events": [
    {
     "name": "Miller VS Yoka",
@@ -638,7 +619,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-19T16:55:38.538592+00:00"
+  "checked": "2026-12-19T18:59:22.998112+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -1104,7 +1085,7 @@
   "checked": "2026-12-05T22:07:18.246834+00:00"
  },
  "toprank": {
-  "fp": "03e09baeb3707b95",
+  "fp": "09e201eb9ce7f100",
   "events": [
    {
     "name": "Haney vs Paro",
@@ -1143,7 +1124,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-18T19:11:10.346927+00:00"
+  "checked": "2026-12-19T18:59:22.998112+00:00"
  },
  "card:UFC Fight Night: Rodríguez vs. Garcia": {
   "fp": "b6187dd3261fe456",
