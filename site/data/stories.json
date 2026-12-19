@@ -1,5 +1,30 @@
 [
  {
+  "fid": "2026-12-20-jarrell-miller-vs-tony-yoka",
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Miller Calls Tony Yoka a Golden Goose, Vows to Fry Him in Ghana",
+  "sum": "Jarrell Miller has called Tony Yoka a golden goose and said he will fry him in Ghana.",
+  "tags": [
+   "Jarrell Miller",
+   "Tony Yoka"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingNews24 reports that Jarrell Miller has called Tony Yoka a golden goose and vowed to fry him in Ghana.",
+   "The item is a headline only, so it gives no further detail on the remarks, the context behind them, or any fight plans."
+  ],
+  "id": "brief-miller-calls-tony-yoka-a-golden-goose-vows-to-fry-him-in-gha-bac5e4",
+  "src": "BoxingNews24",
+  "url": "https://www.boxingnews24.com/2026/12/jarrell-miller-calls-tony-yoka-a-golden-goose-vows-to-fry-him-in-ghana/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-19T09:03:47Z"
+ },
+ {
   "fid": null,
   "c": "ufc",
   "mood": "Injury",
