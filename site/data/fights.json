@@ -1279,7 +1279,7 @@
     "b": [
      [
       "Chase DeMoor",
-      "5-1",
+      "6-1",
       "Andrei Arlovski",
       "",
       "Misfits heavyweight title",
@@ -1299,6 +1299,10 @@
          "77″",
          "Orthodox"
         ]
+       },
+       "res": {
+        "w": "a",
+        "m": "split decision"
        }
       }
      ]
@@ -1393,9 +1397,9 @@
     "b": [
      [
       "Devin Haney",
-      "33-0",
+      "34-0",
       "Liam Paro",
-      "28-1",
+      "28-2",
       "Welterweight · WBO and IBF titles",
       {
        "ca": "USA",
@@ -1413,6 +1417,10 @@
          "71″",
          "Southpaw"
         ]
+       },
+       "res": {
+        "w": "a",
+        "m": "unanimous decision"
        }
       }
      ]
