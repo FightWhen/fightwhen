@@ -1386,7 +1386,7 @@
   "t": "Welterweight unification · WBO and IBF titles",
   "v": "Chase Center, San Francisco, USA",
   "w": "DAZN PPV",
-  "cn": "Announced by Top Rank (toprank.com). Start time not announced yet.",
+  "cn": "Main card 8 PM ET / 5 PM PT on DAZN PPV. Ringwalks from DAZN's published schedule and Boxing Insider.",
   "card": [
    {
     "sec": "Main card",
@@ -1418,7 +1418,9 @@
      ]
     ]
    }
-  ]
+  ],
+  "utc": "2026-12-20T04:00:00Z",
+  "lab": "Ringwalks, approx."
  },
  {
   "c": "pfl",
@@ -1440,7 +1442,7 @@
   "f": "Anthony Cacace vs Nick Ball: Weight For It",
   "t": "Super-Featherweight · title fight",
   "v": "O2 Arena, Belfast, UK",
-  "w": "TBA",
+  "w": "DAZN",
   "auto": 1,
   "card": [
    {
@@ -1473,7 +1475,10 @@
      ]
     ]
    }
-  ]
+  ],
+  "utc": "2026-12-19T22:00:00Z",
+  "cn": "Coverage starts 7 PM GMT on DAZN. Ringwalk time as reported by Oddschecker.",
+  "lab": "Ringwalks, approx."
  },
  {
   "c": "boxing",
@@ -1482,8 +1487,11 @@
   "f": "Jarrell Miller vs Tony Yoka",
   "t": "Heavyweight · Matchroom’s last card of 2026",
   "v": "Accra, Ghana",
-  "w": "TBA",
-  "id": "2026-12-20-jarrell-miller-vs-tony-yoka"
+  "w": "DAZN",
+  "id": "2026-12-20-jarrell-miller-vs-tony-yoka",
+  "utc": "2026-12-20T21:00:00Z",
+  "cn": "Ringwalk time as reported by bet365 News.",
+  "lab": "Ringwalks, approx."
  },
  {
   "c": "boxing",
