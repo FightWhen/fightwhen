@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-20T02:58:32.605130+00:00",
+ "_last_full_run": "2026-12-20T03:59:03.096640+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -133,21 +133,21 @@
   "checked": "2026-12-14T04:02:21.982452+00:00"
  },
  "wiki-rizin-year": {
-  "fp": "5dd163b16642aaf8",
+  "fp": "4bc23b580f6e4199",
   "events": [
    {
     "name": "Super Rizin 6: Shiwasu No Owari Nagoya Gekokujo Matsuri",
     "date": "2026-12-31",
     "start_utc": null,
     "venue": "Vantelin Dome Nagoya, Nagoya, Japan",
-    "broadcaster": null,
+    "broadcaster": "Rizin.tv",
     "price": null,
     "status": "scheduled",
     "bouts": [],
     "c": "rizin"
    }
   ],
-  "checked": "2026-12-14T15:18:55.326938+00:00"
+  "checked": "2026-12-20T03:59:03.096640+00:00"
  },
  "wiki-pfl": {
   "fp": "f64968462f9d7a12",
@@ -581,13 +581,13 @@
   "checked": "2026-12-19T21:50:27.094791+00:00"
  },
  "matchroom": {
-  "fp": "0adb4bbed7db8bb8",
+  "fp": "2410b0fa6d03d861",
   "events": [
    {
     "name": "Miller VS Yoka",
     "date": "2026-12-20",
     "start_utc": null,
-    "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
+    "venue": "StateHouse Forecourt (Opposite Conference Centre), Accra, Ghana",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -620,7 +620,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-20T02:58:32.605130+00:00"
+  "checked": "2026-12-20T03:59:03.096640+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
