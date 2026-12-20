@@ -594,9 +594,9 @@
      ],
      [
       "Deontay Wilder",
-      "45-4-1",
+      "45-5-1",
       "Martin Bakole",
-      "22-2-1",
+      "23-2-1",
       "Heavyweight · replaces injured Jai Opetaia",
       {
        "ca": "USA",
@@ -614,14 +614,19 @@
          "82″",
          "Orthodox"
         ]
+       },
+       "res": {
+        "w": "b",
+        "m": "TKO",
+        "r": 3
        }
       }
      ],
      [
       "Da’Mazion Vanhouter",
-      "14-0",
+      "14-1",
       "Michael Essomba",
-      "11-2",
+      "12-2",
       "Heavyweight",
       {
        "ca": "USA",
@@ -638,6 +643,10 @@
          "",
          ""
         ]
+       },
+       "res": {
+        "w": "b",
+        "m": "decision"
        }
       }
      ]
@@ -1279,7 +1288,7 @@
     "b": [
      [
       "Chase DeMoor",
-      "5-1",
+      "6-1",
       "Andrei Arlovski",
       "",
       "Misfits heavyweight title",
@@ -1299,6 +1308,10 @@
          "77″",
          "Orthodox"
         ]
+       },
+       "res": {
+        "w": "a",
+        "m": "split decision"
        }
       }
      ]
