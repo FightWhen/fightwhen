@@ -1932,5 +1932,32 @@
   "values": {},
   "conflicts": [],
   "sources": []
+ },
+ "leonardo-perdomo": {
+  "v": 2,
+  "checked": "2026-12-20",
+  "values": {
+   "dob": "1996-02-12",
+   "height_in": 71.0,
+   "reach_in": 73.0,
+   "country": "CUB"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata",
+   "https://www.bkfc.com/fighters/leonardo-perdomo"
+  ]
+ },
+ "ben-rothwell": {
+  "v": 2,
+  "checked": "2026-12-20",
+  "values": {
+   "dob": "1902-09-14",
+   "country": "USA"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata"
+  ]
  }
 }
