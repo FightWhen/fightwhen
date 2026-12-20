@@ -1,5 +1,32 @@
 [
  {
+  "fid": "2026-12-20-jarrell-miller-vs-tony-yoka",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Jarrell Miller Wins Comeback Knockout Over Tony Yoka",
+  "sum": "BoxingNews24 reports that Jarrell Miller won a comeback knockout over Tony Yoka, and Theo Lopez Allotey stopped Charlie Edwards.",
+  "tags": [
+   "Jarrell Miller",
+   "Tony Yoka",
+   "Theo Lopez Allotey",
+   "Charlie Edwards"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingNews24 reports that Jarrell Miller won a comeback knockout over Tony Yoka.",
+   "The same outlet also reports that Theo Lopez Allotey stopped Charlie Edwards."
+  ],
+  "id": "brief-jarrell-miller-wins-comeback-knockout-over-tony-yoka-cc705f",
+  "src": "BoxingNews24",
+  "url": "https://www.boxingnews24.com/2026/12/jarrell-miller-wins-comeback-knockout-over-tony-yoka-theo-lopez-allotey-stops-charlie-edwards/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-20T23:49:12Z"
+ },
+ {
   "fid": "2026-12-18-chase-demoor-vs-andrei-arlovs",
   "c": "misfits",
   "mood": "Result",
