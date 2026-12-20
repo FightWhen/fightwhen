@@ -1,5 +1,59 @@
 [
  {
+  "fid": "2026-12-18-chase-demoor-vs-andrei-arlovs",
+  "c": "misfits",
+  "mood": "Result",
+  "h": "DeMoor Edges Arlovski",
+  "sum": "Chase DeMoor beat Andrei Arlovski by split decision.",
+  "tags": [
+   "Chase DeMoor",
+   "Andrei Arlovski"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "CHASE DEMOOR VS ANDREI ARLOV",
+  "body": [
+   "Chase DeMoor beat Andrei Arlovski by split decision on Friday, December 18 at Municipal Auditorium, Nashville.",
+   "The bout: Misfits heavyweight title.",
+   "Matt Riddle, Bi Nguyen and Charles Bennett are also on the card."
+  ],
+  "id": "result-2026-12-18-chase-demoor-vs-andrei-arlovs-chase-demoor-andrei-arlovski",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "https://www.youtube.com/watch?v=JxVfWux31w8",
+  "kind": "result",
+  "published": "2026-12-20T20:52:20Z",
+  "clipsrc": "DAZN Boxing"
+ },
+ {
+  "fid": "2026-12-19-devin-haney-vs-liam-paro",
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Haney Beats Paro",
+  "sum": "Devin Haney beat Liam Paro by unanimous decision.",
+  "tags": [
+   "Devin Haney",
+   "Liam Paro"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "DEVIN HANEY VS LIAM PARO",
+  "body": [
+   "Devin Haney beat Liam Paro by unanimous decision on Saturday, December 19 at Chase Center, San Francisco, USA.",
+   "The bout: Welterweight, WBO and IBF titles.",
+   "Main card 8 PM ET / 5 PM PT on DAZN PPV. Ringwalks from DAZN's published schedule and Boxing Insider."
+  ],
+  "id": "result-2026-12-19-devin-haney-vs-liam-paro-devin-haney-liam-paro",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "https://www.youtube.com/watch?v=sFfjgB5kXZM",
+  "kind": "result",
+  "published": "2026-12-20T20:52:20Z",
+  "clipsrc": "DAZN Boxing"
+ },
+ {
   "fid": null,
   "c": "boxing",
   "mood": "Result",
