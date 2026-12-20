@@ -1,6 +1,31 @@
 [
  {
   "fid": null,
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Devin Haney Dominates Liam Paro to Unify Welterweight Titles",
+  "sum": "Devin Haney beat Liam Paro and unified the welterweight titles, according to BoxingScene.",
+  "tags": [
+   "Devin Haney",
+   "Liam Paro"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that Devin Haney dominated Liam Paro in their welterweight bout. The result unified the welterweight titles.",
+   "The item gives no further details on the fight, so this brief does not include a round, method or scorecard."
+  ],
+  "id": "brief-devin-haney-dominates-liam-paro-to-unify-welterweight-titles-ed2efa",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/devin-haney-dominates-liam-paro-to-unify-welterweight-titles",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-20T05:29:17Z"
+ },
+ {
+  "fid": null,
   "c": "ufc",
   "mood": "Result",
   "h": "Paddy Pimblett Tapped Out at King of the Mat Tournament",
