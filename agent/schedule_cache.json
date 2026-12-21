@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-21T20:59:36.991216+00:00",
+ "_last_full_run": "2026-12-21T21:57:16.409452+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -318,247 +318,57 @@
   "checked": "2026-12-21T04:17:06.728020+00:00"
  },
  "bkfc": {
-  "fp": "2731081e4dce47b0",
+  "fp": "dd1a150da29d1e6b",
   "events": [
    {
     "name": "BKFC 98 AT SEA STEWART vs DURAN",
     "date": "2027-01-23",
     "start_utc": null,
-    "venue": "NORWEGIAN JEWEL - BAHAMAS",
+    "venue": "Norwegian Jewel - Bahamas",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Kai Stewart",
-      "b": "Bryan Duran",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "George Thorpe",
-      "b": "Josh Kuhne",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Nathan Rivera",
-      "b": "Brandon Meneses",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Julio Perez Rodriguez",
-      "b": "Gabriel Mota",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Ramiro Figueroa",
-      "b": "Mick Whitehead",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Alvarez Famez",
-      "b": "Josh Marer",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Joey Gambino",
-      "b": "Matt Denning",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Cole Ferrell",
-      "b": "Robert Armas",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "bkfc"
    },
    {
     "name": "BKFC FIGHT NIGHT PALM DESERT KURDANOV vs PERALTA",
     "date": "2027-02-05",
     "start_utc": null,
-    "venue": "ACRIURE ARENA - PALM DESERT, CA",
+    "venue": "Acriure Arena - Palm Desert, CA",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Evgenii Kurdanov",
-      "b": "Robbie Peralta",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Ryan Petersen",
-      "b": "Josenaldo Silva",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Anthony Gonzalez",
-      "b": "Zach Russ",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Iman Williams",
-      "b": "Sean Schultz",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Eric Soto",
-      "b": "Juan Figuerva",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Mike Hansen",
-      "b": "Jared Lennon",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Daniel Bradley",
-      "b": "Rodney Thomas",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Chase Gormley",
-      "b": "Lewis Rumsey",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Caleb Joseph Avila",
-      "b": "James Delsid",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Caden Williams",
-      "b": "Daniel Rivera",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "bkfc"
    },
    {
     "name": "BKFC 99 SHEFFIELD BONNER vs FRANCO",
     "date": "2027-02-13",
     "start_utc": null,
-    "venue": "UTILITA ARENA - SHEFFIELD, UK",
+    "venue": "Utilita Arena - Sheffield, UK",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Ben Bonner",
-      "b": "Rico Franco",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Jimmy Sweeney",
-      "b": "James Lilley",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Matty Hodgson",
-      "b": "Leigh Cohoon",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Tommy Hawthorn",
-      "b": "Dan Morel",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Stew Martin",
-      "b": "Craig Kennerdale",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Benjamin Lowe",
-      "b": "Harry Bray",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Kieran Bevan",
-      "b": "Sam Blakesley",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Hanan Nawaz",
-      "b": "Garon Singh",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Sally McDonald",
-      "b": "Dani Lee Ashfield",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Taz Vaznys",
-      "b": "Patryk Fornalski",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Joe Lister",
-      "b": "Dylan Fail",
-      "weight": null,
-      "title": false
-     },
-     {
-      "a": "Stevie Devenport",
-      "b": "Cory Hardy",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "bkfc"
    },
    {
     "name": "BKFC KNUCKLEMANIA VII",
     "date": "2027-02-27",
     "start_utc": null,
-    "venue": "KASEYA CENTER - MIAMI, FL",
+    "venue": "Kaseya Center - Miami, FL",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Leonardo Perdomo",
-      "b": "Ben Rothwell",
-      "weight": null,
-      "title": false
-     }
-    ],
+    "bouts": [],
     "c": "bkfc"
    },
    {
     "name": "BKFC 100",
     "date": "2027-03-20",
     "start_utc": null,
-    "venue": "XFINITY MOBILE ARENA - PHILLY, PA",
+    "venue": "Xfinity Mobile Arena - Philly, PA",
     "broadcaster": null,
     "price": null,
     "status": "scheduled",
@@ -566,7 +376,7 @@
     "c": "bkfc"
    }
   ],
-  "checked": "2026-12-21T16:06:34.189948+00:00"
+  "checked": "2026-12-21T21:57:16.409452+00:00"
  },
  "matchroom": {
   "fp": "447a36261b75f6e7",
