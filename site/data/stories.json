@@ -1,5 +1,31 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Netflix to Stream Naoya Inoue vs. Bruce Carrington from Tokyo Dome",
+  "sum": "BoxingScene reports that Netflix will stream the Naoya Inoue vs. Bruce Carrington fight from Tokyo Dome.",
+  "tags": [
+   "Naoya Inoue",
+   "Bruce Carrington",
+   "Tokyo Dome"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that Netflix will stream the Naoya Inoue vs. Bruce Carrington fight from Tokyo Dome.",
+   "The headline names the Tokyo Dome venue and the Netflix broadcast. The item itself gave no further details."
+  ],
+  "id": "brief-netflix-to-stream-naoya-inoue-vs-bruce-carrington-from-tokyo-9aa02b",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/netflix-to-stream-naoya-inoue-bruce-carrington-showdown-from-tokyo-dome",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-21T11:32:39Z"
+ },
+ {
   "fid": "2026-12-20-jarrell-miller-vs-tony-yoka",
   "c": "boxing",
   "mood": "Result",
