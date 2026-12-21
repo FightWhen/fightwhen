@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-20T23:57:19.884478+00:00",
+ "_last_full_run": "2026-12-21T01:49:10.978537+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -581,28 +581,10 @@
   "checked": "2026-12-19T21:50:27.094791+00:00"
  },
  "matchroom": {
-  "fp": "f57d997d36381d48",
+  "fp": "01ff0576cf89f89e",
   "events": [
    {
-    "name": "Miller VS Yoka",
-    "date": "2026-12-20",
-    "start_utc": null,
-    "venue": "StateHouse Forecourt (Opposite Conference Centre), Accra, Ghana",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Miller",
-      "b": "Yoka",
-      "weight": null,
-      "title": false
-     }
-    ],
-    "c": "boxing"
-   },
-   {
-    "name": "Ennis VS Kelly",
+    "name": "Ennis vs Kelly",
     "date": "2027-02-27",
     "start_utc": null,
     "venue": "State Farm Arena, Atlanta, Georgia, USA",
@@ -620,7 +602,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-20T21:14:22.817301+00:00"
+  "checked": "2026-12-21T01:49:10.978537+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
