@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-21T01:49:10.978537+00:00",
+ "_last_full_run": "2026-12-21T03:10:51.680751+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -325,9 +325,9 @@
   "checked": "2026-12-19T21:50:27.094791+00:00"
  },
  "one": {
-  "fp": "6f8b861ac1dcc88d",
+  "fp": "8fed64e1d480dfa0",
   "events": [],
-  "checked": "2026-12-19T14:52:15.235555+00:00"
+  "checked": "2026-12-21T03:10:51.680751+00:00"
  },
  "bkfc": {
   "fp": "92b982041cd19609",
@@ -581,28 +581,9 @@
   "checked": "2026-12-19T21:50:27.094791+00:00"
  },
  "matchroom": {
-  "fp": "01ff0576cf89f89e",
-  "events": [
-   {
-    "name": "Ennis vs Kelly",
-    "date": "2027-02-27",
-    "start_utc": null,
-    "venue": "State Farm Arena, Atlanta, Georgia, USA",
-    "broadcaster": null,
-    "price": null,
-    "status": "scheduled",
-    "bouts": [
-     {
-      "a": "Ennis",
-      "b": "Kelly",
-      "weight": null,
-      "title": false
-     }
-    ],
-    "c": "boxing"
-   }
-  ],
-  "checked": "2026-12-21T01:49:10.978537+00:00"
+  "fp": "bafd15ca8bbd2b17",
+  "events": [],
+  "checked": "2026-12-21T03:10:51.680751+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
