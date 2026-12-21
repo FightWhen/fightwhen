@@ -2,6 +2,55 @@
  {
   "fid": null,
   "c": "boxing",
+  "mood": "Callout",
+  "h": "Jake Paul Gets New Opponent Option for MMA Debut",
+  "sum": "Bloody Elbow reports that Jake Paul has a new opponent option for his MMA debut, and a 1-7 fighter has called him out.",
+  "tags": [
+   "Jake Paul"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bloody Elbow reports that Jake Paul has a new opponent option for his MMA debut.",
+   "According to the same report, a fighter with a 1-7 record has also called Paul out.",
+   "The item does not name the new opponent option or give a date or event for the fight."
+  ],
+  "id": "brief-jake-paul-gets-new-opponent-option-for-mma-debut-d8cfda",
+  "src": "Bloody Elbow",
+  "url": "https://bloodyelbow.com/2026/12/21/jake-paul-gets-new-opponent-option-for-mma-debut-as-1-7-fighter-calls-him-out/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-21T16:15:38Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Pound-for-Pound Star Wants Move Up to Fight Anthony Joshua",
+  "sum": "Boxing News reports that a pound-for-pound star wants to move up in weight to fight Anthony Joshua for his heavyweight title.",
+  "tags": [
+   "Anthony Joshua"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Boxing News reports that a pound-for-pound star wants to move up in weight to fight Anthony Joshua for his heavyweight title.",
+   "The report does not name the fighter or give further details on the proposed bout, timing or any response from Joshua's camp."
+  ],
+  "id": "brief-pound-for-pound-star-wants-move-up-to-fight-anthony-joshua-f5602c",
+  "src": "Boxing News",
+  "url": "https://boxingnewsonline.net/news/p4p-star-wants-to-fight-joshua-for-title/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-21T16:15:38Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
   "mood": "Hype",
   "h": "Netflix to Stream Naoya Inoue vs. Bruce Carrington from Tokyo Dome",
   "sum": "BoxingScene reports that Netflix will stream the Naoya Inoue vs. Bruce Carrington fight from Tokyo Dome.",
