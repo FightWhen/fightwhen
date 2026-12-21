@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-21T15:10:22.392420+00:00",
+ "_last_full_run": "2026-12-21T16:06:34.189948+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -330,7 +330,7 @@
   "checked": "2026-12-21T04:17:06.728020+00:00"
  },
  "bkfc": {
-  "fp": "92b982041cd19609",
+  "fp": "2731081e4dce47b0",
   "events": [
    {
     "name": "BKFC 98 AT SEA STEWART vs DURAN",
@@ -342,50 +342,50 @@
     "status": "scheduled",
     "bouts": [
      {
-      "a": "KAI STEWART",
-      "b": "BRYAN DURAN",
+      "a": "Kai Stewart",
+      "b": "Bryan Duran",
       "weight": null,
       "title": false
      },
      {
-      "a": "GEORGE THORPE",
-      "b": "JOSH KUHNE",
+      "a": "George Thorpe",
+      "b": "Josh Kuhne",
       "weight": null,
       "title": false
      },
      {
-      "a": "NATHAN RIVERA",
-      "b": "BRANDON MENESES",
+      "a": "Nathan Rivera",
+      "b": "Brandon Meneses",
       "weight": null,
       "title": false
      },
      {
-      "a": "JULIO PEREZ RODRIGUEZ",
-      "b": "GABRIEL MOTA",
+      "a": "Julio Perez Rodriguez",
+      "b": "Gabriel Mota",
       "weight": null,
       "title": false
      },
      {
-      "a": "RAMIRO FIGUEROA",
-      "b": "MICK WHITEHEAD",
+      "a": "Ramiro Figueroa",
+      "b": "Mick Whitehead",
       "weight": null,
       "title": false
      },
      {
-      "a": "ALVAREZ FAMEZ",
-      "b": "JOSH MARER",
+      "a": "Alvarez Famez",
+      "b": "Josh Marer",
       "weight": null,
       "title": false
      },
      {
-      "a": "JOEY GAMBINO",
-      "b": "MATT DENNING",
+      "a": "Joey Gambino",
+      "b": "Matt Denning",
       "weight": null,
       "title": false
      },
      {
-      "a": "COLE FERRELL",
-      "b": "ROBERT ARMAS",
+      "a": "Cole Ferrell",
+      "b": "Robert Armas",
       "weight": null,
       "title": false
      }
@@ -402,62 +402,62 @@
     "status": "scheduled",
     "bouts": [
      {
-      "a": "EVGENII KURDANOV",
-      "b": "ROBBIE PERALTA",
+      "a": "Evgenii Kurdanov",
+      "b": "Robbie Peralta",
       "weight": null,
       "title": false
      },
      {
-      "a": "RYAN PETERSEN",
-      "b": "JOSENALDO SILVA",
+      "a": "Ryan Petersen",
+      "b": "Josenaldo Silva",
       "weight": null,
       "title": false
      },
      {
-      "a": "ANTHONY GONZALEZ",
-      "b": "ZACH RUSS",
+      "a": "Anthony Gonzalez",
+      "b": "Zach Russ",
       "weight": null,
       "title": false
      },
      {
-      "a": "IMAN WILLIAMS",
-      "b": "SEAN SCHULTZ",
+      "a": "Iman Williams",
+      "b": "Sean Schultz",
       "weight": null,
       "title": false
      },
      {
-      "a": "ERIC SOTO",
-      "b": "JUAN FIGUERVA",
+      "a": "Eric Soto",
+      "b": "Juan Figuerva",
       "weight": null,
       "title": false
      },
      {
-      "a": "MIKE HANSEN",
-      "b": "JARED LENNON",
+      "a": "Mike Hansen",
+      "b": "Jared Lennon",
       "weight": null,
       "title": false
      },
      {
-      "a": "DANIEL BRADLEY",
-      "b": "RODNEY THOMAS",
+      "a": "Daniel Bradley",
+      "b": "Rodney Thomas",
       "weight": null,
       "title": false
      },
      {
-      "a": "CHASE GORMLEY",
-      "b": "LEWIS RUMSEY",
+      "a": "Chase Gormley",
+      "b": "Lewis Rumsey",
       "weight": null,
       "title": false
      },
      {
-      "a": "CALEB JOSEPH AVILA",
-      "b": "JAMES DELSID",
+      "a": "Caleb Joseph Avila",
+      "b": "James Delsid",
       "weight": null,
       "title": false
      },
      {
-      "a": "CADEN WILLIAMS",
-      "b": "DANIEL RIVERA",
+      "a": "Caden Williams",
+      "b": "Daniel Rivera",
       "weight": null,
       "title": false
      }
@@ -474,74 +474,74 @@
     "status": "scheduled",
     "bouts": [
      {
-      "a": "BEN BONNER",
-      "b": "RICO FRANCO",
+      "a": "Ben Bonner",
+      "b": "Rico Franco",
       "weight": null,
       "title": false
      },
      {
-      "a": "JIMMY SWEENEY",
-      "b": "JAMES LILLEY",
+      "a": "Jimmy Sweeney",
+      "b": "James Lilley",
       "weight": null,
       "title": false
      },
      {
-      "a": "MATTY HODGSON",
-      "b": "LEIGH COHOON",
+      "a": "Matty Hodgson",
+      "b": "Leigh Cohoon",
       "weight": null,
       "title": false
      },
      {
-      "a": "TOMMY HAWTHORN",
-      "b": "DAN MOREL",
+      "a": "Tommy Hawthorn",
+      "b": "Dan Morel",
       "weight": null,
       "title": false
      },
      {
-      "a": "STEW MARTIN",
-      "b": "CRAIG KENNERDALE",
+      "a": "Stew Martin",
+      "b": "Craig Kennerdale",
       "weight": null,
       "title": false
      },
      {
-      "a": "BENJAMIN LOWE",
-      "b": "HARRY BRAY",
+      "a": "Benjamin Lowe",
+      "b": "Harry Bray",
       "weight": null,
       "title": false
      },
      {
-      "a": "KIERAN BEVAN",
-      "b": "SAM BLAKESLEY",
+      "a": "Kieran Bevan",
+      "b": "Sam Blakesley",
       "weight": null,
       "title": false
      },
      {
-      "a": "HANAN NAWAZ",
-      "b": "GARON SINGH",
+      "a": "Hanan Nawaz",
+      "b": "Garon Singh",
       "weight": null,
       "title": false
      },
      {
-      "a": "SALLY MCDONALD",
-      "b": "DANI LEE ASHFIELD",
+      "a": "Sally McDonald",
+      "b": "Dani Lee Ashfield",
       "weight": null,
       "title": false
      },
      {
-      "a": "TAZ VAZNYS",
-      "b": "PATRYK FORNALSKI",
+      "a": "Taz Vaznys",
+      "b": "Patryk Fornalski",
       "weight": null,
       "title": false
      },
      {
-      "a": "JOE LISTER",
-      "b": "DYLAN FAIL",
+      "a": "Joe Lister",
+      "b": "Dylan Fail",
       "weight": null,
       "title": false
      },
      {
-      "a": "STEVIE DEVENPORT",
-      "b": "CORY HARDY",
+      "a": "Stevie Devenport",
+      "b": "Cory Hardy",
       "weight": null,
       "title": false
      }
@@ -558,8 +558,8 @@
     "status": "scheduled",
     "bouts": [
      {
-      "a": "LEONARDO PERDOMO",
-      "b": "BEN ROTHWELL",
+      "a": "Leonardo Perdomo",
+      "b": "Ben Rothwell",
       "weight": null,
       "title": false
      }
@@ -578,10 +578,10 @@
     "c": "bkfc"
    }
   ],
-  "checked": "2026-12-19T21:50:27.094791+00:00"
+  "checked": "2026-12-21T16:06:34.189948+00:00"
  },
  "matchroom": {
-  "fp": "56bc17aa33f435df",
+  "fp": "f77995d9f95e1696",
   "events": [
    {
     "name": "McCann VS Watson",
@@ -620,7 +620,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-21T15:10:22.392420+00:00"
+  "checked": "2026-12-21T16:06:34.189948+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
