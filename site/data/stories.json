@@ -1,5 +1,57 @@
 [
  {
+  "fid": "2026-12-24-jake-paul-vs-cedric-doumbe",
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Jake Paul vs. Cédric Doumbé Tops Dubai Christmas Eve Card",
+  "sum": "BoxingNews24 reports that Jake Paul vs. Cédric Doumbé is the top bout on a 14-fight card in Dubai on Christmas Eve.",
+  "tags": [
+   "Jake Paul",
+   "Cédric Doumbé",
+   "Dubai"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingNews24 reports that Jake Paul vs. Cédric Doumbé is the headline bout on a 14-fight card set for Christmas Eve in Dubai.",
+   "The card's main event is the Paul vs. Doumbé matchup, and the report notes the full 14-bout lineup for the Dubai show."
+  ],
+  "id": "brief-jake-paul-vs-cedric-doumbe-tops-dubai-christmas-eve-card-d7f839",
+  "src": "BoxingNews24",
+  "url": "https://www.boxingnews24.com/2026/12/jake-paul-and-cedric-doumbe-vow-to-retire-if-they-lose-on-christmas-eve/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-22T20:39:07Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Callout",
+  "h": "Ernesto Mercado Wants Shakur Stevenson Next",
+  "sum": "Ernesto Mercado has called for a fight with Shakur Stevenson, but he would need to move up to 147 for it.",
+  "tags": [
+   "Ernesto Mercado",
+   "Shakur Stevenson"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingNews24 reports that Ernesto Mercado wants Shakur Stevenson as his next opponent.",
+   "The headline says Mercado would need to move up to 147 for that bout instead of fighting at his current weight.",
+   "The available item contains only the headline, so no further details about timing, a response from Stevenson, or a booking are included."
+  ],
+  "id": "brief-ernesto-mercado-wants-shakur-stevenson-next-f2334a",
+  "src": "BoxingNews24",
+  "url": "https://www.boxingnews24.com/2026/12/ernesto-mercado-calls-out-shakur-stevenson-after-8th-round-ko/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-22T20:39:07Z"
+ },
+ {
   "fid": null,
   "c": "boxing",
   "mood": "Card change",
