@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T14:42:35.474218Z",
- "full": "2026-12-22T11:59:08.771058Z",
+ "updated": "2026-12-22T15:31:41.501724Z",
+ "full": "2026-12-22T15:31:41.501724Z",
  "items": [
   {
    "fid": "",
@@ -64,6 +64,18 @@
   },
   {
    "fid": "",
+   "a": "Adam Olaniyan",
+   "b": "Olexandr Streltsov",
+   "c": "boxing",
+   "d": "2026-12-19",
+   "res": null,
+   "vid": "H7XZ0qGYYRQ",
+   "title": "Adam Olaniyan vs Olexandr Streltsov | Fight Highlights",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-19T22:42:14Z"
+  },
+  {
+   "fid": "",
    "a": "Dean Garnett",
    "b": "Bryce Meredith",
    "c": "pfl",
@@ -123,6 +135,30 @@
    "posted": "2026-12-15T21:00:27Z"
   },
   {
+   "fid": "",
+   "a": "Liam Wilson",
+   "b": "Elnur Samedov",
+   "c": "boxing",
+   "d": "2026-12-13",
+   "res": null,
+   "vid": "QH1yyXsSWFA",
+   "title": "FIGHT HIGHLIGHTS! | Liam Wilson vs Elnur Samedov 🔥",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-13T12:43:10Z"
+  },
+  {
+   "fid": "",
+   "a": "Jermell Charlo",
+   "b": "Brock Jarvis",
+   "c": "boxing",
+   "d": "2026-12-13",
+   "res": null,
+   "vid": "tXWRuwzh37k",
+   "title": "HIGHLIGHTS | Jermell Charlo vs. Brock Jarvis",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-13T06:39:22Z"
+  },
+  {
    "fid": "2026-12-13-erislandy-lara-vs-tim-tszyu",
    "a": "Erislandy Lara",
    "b": "Tim Tszyu",
@@ -145,30 +181,6 @@
    "title": "CRAZY KO 😤 | Charles Oliveira vs. Diego Lopes | UFC 335 Mini Fight Highlights",
    "channel": "UFC on Paramount+",
    "posted": "2026-12-13T05:22:16Z"
-  },
-  {
-   "fid": "",
-   "a": "Jermell Charlo",
-   "b": "Brock Jarvis",
-   "c": "boxing",
-   "d": "2026-12-12",
-   "res": null,
-   "vid": "1RtvAZQa2pU",
-   "title": "PBC Fight Highlights: Jermell Charlo vs Brock Jarvis | December 12, 2026",
-   "channel": "Premier Boxing Champions",
-   "posted": "2026-12-13T05:06:43Z"
-  },
-  {
-   "fid": "",
-   "a": "Liam Wilson",
-   "b": "Elnur Samedov",
-   "c": "boxing",
-   "d": "2026-12-12",
-   "res": null,
-   "vid": "av7f39oWyX4",
-   "title": "PBC Fight Highlights: Liam Wilson vs Elnur Samedov | December 12, 2026",
-   "channel": "Premier Boxing Champions",
-   "posted": "2026-12-13T05:04:13Z"
   },
   {
    "fid": "",
@@ -195,6 +207,114 @@
    "posted": "2026-12-13T05:00:00Z"
   },
   {
+   "fid": "",
+   "a": "Alex Pereira",
+   "b": "Sergei Pavlovich",
+   "c": "ufc",
+   "d": "2026-12-12",
+   "res": null,
+   "vid": "se0O4txrJ2I",
+   "title": "INSANE KO 🤯 | Alex Pereira vs. Sergei Pavlovich | UFC 335 Mini Fight Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-13T04:47:46Z"
+  },
+  {
+   "fid": "",
+   "a": "Brandon Moreno",
+   "b": "Charles Johnson",
+   "c": "ufc",
+   "d": "2026-12-12",
+   "res": null,
+   "vid": "aOTg7PXqAdI",
+   "title": "UNANIMOUS DECISION 💪 | Brandon Moreno vs. Charles Johnson | UFC 335 Mini Fight Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-13T04:10:18Z"
+  },
+  {
+   "fid": "",
+   "a": "King Green",
+   "b": "Jared Gordon",
+   "c": "ufc",
+   "d": "2026-12-12",
+   "res": null,
+   "vid": "qd_NMMcXjBw",
+   "title": "POINT DEDUCTION 👀 | King Green vs. Jared Gordon | UFC 335 Mini Fight Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-13T04:04:54Z"
+  },
+  {
+   "fid": "",
+   "a": "Damian Pinas",
+   "b": "Christopher Ewert",
+   "c": "ufc",
+   "d": "2026-12-12",
+   "res": null,
+   "vid": "QvWN0TQCiio",
+   "title": "ROUND 1 KO 🤯 | Damian Pinas vs. Christopher Ewert | UFC 335 Mini Fight Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-13T02:52:22Z"
+  },
+  {
+   "fid": "",
+   "a": "Kyler Phillips",
+   "b": "Ethyn Ewing",
+   "c": "ufc",
+   "d": "2026-12-12",
+   "res": null,
+   "vid": "GQe_8_4TDwY",
+   "title": "UNANIMOUS DECISION 😤 | Kyler Phillips vs. Ethyn Ewing | UFC 335 Mini Fight Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-13T02:31:06Z"
+  },
+  {
+   "fid": "",
+   "a": "Chris Gutierrez",
+   "b": "Cody Haddon",
+   "c": "ufc",
+   "d": "2026-12-12",
+   "res": null,
+   "vid": "ncb_yE49sk4",
+   "title": "ROUND 2 SUB 💪 | Chris Gutierrez vs. Cody Haddon | UFC 335 Mini Fight Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-13T01:24:44Z"
+  },
+  {
+   "fid": "",
+   "a": "Quentin Pasley",
+   "b": "Junior Tafa",
+   "c": "ufc",
+   "d": "2026-12-12",
+   "res": null,
+   "vid": "GqF-ofiQYZU",
+   "title": "ROUND 1 TKO 🤯 | Quentin Pasley vs. Junior Tafa | UFC 335 Mini Fight Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-13T00:41:00Z"
+  },
+  {
+   "fid": "",
+   "a": "Malcolm Wellmaker",
+   "b": "John Yannis",
+   "c": "ufc",
+   "d": "2026-12-12",
+   "res": null,
+   "vid": "AMBb-V4nzcg",
+   "title": "CRAZY FIGHT 😲 | Malcolm Wellmaker vs. John Yannis | UFC 335 Mini Fight Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-12T23:54:11Z"
+  },
+  {
+   "fid": "",
+   "a": "Angela Hill",
+   "b": "Shanelle Dyer",
+   "c": "ufc",
+   "d": "2026-12-12",
+   "res": null,
+   "vid": "hCXzrcUSyEM",
+   "title": "UNANIMOUS DECISION 😤 | Angela Hill vs. Shanelle Dyer | UFC 335 Mini Fight Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-12T23:37:42Z"
+  },
+  {
    "fid": "2026-12-12-soro-liddard",
    "a": "Soro",
    "b": "Liddard",
@@ -205,6 +325,30 @@
    "title": "STOPPAGE! Soro vs. Liddard | Fight Highlights",
    "channel": "DAZN Boxing",
    "posted": "2026-12-12T23:10:27Z"
+  },
+  {
+   "fid": "",
+   "a": "Padley",
+   "b": "Gholam",
+   "c": "boxing",
+   "d": "2026-12-12",
+   "res": null,
+   "vid": "zNVElcbPwmA",
+   "title": "Padley vs. Gholam | Fight Highlights",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-12T22:01:53Z"
+  },
+  {
+   "fid": "",
+   "a": "Davis",
+   "b": "Bostan",
+   "c": "boxing",
+   "d": "2026-12-12",
+   "res": null,
+   "vid": "sOVcXUoq1nI",
+   "title": "Bad blood settled! Davis vs. Bostan | Fight Highlights",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-12T22:01:18Z"
   },
   {
    "fid": "2026-12-12-dmitry-bivol-vs-callum-smith",
@@ -231,6 +375,18 @@
    "posted": "2026-12-12T04:04:22Z"
   },
   {
+   "fid": "",
+   "a": "Damian Pinas previews",
+   "b": "Chris Ewert",
+   "c": "ufc",
+   "d": "2026-12-11",
+   "res": null,
+   "vid": "VyZWgrG4JO4",
+   "title": "Damian Pinas previews fight vs Chris Ewert at UFC 335, says he has more knockout power than Pereira",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-11T18:00:15Z"
+  },
+  {
    "fid": "2026-12-10-diaz-chaves",
    "a": "Diaz",
    "b": "Chaves",
@@ -241,6 +397,42 @@
    "title": "Christopher Diaz vs Alan Chaves | FIGHT HIGHLIGHTS",
    "channel": "DAZN Boxing",
    "posted": "2026-12-11T05:58:45Z"
+  },
+  {
+   "fid": "",
+   "a": "Justis Huni",
+   "b": "Jeamie TKV",
+   "c": "boxing",
+   "d": "2026-12-10",
+   "res": null,
+   "vid": "x9EBi-UrFdE",
+   "title": "FULL CARD HIGHLIGHTS | Justis Huni vs. Jeamie TKV",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-11T03:47:54Z"
+  },
+  {
+   "fid": "",
+   "a": "Sam Gilley",
+   "b": "Brad Pauls",
+   "c": "boxing",
+   "d": "2026-12-10",
+   "res": null,
+   "vid": "Q1uDpH1fmes",
+   "title": "HIGHLIGHTS | Sam Gilley vs. Brad Pauls",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-11T00:52:24Z"
+  },
+  {
+   "fid": "",
+   "a": "Simon Ibekwe",
+   "b": "Tom Schwarz",
+   "c": "boxing",
+   "d": "2026-12-10",
+   "res": null,
+   "vid": "pbOu0Y7G69M",
+   "title": "HIGHLIGHTS | Simon Ibekwe vs. Tom Schwarz",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-11T00:41:53Z"
   },
   {
    "fid": "",
@@ -267,6 +459,54 @@
    "posted": "2026-12-07T21:52:13Z"
   },
   {
+   "fid": "",
+   "a": "Ortiz",
+   "b": "Mendoza",
+   "c": "boxing",
+   "d": "2026-12-06",
+   "res": null,
+   "vid": "9LXc94ldckQ",
+   "title": "PBC FIGHT HIGHLIGHTS: Ortiz vs Mendoza | December 5, 2026",
+   "channel": "Premier Boxing Champions",
+   "posted": "2026-12-06T10:27:11Z"
+  },
+  {
+   "fid": "",
+   "a": "Vergil Ortiz Jr",
+   "b": "Brian Mendoza",
+   "c": "boxing",
+   "d": "2026-12-06",
+   "res": null,
+   "vid": "vafOZdQ9YHU",
+   "title": "HIGHLIGHTS! | Vergil Ortiz Jr vs Brian Mendoza",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-06T06:31:59Z"
+  },
+  {
+   "fid": "",
+   "a": "Nikita Tszyu",
+   "b": "Roberto Valenzuela Jr",
+   "c": "boxing",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "Y1HOVkSQUsg",
+   "title": "FIGHT HIGHLIGHTS! | Nikita Tszyu vs Roberto Valenzuela Jr",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-06T05:49:31Z"
+  },
+  {
+   "fid": "",
+   "a": "Marco Romero",
+   "b": "Cruse Stewart",
+   "c": "boxing",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "EpNLaBdQitA",
+   "title": "FOUR CONSECUTIVE KOS! | Marco Romero vs Cruse Stewart | Highlights",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-06T05:49:10Z"
+  },
+  {
    "fid": "ben",
    "a": "David Benavidez",
    "b": "Michał Cieślak",
@@ -281,6 +521,42 @@
    "title": "PBC FIGHT HIGHLIGHTS: Benavidez vs Cieślak | December 5, 2026",
    "channel": "Premier Boxing Champions",
    "posted": "2026-12-06T05:47:23Z"
+  },
+  {
+   "fid": "",
+   "a": "Emiliano Vargas",
+   "b": "Omar Juarez",
+   "c": "boxing",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "og7-uGGN6ME",
+   "title": "HIGHLIGHTS! | Emiliano Vargas vs Omar Juarez",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-06T05:45:30Z"
+  },
+  {
+   "fid": "",
+   "a": "Garcia",
+   "b": "O'Toole",
+   "c": "boxing",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "MBqjNL5h1jc",
+   "title": "PBC FIGHT HIGHLIGHTS: Garcia vs O'Toole | December 5, 2026",
+   "channel": "Premier Boxing Champions",
+   "posted": "2026-12-06T00:54:57Z"
+  },
+  {
+   "fid": "",
+   "a": "Nunez",
+   "b": "Shimomachi",
+   "c": "boxing",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "UmBtckENHEI",
+   "title": "PBC FIGHT HIGHLIGHTS: Nunez vs Shimomachi | December 5, 2026",
+   "channel": "Premier Boxing Champions",
+   "posted": "2026-12-06T00:16:49Z"
   },
   {
    "fid": "2026-12-05-walker-rocha",
@@ -299,6 +575,30 @@
    "posted": "2026-12-06T00:01:39Z"
   },
   {
+   "fid": "",
+   "a": "Tiah-Mai Ayton",
+   "b": "Tori-Ellis Willetts",
+   "c": "boxing",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "Cyf-P9TmM6o",
+   "title": "FINAL ROUND STOPPAGE! | Tiah-Mai Ayton vs Tori-Ellis Willetts | HIGHLIGHTS",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-05T23:04:24Z"
+  },
+  {
+   "fid": "",
+   "a": "Galal Yafai",
+   "b": "Eduardo Ajito",
+   "c": "boxing",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "TMyOCFZ-A9c",
+   "title": "HIGHLIGHTS! Galal Yafai vs Eduardo Ajito | COMEBACK FIGHT!",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-05T22:59:58Z"
+  },
+  {
    "fid": "2026-12-05-ufc-fight-night-adesanya-vs-m",
    "a": "Adesanya",
    "b": "Roman Kopylov",
@@ -309,6 +609,90 @@
    "title": "UNANIMOUS DECISION 😤 | Israel Adesanya vs. Roman Kopylov | UFC Fight Night Mini Highlights",
    "channel": "UFC on Paramount+",
    "posted": "2026-12-05T22:03:04Z"
+  },
+  {
+   "fid": "",
+   "a": "Ian Machado Garry",
+   "b": "Yaroslav Amosov",
+   "c": "ufc",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "FJ7lYknWOb4",
+   "title": "4TH ROUND TKO 🤯 | Ian Machado Garry vs. Yaroslav Amosov | UFC Fight Night Mini Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-05T21:18:24Z"
+  },
+  {
+   "fid": "",
+   "a": "Luke Riley",
+   "b": "Gabriel Santos",
+   "c": "ufc",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "L3WnRIwi1eQ",
+   "title": "UNANIMOUS DECISION 😤 | Luke Riley vs. Gabriel Santos | UFC Fight Night Mini Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-05T20:49:17Z"
+  },
+  {
+   "fid": "",
+   "a": "Win British Title",
+   "b": "Tori Willetts",
+   "c": "boxing",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "HvFLz1iZjaM",
+   "title": "Tiah Mai Ayton Gets Last Round Stoppage To Win British Title Vs Tori Willetts",
+   "channel": "Matchroom Boxing",
+   "posted": "2026-12-05T20:15:32Z"
+  },
+  {
+   "fid": "",
+   "a": "Levan Chokheli",
+   "b": "Islam Dulatov",
+   "c": "ufc",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "ZrEjgK75-mc",
+   "title": "SPLIT-DECISION 😤 | Levan Chokheli vs. Islam Dulatov | UFC Fight Night Mini Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-05T20:02:42Z"
+  },
+  {
+   "fid": "",
+   "a": "Mairon Santos",
+   "b": "Akbar Abdullaev",
+   "c": "ufc",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "2YSGIg1bh8U",
+   "title": "2ND ROUND KO 😳 | Mairon Santos vs. Akbar Abdullaev | UFC Fight Night Mini Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-05T19:21:45Z"
+  },
+  {
+   "fid": "",
+   "a": "Hearn On Fury",
+   "b": "Joshua",
+   "c": "boxing",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "JCthhNrPZKw",
+   "title": "\"AJ Is Winning This Fight By KO!\" - Eddie Hearn On Fury Vs Joshua",
+   "channel": "Matchroom Boxing",
+   "posted": "2026-12-05T19:15:08Z"
+  },
+  {
+   "fid": "",
+   "a": "Magomed Tuchalov",
+   "b": "Ion Cutelaba",
+   "c": "ufc",
+   "d": "2026-12-05",
+   "res": null,
+   "vid": "sAJOMvzs1uc",
+   "title": "SPLIT-DECISION 🤔 | Magomed Tuchalov vs. Ion Cutelaba | UFC Fight Night Mini Highlights",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-05T18:56:17Z"
   },
   {
    "fid": "2026-12-04-adam-azim-gabriel-gollaz-valenzuela",
@@ -324,6 +708,30 @@
   },
   {
    "fid": "",
+   "a": "Francesca Hennessy",
+   "b": "Johanna Wonyou",
+   "c": "boxing",
+   "d": "2026-12-04",
+   "res": null,
+   "vid": "a7X9i0MN_sk",
+   "title": "HIGHLIGHTS | Francesca Hennessy vs. Johanna Wonyou",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-04T23:10:41Z"
+  },
+  {
+   "fid": "",
+   "a": "Lopes' spinning elbow",
+   "b": "Jean Silva",
+   "c": "ufc",
+   "d": "2026-12-03",
+   "res": null,
+   "vid": "Zpte3vhFW9w",
+   "title": "Masvidal, Poirier, Weidman re-watch Diego Lopes' spinning elbow TKO vs Jean Silva 🍿",
+   "channel": "UFC on Paramount+",
+   "posted": "2026-12-04T01:00:10Z"
+  },
+  {
+   "fid": "",
    "a": "Mike Richman",
    "b": "Jared Warren",
    "c": "bkfc",
@@ -333,6 +741,18 @@
    "title": "MIKE RICHMAN vs JARED WARREN 🏆 44 seconds, two knockdowns, and a title-winning KO!",
    "channel": "BKFC Bare Knuckle Fighting Championship",
    "posted": "2026-12-02T20:47:08Z"
+  },
+  {
+   "fid": "",
+   "a": "Predicts a Ending",
+   "b": "Ortiz on Dec",
+   "c": "boxing",
+   "d": "2026-12-02",
+   "res": null,
+   "vid": "zVrBJlr5zYs",
+   "title": "Brian Mendoza Predicts a KO Ending vs. Vergil Ortiz on Dec. 5",
+   "channel": "Premier Boxing Champions",
+   "posted": "2026-12-02T19:01:04Z"
   },
   {
    "fid": "2026-11-28-agit-kabayel-nelson-hysa",
@@ -349,6 +769,42 @@
    "title": "HIGHLIGHTS | Agit Kabayel vs. Nelson Hysa",
    "channel": "DAZN Boxing",
    "posted": "2026-11-29T00:31:00Z"
+  },
+  {
+   "fid": "",
+   "a": "Aloys Junior",
+   "b": "Artur Mann",
+   "c": "boxing",
+   "d": "2026-11-28",
+   "res": null,
+   "vid": "dRcd4ybrSZ4",
+   "title": "HIGHLIGHTS | Aloys Junior vs. Artur Mann",
+   "channel": "DAZN Boxing",
+   "posted": "2026-11-28T23:45:22Z"
+  },
+  {
+   "fid": "",
+   "a": "Granit Shala",
+   "b": "Kolbeinn Kristinsson",
+   "c": "boxing",
+   "d": "2026-11-28",
+   "res": null,
+   "vid": "q7B2Y6Ti3i4",
+   "title": "KNOCKOUT OF THE YEAR?! | Granit Shala vs. Kolbeinn Kristinsson | Fight Highlights",
+   "channel": "DAZN Boxing",
+   "posted": "2026-11-28T23:34:12Z"
+  },
+  {
+   "fid": "",
+   "a": "Cole Cameron",
+   "b": "Phil Caracappa",
+   "c": "bkfc",
+   "d": "2026-11-27",
+   "res": null,
+   "vid": "hZAaXTTaocI",
+   "title": "WHAT AN INSANE KNOCKOUT! 🚨😱 COLE CAMERON vs PHIL CARACAPPA! ⚡",
+   "channel": "BKFC Bare Knuckle Fighting Championship",
+   "posted": "2026-11-28T02:46:51Z"
   },
   {
    "fid": "",
