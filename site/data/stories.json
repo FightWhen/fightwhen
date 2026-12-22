@@ -1,5 +1,29 @@
 [
  {
+  "fid": null,
+  "c": "ufc",
+  "mood": "Hype",
+  "h": "Dricus du Plessis' Coach Confirms March Return",
+  "sum": "Bloody Elbow reports that Dricus du Plessis' coach has confirmed a March return for the fighter.",
+  "tags": [
+   "Dricus du Plessis"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bloody Elbow reports that the coach of Dricus du Plessis has confirmed a March return for the UFC fighter.",
+   "The same report says the coach also laid out a plan for three fights in 2027. The item gives no further details on opponents or events."
+  ],
+  "id": "brief-dricus-du-plessis-coach-confirms-march-return-476d00",
+  "src": "Bloody Elbow",
+  "url": "https://bloodyelbow.com/2026/12/22/dricus-du-plessis-coach-confirms-march-return-as-he-lays-out-ideal-2027-plan-for-ex-ufc-champion/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-22T22:48:16Z"
+ },
+ {
   "fid": "2026-12-24-jake-paul-vs-cedric-doumbe",
   "c": "boxing",
   "mood": "Hype",
