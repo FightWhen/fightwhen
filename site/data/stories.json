@@ -1,6 +1,56 @@
 [
  {
   "fid": null,
+  "c": "boxing",
+  "mood": "Card change",
+  "h": "Chris Eubank Jnr and Kell Brook Set for March 6 Clash in Manchester",
+  "sum": "BoxingScene reports that Chris Eubank Jnr and Kell Brook are set to fight on March 6 in Manchester.",
+  "tags": [
+   "Chris Eubank Jnr",
+   "Kell Brook"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that Chris Eubank Jnr and Kell Brook are set to meet on March 6 in Manchester.",
+   "The item does not include further details, such as the rest of the card or the promoter."
+  ],
+  "id": "brief-chris-eubank-jnr-and-kell-brook-set-for-march-6-clash-in-man-10b834",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/chris-eubank-jnr-and-kell-brook-set-for-march-6-clash-in-manchester",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-22T18:08:12Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Card change",
+  "h": "Chris Eubank Jr vs Kell Brook Officially Announced",
+  "sum": "Boxing News reports that a bout between Chris Eubank Jr and Kell Brook has been officially announced.",
+  "tags": [
+   "Chris Eubank Jr",
+   "Kell Brook"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Boxing News reports that a fight between Chris Eubank Jr and Kell Brook has been officially announced.",
+   "The report says the date and location have been confirmed for the bout."
+  ],
+  "id": "brief-chris-eubank-jr-vs-kell-brook-officially-announced-bd5459",
+  "src": "Boxing News",
+  "url": "https://boxingnewsonline.net/news/eubank-jr-vs-brook-officially-announced/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-22T18:08:12Z"
+ },
+ {
+  "fid": null,
   "c": "ufc",
   "mood": "Hype",
   "h": "Dana White Says Fedor Turned Down Eight-Figure Lesnar Fight Deal",
