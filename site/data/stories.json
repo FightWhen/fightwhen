@@ -1,6 +1,35 @@
 [
  {
   "fid": null,
+  "c": "ufc",
+  "mood": "Bad blood",
+  "h": "Damian Pinas Doubts Susurkaev's Injury, Won't Rebook Fight",
+  "sum": "MMA Fighting reports Damian Pinas questions Baisangur Susurkaev's injury and has no interest in rebooking their fight.",
+  "tags": [
+   "Damian Pinas",
+   "Baisangur Susurkaev",
+   "Christopher Ewert",
+   "UFC 335",
+   "Dana White's Contender Series"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "MMA Fighting reports that Damian Pinas doubts the legitimacy of the injury that forced Baisangur Susurkaev out of their booked UFC 335 fight, and that he has no interest in rebooking it.",
+   "Susurkaev withdrew from the bout, so Pinas moved up to light heavyweight to face late replacement Christopher Ewert. Pinas won by knockout, his fourth straight knockout in 2026.",
+   "Pinas said the switch hurt him because he had spent weeks preparing for Susurkaev and wanted to show what he could do against a grappler. The item notes the bad blood between the two fighters was clear before the fight."
+  ],
+  "id": "brief-damian-pinas-doubts-susurkaevs-injury-wont-rebook-fight-07c26c",
+  "src": "MMA Fighting",
+  "url": "https://www.mmafighting.com/ufc/527641/damian-pinas-doubts-legitimacy-of-baisangur-susurkaevs-injury-no-interest-in-rebooking-that-fight",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-23T19:14:18Z"
+ },
+ {
+  "fid": null,
   "c": "boxing",
   "mood": "Bad blood",
   "h": "Jake Paul Questions Scales After Initially Missing Cruiserweight Limit",
