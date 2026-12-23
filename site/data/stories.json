@@ -1,6 +1,30 @@
 [
  {
   "fid": null,
+  "c": "boxing",
+  "mood": "Hype",
+  "h": "Molly McCann Announces First Boxing Title Fight in Liverpool",
+  "sum": "Bloody Elbow reports that Molly McCann has announced her first boxing title fight, set to take place in Liverpool next month.",
+  "tags": [
+   "Molly McCann"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bloody Elbow reports that Molly McCann has announced her first boxing title fight. The bout is set for a homecoming in Liverpool next month.",
+   "The item gives no further details, such as the opponent, exact date or venue."
+  ],
+  "id": "brief-molly-mccann-announces-first-boxing-title-fight-in-liverpool-e9f921",
+  "src": "Bloody Elbow",
+  "url": "https://bloodyelbow.com/2026/12/21/molly-mccann-announces-first-boxing-title-fight-for-liverpool-homecoming-next-month/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-23T04:12:02Z"
+ },
+ {
+  "fid": null,
   "c": "ufc",
   "mood": "Hype",
   "h": "Dricus du Plessis' Coach Confirms March Return",
