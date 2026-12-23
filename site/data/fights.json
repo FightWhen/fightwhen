@@ -1664,6 +1664,31 @@
   "lab": "Main card"
  },
  {
+  "id": "2027-01-16-mccann-watson",
+  "c": "boxing",
+  "d": "2027-01-16",
+  "day": "Sat",
+  "f": "McCann vs Watson",
+  "t": "",
+  "v": "M&S Bank Arena, Liverpool, UK",
+  "w": "TBA",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "McCann",
+      "",
+      "Watson",
+      "",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "id": "2027-01-23-bonfim-brady",
   "c": "ufc",
   "d": "2027-01-23",
@@ -2655,6 +2680,31 @@
        "ca": "CUB",
        "cb": "USA"
       }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-03-06-chris-eubank-jr-kell-brook",
+  "c": "boxing",
+  "d": "2027-03-06",
+  "day": "Sat",
+  "f": "Eubank Jr vs Brook",
+  "t": "",
+  "v": "AO Arena, Manchester",
+  "w": "DAZN PPV",
+  "auto": 1,
+  "card": [
+   {
+    "sec": "Main card",
+    "b": [
+     [
+      "Chris Eubank Jr",
+      "",
+      "Kell Brook",
+      "",
+      ""
      ]
     ]
    }
