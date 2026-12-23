@@ -2,6 +2,30 @@
  {
   "fid": null,
   "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Jake Paul Questions Scales After Initially Missing Cruiserweight Limit",
+  "sum": "Jake Paul has questioned the scales after initially missing the cruiserweight limit, according to BoxingScene.",
+  "tags": [
+   "Jake Paul"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingScene reports that Jake Paul questioned the scales after he initially missed the cruiserweight limit.",
+   "The item does not give further details, such as the opponent, the recorded weights or how the dispute was resolved."
+  ],
+  "id": "brief-jake-paul-questions-scales-after-initially-missing-cruiserwe-4822cb",
+  "src": "BoxingScene",
+  "url": "https://www.boxingscene.com/articles/jake-paul-questions-scales-after-initially-missing-cruiserweight-limit",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-23T14:11:08Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
   "mood": "Hype",
   "h": "Molly McCann Announces First Boxing Title Fight in Liverpool",
   "sum": "Bloody Elbow reports that Molly McCann has announced her first boxing title fight, set to take place in Liverpool next month.",
