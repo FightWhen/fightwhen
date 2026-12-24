@@ -1,0 +1,20 @@
+name: picks-count
+on:
+  push:
+    branches: [picks-count]
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - working-directory: worker
+        run: |
+          npm install -g wrangler@3 >/dev/null
+          id=$(wrangler d1 list --json | jq -r '.[] | select(.name=="fightwhen-picks") | .uuid')
+          sed -i "s/REPLACED_BY_DEPLOY_WORKFLOW/$id/" wrangler.toml
+          wrangler d1 execute fightwhen-picks --remote --json --command "SELECT fid, side, COUNT(*) AS n, MIN(datetime(ts/1000,'unixepoch')) AS first, MAX(datetime(ts/1000,'unixepoch')) AS last FROM picks GROUP BY fid, side ORDER BY fid" | jq -c '.[0].results[]'
+          wrangler d1 execute fightwhen-picks --remote --json --command "SELECT COUNT(*) AS picks, COUNT(DISTINCT device) AS fans FROM picks" | jq -c '.[0].results[]'
