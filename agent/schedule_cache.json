@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-24T20:58:46.909355+00:00",
+ "_last_full_run": "2026-12-24T21:56:16.604568+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -562,7 +562,7 @@
   "checked": "2026-12-23T19:16:30.280082+00:00"
  },
  "matchroom": {
-  "fp": "56bc17aa33f435df",
+  "fp": "1026190328ea4e5b",
   "events": [
    {
     "name": "McCann VS Watson",
@@ -601,7 +601,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-24T20:58:46.909355+00:00"
+  "checked": "2026-12-24T21:56:16.604568+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -744,7 +744,7 @@
   "checked": "2026-11-28T04:47:48.187159+00:00"
  },
  "card:Jake Paul vs. Cédric Doumbé": {
-  "fp": "cd3dadf58994ef93",
+  "fp": "1e90f702bc6a8d5e",
   "bouts": [
    {
     "a": "Jake Paul",
@@ -754,7 +754,7 @@
     "sec": "Main card"
    }
   ],
-  "checked": "2026-12-19T05:54:12.651555+00:00"
+  "checked": "2026-12-24T21:56:16.604568+00:00"
  },
  "card:Nelson Hysa": {
   "fp": "afda473a9444bdc1",
