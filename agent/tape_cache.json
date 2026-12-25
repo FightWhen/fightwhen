@@ -1959,5 +1959,54 @@
   "sources": [
    "Wikidata"
   ]
+ },
+ "mccann": {
+  "v": 2,
+  "checked": "2026-12-24",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "watson": {
+  "v": 2,
+  "checked": "2026-12-24",
+  "values": {},
+  "conflicts": [],
+  "sources": []
+ },
+ "chris-eubank-jr": {
+  "v": 2,
+  "checked": "2026-12-24",
+  "values": {
+   "dob": "1989-09-18",
+   "reach_in": 72.5,
+   "stance": "Orthodox",
+   "country": "GBR",
+   "record": "35-4"
+  },
+  "conflicts": [
+   "height: 71.0 (Wikidata), 72.0 (Wikipedia: Chris Eubank Jr)"
+  ],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Chris Eubank Jr"
+  ]
+ },
+ "kell-brook": {
+  "v": 2,
+  "checked": "2026-12-24",
+  "values": {
+   "dob": "1986-05-03",
+   "height_in": 69.0,
+   "reach_in": 69.0,
+   "stance": "Orthodox",
+   "country": "GBR",
+   "record": "40-3"
+  },
+  "conflicts": [],
+  "sources": [
+   "Wikidata",
+   "Wikipedia: Kell Brook"
+  ]
  }
 }
