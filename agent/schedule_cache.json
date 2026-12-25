@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-25T15:58:58.237657+00:00",
+ "_last_full_run": "2026-12-25T16:59:10.947633+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -562,7 +562,7 @@
   "checked": "2026-12-23T19:16:30.280082+00:00"
  },
  "matchroom": {
-  "fp": "63f87540e00f1475",
+  "fp": "2fa38d260f332147",
   "events": [
    {
     "name": "McCann VS Watson",
@@ -601,7 +601,7 @@
     "c": "boxing"
    }
   ],
-  "checked": "2026-12-25T15:58:58.237657+00:00"
+  "checked": "2026-12-25T16:59:10.947633+00:00"
  },
  "pbc": {
   "fp": "3ab146ae9c83ea38",
@@ -1092,9 +1092,9 @@
   "checked": "2026-12-20T08:58:31.250842+00:00"
  },
  "card:UFC Fight Night: Rodríguez vs. Garcia": {
-  "fp": "997f4862c830e9cb",
+  "fp": "7e4d1a2229ea3dde",
   "bouts": [],
-  "checked": "2026-12-19T22:50:11.119680+00:00"
+  "checked": "2026-12-25T16:59:10.947633+00:00"
  },
  "card:Devin Haney vs. Liam Paro": {
   "fp": "0803c4b263999bf5",
