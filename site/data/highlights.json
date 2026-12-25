@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-24T23:32:09.091517Z",
+ "updated": "2026-12-25T00:18:24.785572Z",
  "full": "2026-12-24T22:09:39.692852Z",
  "items": [
+  {
+   "fid": "",
+   "a": "Tamm Thibeault",
+   "b": "Melinda Watpool",
+   "c": "boxing",
+   "d": "2026-12-24",
+   "res": null,
+   "vid": "woCK39hDIVk",
+   "title": "Tamm Thibeault vs. Melinda Watpool | Official Fight Highlights",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-24T23:47:59Z"
+  },
+  {
+   "fid": "",
+   "a": "Alistair Overeem",
+   "b": "Errol Zimmerman",
+   "c": "boxing",
+   "d": "2026-12-24",
+   "res": null,
+   "vid": "btAAin74FII",
+   "title": "Alistair Overeem vs. Errol Zimmerman | Official Fight Highlights",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-24T23:47:56Z"
+  },
+  {
+   "fid": "",
+   "a": "Chantelle Cameron",
+   "b": "Mikaela Mayer",
+   "c": "boxing",
+   "d": "2026-12-24",
+   "res": null,
+   "vid": "agvpODhl9qQ",
+   "title": "Chantelle Cameron vs. Mikaela Mayer 2 | Official Fight Highlights",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-24T23:47:49Z"
+  },
+  {
+   "fid": "2026-12-24-jake-paul-vs-cedric-doumbe",
+   "a": "Jake Paul",
+   "b": "Cédric Doumbé",
+   "c": "boxing",
+   "d": "2026-12-24",
+   "res": null,
+   "vid": "e4wfFtrCEeI",
+   "title": "Jake Paul vs. Cédric Doumbé | Official Fight Highlights",
+   "channel": "DAZN Boxing",
+   "posted": "2026-12-24T23:47:43Z"
+  },
   {
    "fid": "",
    "a": "Amari Jones",
@@ -337,18 +385,6 @@
    "title": "HIGHLIGHTS | Agit Kabayel vs. Nelson Hysa",
    "channel": "DAZN Boxing",
    "posted": "2026-11-29T00:31:00Z"
-  },
-  {
-   "fid": "",
-   "a": "Victor Morales",
-   "b": "Leonardo Sanchez",
-   "c": "boxing",
-   "d": "2026-11-24",
-   "res": null,
-   "vid": "AaoDb-mDC7c",
-   "title": "KO | Victor Morales vs. Leonardo Sanchez | “Bazooka” lives up to his name! 💥",
-   "channel": "Golden Boy Boxing",
-   "posted": "2026-11-25T01:00:30Z"
   }
  ],
  "searched": [
