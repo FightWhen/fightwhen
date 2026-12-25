@@ -2,6 +2,32 @@
  {
   "fid": null,
   "c": "boxing",
+  "mood": "Bad blood",
+  "h": "Jake Paul vs KSI Confirmed After Face-Off and Brawl in Dubai",
+  "sum": "Bloody Elbow reports that Jake Paul vs KSI is confirmed, after the rivals faced off and brawled in Dubai.",
+  "tags": [
+   "Jake Paul",
+   "KSI"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "Bloody Elbow reports that a Jake Paul vs KSI fight has been confirmed.",
+   "The two YouTube boxing rivals faced off and brawled in Dubai.",
+   "The headline also mentions a vicious KO, but the source text gives no further details about it."
+  ],
+  "id": "brief-jake-paul-vs-ksi-confirmed-after-face-off-and-brawl-in-dubai-2bdf3c",
+  "src": "Bloody Elbow",
+  "url": "https://bloodyelbow.com/2026/12/24/jake-paul-vs-ksi-confirmed-youtube-boxing-rivals-face-off-in-dubai-despite-vicious-ko/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-25T07:40:54Z"
+ },
+ {
+  "fid": null,
+  "c": "boxing",
   "mood": "Result",
   "h": "Jake Paul vs. Cedric Doumbe Undercard: Cameron, Hiruta, Nicolson Win",
   "sum": "BoxingNews24 reports Cameron topped Mayer, Hiruta stopped Silva and Nicolson dominated on the Jake Paul vs. Cedric Doumbe undercard.",
