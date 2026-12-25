@@ -1,5 +1,5 @@
 {
- "_last_full_run": "2026-12-25T16:59:10.947633+00:00",
+ "_last_full_run": "2026-12-25T17:54:03.529192+00:00",
  "wiki-ufc": {
   "fp": "7bb82ab7d7e2262d",
   "events": [
@@ -1110,5 +1110,58 @@
   "fp": "efff175f8425bbf3",
   "bouts": [],
   "checked": "2026-12-24T01:29:14.293776+00:00"
+ },
+ "wiki-zuffa-next": {
+  "fp": "16e770328608b457",
+  "events": [
+   {
+    "name": "Zuffa Boxing 15",
+    "date": "2027-01-29",
+    "start_utc": null,
+    "venue": "Cosmopolitan of Las Vegas, Paradise, Nevada, U.S.",
+    "broadcaster": "Paramount+",
+    "price": null,
+    "status": "scheduled",
+    "bouts": [
+     {
+      "a": "Edgar Berlanga",
+      "b": "Connor Coyle",
+      "weight": "Super Middleweight",
+      "title": false
+     }
+    ],
+    "c": "boxing"
+   },
+   {
+    "name": "Zuffa Boxing 16",
+    "date": "2027-02-05",
+    "start_utc": null,
+    "venue": "Borgata Hotel Casino & Spa, Atlantic City, New Jersey, U.S.",
+    "broadcaster": "Paramount+",
+    "price": null,
+    "status": "scheduled",
+    "bouts": [
+     {
+      "a": "Richardson Hitchins",
+      "b": "Julian Rodriguez",
+      "weight": "Welterweight",
+      "title": false
+     }
+    ],
+    "c": "boxing"
+   },
+   {
+    "name": "Zuffa Boxing 17",
+    "date": "2027-02-27",
+    "start_utc": null,
+    "venue": "Copper Box Arena, London, England, U.K.",
+    "broadcaster": "Paramount+",
+    "price": null,
+    "status": "scheduled",
+    "bouts": [],
+    "c": "boxing"
+   }
+  ],
+  "checked": "2026-12-25T17:54:03.529192+00:00"
  }
 }
