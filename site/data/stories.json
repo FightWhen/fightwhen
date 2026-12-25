@@ -1,5 +1,35 @@
 [
  {
+  "fid": null,
+  "c": "boxing",
+  "mood": "Result",
+  "h": "Jake Paul vs. Cedric Doumbe Undercard: Cameron, Hiruta, Nicolson Win",
+  "sum": "BoxingNews24 reports Cameron topped Mayer, Hiruta stopped Silva and Nicolson dominated on the Jake Paul vs. Cedric Doumbe undercard.",
+  "tags": [
+   "Jake Paul",
+   "Cedric Doumbe",
+   "Cameron",
+   "Mayer",
+   "Hiruta",
+   "Silva"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "",
+  "body": [
+   "BoxingNews24 reports results from the undercard of the Jake Paul vs. Cedric Doumbe event.",
+   "According to the item, Cameron topped Mayer, Hiruta stopped Silva and Nicolson dominated their bout.",
+   "The item's text gives no further detail on these fights, so only these outcomes can be reported."
+  ],
+  "id": "brief-jake-paul-vs-cedric-doumbe-undercard-cameron-hiruta-nicolson-6ff8b8",
+  "src": "BoxingNews24",
+  "url": "https://www.boxingnews24.com/2026/12/jake-paul-vs-cedric-doumbe-full-undercard-results-cameron-tops-mayer-hiruta-stops-silva-nicolson-dominates/",
+  "clip": "",
+  "kind": "brief",
+  "published": "2026-12-25T01:38:16Z"
+ },
+ {
   "fid": "2027-02-20-strickland-imavov",
   "c": "ufc",
   "mood": "Bad blood",
