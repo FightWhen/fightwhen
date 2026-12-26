@@ -1,10 +1,5 @@
 {
  "seen": [
-  "ViYq34ocAeI",
-  "TyZxbDuodlk",
-  "HIg8O76wKjE",
-  "mEnSju1qkic",
-  "-vH3SPXNL2Q",
   "XbjBmSgB9M0",
   "GJJl3GLG3Pc",
   "cnoS6K25OyU",
@@ -2999,7 +2994,12 @@
   "3AcJhTVBk94",
   "p1uTrlnf8GU",
   "qFETNUeFPvM",
-  "o7Er6LJXTMU"
+  "o7Er6LJXTMU",
+  "URWkDZC20pQ",
+  "p3E_jWbnYMk",
+  "k7s_l7hIngo",
+  "bcEuRHqN55Q",
+  "Y37SPu7shQE"
  ],
  "pending": [],
  "channel_ids": {
@@ -3036,7 +3036,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-26T19:01:50.691340Z",
+ "last_full_run": "2026-12-26T22:47:42.534726Z",
  "last_search": "2026-12-24T20:51:57.628137Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
@@ -3582,10 +3582,14 @@
  "retries": {
   "dZfOXpeFUlQ": 1,
   "X_FRwN97oFI": 1,
-  "mWY8fRUVrkw": 1,
-  "JjBXksPR044": 1,
-  "2SDktHMEsNY": 1,
-  "mOvu07whKkA": 1,
-  "BZlskFw1uQ0": 1
+  "mWY8fRUVrkw": 2,
+  "JjBXksPR044": 2,
+  "2SDktHMEsNY": 2,
+  "mOvu07whKkA": 2,
+  "BZlskFw1uQ0": 2,
+  "RWG18Gkk42Q": 1,
+  "SL1xttqJH6o": 1,
+  "nIag5ELF8cA": 1,
+  "pwYVb36AWA8": 1
  }
 }
