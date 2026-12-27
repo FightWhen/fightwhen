@@ -1,18 +1,5 @@
 {
  "seen": [
-  "XbjBmSgB9M0",
-  "GJJl3GLG3Pc",
-  "cnoS6K25OyU",
-  "gU-75e0EYPo",
-  "5hDst2oJ_SI",
-  "Po732IKu7aE",
-  "yCmUm-lxyyc",
-  "CGwBvLL6-lQ",
-  "26CJZ_OQtuE",
-  "rGe9Idfqq28",
-  "VRqSRq_47-8",
-  "y3wBiJq3iKk",
-  "pJKNTLG7r-I",
   "IWuNwJq_QmY",
   "idBZw5EIEUQ",
   "a-iwn94FNMU",
@@ -2999,7 +2986,20 @@
   "p3E_jWbnYMk",
   "k7s_l7hIngo",
   "bcEuRHqN55Q",
-  "Y37SPu7shQE"
+  "Y37SPu7shQE",
+  "FjRmczOaOt4",
+  "ys3WDzceE-c",
+  "eP-uIlEL8ko",
+  "cKT5_0BWZQo",
+  "xPEzKl4gQiU",
+  "aPN2ewWtvmw",
+  "mDwfYUaP47c",
+  "PvxWC5StmGc",
+  "mWY8fRUVrkw",
+  "JjBXksPR044",
+  "2SDktHMEsNY",
+  "mOvu07whKkA",
+  "BZlskFw1uQ0"
  ],
  "pending": [],
  "channel_ids": {
@@ -3036,7 +3036,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-26T22:47:42.534726Z",
+ "last_full_run": "2026-12-27T02:17:30.500150Z",
  "last_search": "2026-12-24T20:51:57.628137Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
@@ -3582,14 +3582,16 @@
  "retries": {
   "dZfOXpeFUlQ": 1,
   "X_FRwN97oFI": 1,
-  "mWY8fRUVrkw": 2,
-  "JjBXksPR044": 2,
-  "2SDktHMEsNY": 2,
-  "mOvu07whKkA": 2,
-  "BZlskFw1uQ0": 2,
-  "RWG18Gkk42Q": 1,
-  "SL1xttqJH6o": 1,
-  "nIag5ELF8cA": 1,
-  "pwYVb36AWA8": 1
+  "mWY8fRUVrkw": 3,
+  "JjBXksPR044": 3,
+  "2SDktHMEsNY": 3,
+  "mOvu07whKkA": 3,
+  "BZlskFw1uQ0": 3,
+  "RWG18Gkk42Q": 2,
+  "SL1xttqJH6o": 2,
+  "nIag5ELF8cA": 2,
+  "pwYVb36AWA8": 2,
+  "eVEFd-6MfKM": 1,
+  "rssURnkIkgg": 1
  }
 }
