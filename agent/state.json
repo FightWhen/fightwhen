@@ -1,15 +1,5 @@
 {
  "seen": [
-  "BWiPeFWyC8I",
-  "Afjb3QmRXNE",
-  "5j3vZ1imz1I",
-  "9sGrwt6woq0",
-  "Ynf4YMMlSLY",
-  "cxO3ko46E5I",
-  "N1HfgKoUibk",
-  "B87ND5BNp8Y",
-  "wGGt0vr16ic",
-  "EklGUw02Ci8",
   "m-knmMTGHYc",
   "yKK4sHXjkAw",
   "58v8bEbUQIc",
@@ -2999,7 +2989,17 @@
   "gqrwk5P6Rlw",
   "3ockKlSI5Tw",
   "J5Di_2dDMZg",
-  "VuIg0VRtIwQ"
+  "VuIg0VRtIwQ",
+  "ZQX4BnsADS8",
+  "H7iubfUKNTU",
+  "qxfzIIFD4FE",
+  "8ckorjt8vKs",
+  "StU_SZExI3s",
+  "7g_Uwri0ALQ",
+  "_bigr6Wrds8",
+  "KOyHSbsD7zE",
+  "_VpQL_Va0Yg",
+  "8aEg8Elq80w"
  ],
  "pending": [],
  "channel_ids": {
@@ -3036,7 +3036,7 @@
   "@WeighingInWithTravisHartman": "UC35loVsnWxmAAvtlFNaNqQg",
   "@oneononemma": "UC2Kj_l_ZdSgwcDvwgU9E6Ng"
  },
- "last_full_run": "2026-12-29T17:16:03.044391Z",
+ "last_full_run": "2026-12-29T22:47:14.906839Z",
  "last_search": "2026-12-24T20:51:57.628137Z",
  "live": [
   "adesanya-admits-nose-worry-before-pyfer-feels-far-better-now-9uhj_0",
@@ -3630,16 +3630,22 @@
   "gqrwk5P6Rlw": 3,
   "J5Di_2dDMZg": 3,
   "VuIg0VRtIwQ": 3,
-  "D3couyrlebU": 1,
-  "diUR0Yps-TI": 1,
-  "vDWZl_dhVgE": 1,
-  "DjGLSsTatsE": 1,
-  "npaTevDVhFc": 1,
-  "JzJC5xhSgDo": 1,
-  "qn69aOb07H8": 1,
-  "w34JcRP9CgE": 1,
-  "nMq7EMl25ew": 1,
-  "i2e5rwsLsvg": 1,
-  "3Da7bffD0JY": 1
+  "D3couyrlebU": 2,
+  "diUR0Yps-TI": 2,
+  "vDWZl_dhVgE": 2,
+  "DjGLSsTatsE": 2,
+  "npaTevDVhFc": 2,
+  "JzJC5xhSgDo": 2,
+  "qn69aOb07H8": 2,
+  "w34JcRP9CgE": 2,
+  "nMq7EMl25ew": 2,
+  "i2e5rwsLsvg": 2,
+  "3Da7bffD0JY": 2,
+  "BO7i_lCYaiE": 1,
+  "U0wxb6duLjE": 1,
+  "BASZJ3Ej6bw": 1,
+  "p-7lju7NGJ4": 1,
+  "Nw9j8nycy0k": 1,
+  "p5_enOzXtPU": 1
  }
 }
