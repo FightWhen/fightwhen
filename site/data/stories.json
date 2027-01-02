@@ -1,5 +1,56 @@
 [
  {
+  "fid": "2027-01-09-ryan-garner-jazza-dickens",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Garner vs Dickens",
+  "sum": "Ryan Garner and Jazza Dickens headline Saturday, January 9. Times, card and where to watch.",
+  "tags": [
+   "Ryan Garner",
+   "Jazza Dickens"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "RYAN GARNER VS JAZZA DICKENS",
+  "body": [
+   "Ryan Garner (20-0) and Jazza Dickens (37-6) meet on Saturday, January 9 at Bournemouth International Centre, Bournemouth, UK.",
+   "The bout: Super-Featherweight, title fight.",
+   "Open the fight card below for the start time where you are."
+  ],
+  "id": "preview-2027-01-09-ryan-garner-jazza-dickens",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2027-01-02T03:09:56Z"
+ },
+ {
+  "fid": "2027-01-09-serrano-falzon",
+  "c": "boxing",
+  "mood": "Calm before the storm",
+  "h": "Fight Week: Serrano vs Falzon",
+  "sum": "Serrano and Falzon headline Saturday, January 9. Times, card and where to watch.",
+  "tags": [
+   "Serrano",
+   "Falzon"
+  ],
+  "q": "",
+  "who": "",
+  "ctx": "",
+  "ev": "SERRANO VS FALZON",
+  "body": [
+   "Serrano and Falzon meet on Saturday, January 9 at Coliseo de Puerto Rico, San Juan, Puerto Rico.",
+   "Open the fight card below for the start time where you are."
+  ],
+  "id": "preview-2027-01-09-serrano-falzon",
+  "src": "FightWhen",
+  "url": "",
+  "clip": "",
+  "kind": "preview",
+  "published": "2027-01-02T03:09:56Z"
+ },
+ {
   "fid": null,
   "c": "boxing",
   "mood": "Bad blood",
